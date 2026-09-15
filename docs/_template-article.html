@@ -1,0 +1,169 @@
+<!--
+ARTICLE TEMPLATE — Newswire Hollywood
+
+This file is not published (underscore prefix keeps it out of normal
+navigation, though GitHub Pages will still serve it if requested directly —
+that's fine, it's not linked from anywhere real).
+
+HOW TO USE: copy this file, rename it to the story's slug (e.g.
+some-real-headline.html), then replace every {{PLACEHOLDER}} below.
+Do not leave a placeholder in a published file — if a field doesn't
+apply, remove it rather than publish a visible {{PLACEHOLDER}}.
+
+FIELDS TO REPLACE:
+  {{PAGE_TITLE}}         - <title> tag text, ends in " | Newswire Hollywood"
+  {{META_DESCRIPTION}}   - one or two real sentences, no placeholder text
+  {{OG_TITLE}}           - usually same as the headline
+  {{CANONICAL_URL}}      - https://newswirehollywood.com/{{SLUG}}.html
+  {{BADGE_LABEL}}        - a real status badge: "Filed, not resolved",
+                           "Shipped", "Announced only", a desk name, etc.
+                           Never invent urgency that isn't real.
+  {{KICKER}}             - the vertical/desk label shown above the headline
+  {{HEADLINE}}           - the real headline
+  {{DEK}}                - one or two sentences summarizing the real story
+  {{DESK_NAME}}          - one of the standing desks from style/house-style.md
+                           (Film Desk, Music Desk, AI & Technology Desk, etc.)
+                           Never a fabricated human byline — desk only,
+                           unless a real named person actually wrote it.
+  {{PUBLISH_DATE}}       - real date, "Sept 15, 2026" format
+  {{BODY_PARAGRAPHS}}    - the actual reported content, sourced, cited
+  {{FACT_CARD_ROWS}}     - optional <dt>/<dd> pairs for a quick-reference
+                           card (see freda-payne-catalina.html or
+                           tiff-2026-being-heumann.html for real examples).
+                           Delete the whole .card block if not needed.
+  {{ISO_DATE}}           - YYYY-MM-DD for the JSON-LD datePublished/dateModified
+  {{JSON_HEADLINE}}      - same as {{HEADLINE}}, JSON-escaped if it contains quotes
+  {{JSON_DESCRIPTION}}   - same as {{META_DESCRIPTION}}
+
+AFTER PUBLISHING A NEW ARTICLE, ALSO DO THIS (not automated, do it by hand):
+  1. Add a <url> entry to docs/sitemap.xml with the real lastmod date
+  2. If published within the last 48 hours, add a <url> entry to
+     docs/news-sitemap.xml too (it gets pruned automatically by
+     .github/workflows/news-sitemap.yml, but add it manually now so it's
+     not missing until the next scheduled run)
+  3. Link it from the relevant section page (film.html, music.html, etc.)
+     and from index.html's "On our radar" or lead story area if it's a
+     top story
+  4. Never fabricate a photo. If there's no licensed image, this
+     template has no image slot at all - leave it that way.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{PAGE_TITLE}} | Newswire Hollywood</title>
+<meta name="description" content="{{META_DESCRIPTION}}">
+<meta property="og:title" content="{{OG_TITLE}}">
+<meta property="og:type" content="article">
+<link rel="canonical" href="{{CANONICAL_URL}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--body:#232323;--paper:#FDFBF6;--rule:#D6D4D0;--rule-soft:#EDEBE8;--signal:#D1002E;--date:#B8860B;--hed:'Archivo Narrow',Arial Narrow,sans-serif;--txt:'Newsreader',Georgia,serif;--wrap:1180px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--body);font-family:var(--txt);font-size:18px;line-height:1.62}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 18px}
+.masthead{background:var(--ink);color:#fff;padding:18px 0 14px}
+.brand{font-family:var(--hed);font-weight:700;font-size:34px;line-height:.95;letter-spacing:-.5px;text-transform:uppercase;display:block}
+.brand em{font-style:normal;color:var(--signal)}
+.standfirst{font-family:var(--hed);font-weight:500;font-size:12px;letter-spacing:.18em;color:#9A9A9A;margin-top:7px;text-transform:uppercase}
+.dateline{font-family:var(--hed);font-weight:500;font-size:11px;letter-spacing:.08em;color:#6A6A6A;margin-top:6px}
+.nav{background:var(--ink);border-top:1px solid #262626;overflow-x:auto}
+.nav ul{display:flex;list-style:none;white-space:nowrap;gap:22px;padding:11px 18px;max-width:var(--wrap);margin:0 auto}
+.nav a{font-family:var(--hed);font-weight:600;font-size:13.5px;letter-spacing:.06em;color:#E8E8E8;text-transform:uppercase}
+.nav a:hover{color:var(--signal)}
+.art{max-width:720px;margin:0 auto;padding:0 18px}
+.top{padding:36px 0 0}
+.badge{display:inline-block;background:var(--date);color:#fff;font-family:var(--hed);font-weight:700;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px;margin-right:9px;vertical-align:2px;border-radius:2px}
+.kicker{font-family:var(--hed);font-weight:700;font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;color:var(--signal)}
+h1{font-family:var(--hed);font-weight:700;font-size:clamp(31px,6vw,48px);line-height:1.06;letter-spacing:-.6px;color:var(--ink);margin:11px 0 15px}
+.dek{font-size:20px;line-height:1.45;color:#3C3C3C;margin-bottom:20px}
+.byline{font-family:var(--hed);font-size:13px;letter-spacing:.05em;color:#7A7A7A;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:11px 0;margin-bottom:32px}
+.byline b{color:var(--ink);font-weight:600}
+p{margin-bottom:20px}
+.art h2{font-family:var(--hed);font-weight:700;font-size:25px;letter-spacing:-.2px;color:var(--ink);margin:36px 0 14px}
+.card{border:1px solid var(--rule);margin:34px 0;background:#FAFAF9}
+.card-head{background:var(--ink);color:#fff;font-family:var(--hed);font-weight:700;font-size:13px;letter-spacing:.13em;text-transform:uppercase;padding:11px 16px}
+.card-body{padding:4px 16px 14px}
+.card dl{display:grid;grid-template-columns:1fr;gap:0}
+.card dt{font-family:var(--hed);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#8A8A8A;padding-top:13px}
+.card dd{font-size:16.5px;color:var(--ink);padding-bottom:12px;border-bottom:1px solid var(--rule-soft)}
+.card dd:last-of-type{border:0}
+footer{border-top:3px solid var(--ink);margin-top:56px;padding:26px 0 46px;font-family:var(--hed);font-size:13px;color:#6A6A6A}
+footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:14px}
+footer nav a{color:var(--ink);font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:12.5px}
+</style>
+</head>
+<body>
+
+<header class="masthead"><div class="wrap">
+<a class="brand" href="index.html">Newswire <em>Hollywood</em></a>
+<div class="standfirst">The business behind the business</div>
+<div class="dateline">Los Angeles, California &middot; {{TODAY_LONG_DATE}}</div>
+</div></header>
+
+<nav class="nav"><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="film.html">Film</a></li>
+<li><a href="television.html">Television</a></li>
+<li><a href="music.html">Music</a></li>
+<li><a href="fashion.html">Fashion</a></li>
+<li><a href="deals.html">Deals</a></li>
+<li><a href="ai-tech.html">AI &amp; Big Tech</a></li>
+<li><a href="calendar.html">The Calendar</a></li>
+<li><a href="pressroom.html">Press Room</a></li>
+</ul></nav>
+
+<main>
+<article class="art">
+
+<div class="top">
+  <span class="badge">{{BADGE_LABEL}}</span><span class="kicker">{{KICKER}}</span>
+  <h1>{{HEADLINE}}</h1>
+  <p class="dek">{{DEK}}</p>
+  <div class="byline"><b>By the {{DESK_NAME}}, Newswire Hollywood</b> &nbsp;|&nbsp; {{PUBLISH_DATE}} &nbsp;|&nbsp; Los Angeles</div>
+</div>
+
+{{BODY_PARAGRAPHS}}
+
+<!-- Optional fact card - delete this whole block if the story doesn't need one -->
+<div class="card">
+  <div class="card-head">At a glance</div>
+  <div class="card-body">
+    <dl>
+      {{FACT_CARD_ROWS}}
+    </dl>
+  </div>
+</div>
+
+</article>
+</main>
+
+<footer><div class="wrap">
+<nav>
+<a href="index.html">Home</a>
+<a href="calendar.html">The Calendar</a>
+<a href="pressroom.html">Press Room</a>
+</nav>
+<div>&copy; 2026 Newswire Hollywood. Los Angeles, California. Reported independently; see linked sources for original coverage.</div>
+</div></footer>
+
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"NewsArticle",
+"headline":"{{JSON_HEADLINE}}",
+"description":"{{JSON_DESCRIPTION}}",
+"datePublished":"{{ISO_DATE}}",
+"dateModified":"{{ISO_DATE}}",
+"author":{"@type":"Organization","name":"{{DESK_NAME}}, Newswire Hollywood"},
+"publisher":{"@type":"NewsMediaOrganization","name":"Newswire Hollywood"}
+}
+</script>
+
+</body>
+</html>
