@@ -153,3 +153,6 @@ Big outlets show up in Google within minutes not because they ping Google, but b
 
 ## Nov 22, 2026 — One light switch for ads
 Google ads need a small line of code in the top section of every page (the "head", the part readers never see), plus a file called ads.txt that proves to advertisers we really sell space through Google. Instead of pasting that line into 50 pages by hand, there is one switch: ADSENSE_PUB at the top of wire.py. Fill it in and run tools/adsense.py, and every page gets the line between two marker comments; empty it and run again, and every line comes back out. The markers are like labels on a fuse box: the tool always knows exactly which wire is its own, so it never touches anything else. It also leaves press releases ad-free, because a client paid for that page.
+
+## Nov 28, 2026 — Write it once, sell it many times
+Every playbook we write for ourselves is a product waiting to be packaged, like a chef's recipe that can become a cookbook. We keep the private master (with real contacts) in Drive and sell a "teaching edition" that shows the method without giving away the phone numbers. Without that split, selling the guide would mean selling your Rolodex. The list of sellable work lives in the IP VAULT doc.
