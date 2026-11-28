@@ -31,3 +31,8 @@ Fix for now: copy-paste pages in runbook/press-releases/freda-payne/. Lasting fi
 What broke: the Tevin Campbell 50th and Freda Payne posts were queued for 00:30 to 04:40 UTC, but by 05:20 only 1 queue post per brand had gone out. The social poster ran once (01:26 UTC) instead of about 8 times.
 Why: GitHub's free scheduler treats our "every 30 minutes" setting as a request, not a promise; on busy nights it skips most slots (runs on Nov 16 to 18 were 6 to 9 hours apart). Each run posts only 1 queue item per brand, so a big push backs up.
 Fix: ran the Social auto-poster by hand 3 times (normal mode, never "post latest"), waiting for each to finish; all 10 posts went out by 05:28 UTC with no errors. Standing practice for event desks: after queuing a multi-post push, dispatch the poster by hand once per queued post per brand instead of trusting the schedule.
+
+## Nov 28, 2026 — Monetization was not delivered with the work (Terry: "unacceptable")
+What broke: for weeks we built sites, stories and playbooks but did not end each task with how it makes money, and Terry has not yet been paid one cent.
+Why: the MONETIZE EVERYTHING rule lived in "operating standards", below the rules that are checked every reply, so it was treated as optional. Also, no payment button exists on any site, so even interested buyers cannot pay.
+Fix: made it Foundation rule 5, THE MONEY LINE, a required "💰 MONEY" block on every reply and every agent run. Added the same rule to all four agents. Built a "First Dollar" plan in the IP VAULT. The first cash blocker is a payment link (Stripe or PayPal), which only Terry can create because it needs his bank.
