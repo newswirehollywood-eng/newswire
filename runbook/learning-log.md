@@ -156,3 +156,6 @@ Google ads need a small line of code in the top section of every page (the "head
 
 ## Nov 28, 2026 — Write it once, sell it many times
 Every playbook we write for ourselves is a product waiting to be packaged, like a chef's recipe that can become a cookbook. We keep the private master (with real contacts) in Drive and sell a "teaching edition" that shows the method without giving away the phone numbers. Without that split, selling the guide would mean selling your Rolodex. The list of sellable work lives in the IP VAULT doc.
+
+## Nov 28, 2026 — A pattern is a forecast, not a fact
+Most big events repeat on a rule, like a birthday that always falls on "the second Sunday of January." Knowing the rule lets us pencil in 2027 dates a year early. That is an "estimated" date. It only becomes "confirmed" when the organiser announces it. The master calendar marks every row one way or the other, because a guess that looks like a fact is how you book a flight to a festival that moved. This year, three "regular" events (Joy Awards, NATPE and VidCon Anaheim) were cancelled or moved, which is exactly why we check.
