@@ -62,6 +62,7 @@ Cost: free tiers exist at small list sizes on most.
 Status: not chosen. Needs a decision.
 
 BUSINESS EMAIL
+UPDATE Nov 30, 2026: moving every brand into ONE Google Workspace inbox (info@prstarpower.com), all domains incl. HTA, djmatari.com later. Checklist: runbook/email-setup.md
 Purpose: a real address on our own domain, not a personal one. Credentialing desks check this.
 Backend: confirmed 2026-09-11 — info@newswirehollywood.com already exists, GoDaddy-hosted, running on Microsoft 365/Outlook. Not Gmail, not Zoho — the earlier free-path research assumed no mailbox existed yet; corrected now that it does. Already-paid-for, so Microsoft Graph API access for the triage agent rides on that existing subscription at no new cost.
 Status: mailbox is live. Aliases are decided (below), not yet created in the Microsoft 365 admin center as of 2026-09-11.
