@@ -159,3 +159,6 @@ Every playbook we write for ourselves is a product waiting to be packaged, like 
 
 ## Nov 28, 2026 — A pattern is a forecast, not a fact
 Most big events repeat on a rule, like a birthday that always falls on "the second Sunday of January." Knowing the rule lets us pencil in 2027 dates a year early. That is an "estimated" date. It only becomes "confirmed" when the organiser announces it. The master calendar marks every row one way or the other, because a guess that looks like a fact is how you book a flight to a festival that moved. This year, three "regular" events (Joy Awards, NATPE and VidCon Anaheim) were cancelled or moved, which is exactly why we check.
+
+## Nov 30, 2026 — The close is where PR gets paid
+A big event is like a restaurant dinner: the cooking is the event, the crisis save is the rescue, but the bill comes at the end. If nobody brings the check (thank-yous, recaps, a wrap report, an invoice), the guests leave happy and you get nothing. Top firms run a fixed close-out at 24 hours, 7 days and 30 days. We now do too: runbook/pr-event-protocol.md.
