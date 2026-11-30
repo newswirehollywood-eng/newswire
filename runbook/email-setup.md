@@ -8,10 +8,10 @@ Domains going into this one inbox (as "secondary domains"):
 |---|---|---|
 | prstarpower.com | info@ (main) | YES: import before cancelling GoDaddy email |
 | newswirehollywood.com | info@, news@, calendar@, wire@, advertising@, corrections@, tips@ | YES (info@ on Microsoft 365): import first |
-| worldnewswirepress.com | info@, advertising@ | no |
+| worldnewswirepress.com | info@, advertising@ | no (GoDaddy authorized Nov 30) |
 | hollywoodnewsaccess.com | info@, advertising@ | check |
 | gospelnewsaccess.com | info@, advertising@ | check |
-| htaassociates.com | info@ | check |
+| htaassociates.com | info@ | YES (own email): import first, do last |
 | djmatari.com (owned, Nov 30) | info@, booking@ | check |
 Total aliases: about 20 of 30 allowed.
 
