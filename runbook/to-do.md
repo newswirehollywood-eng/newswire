@@ -1,5 +1,14 @@
 # TO-DO LIST
 
+## 📌 PINNED — EMAIL SETUP, PAUSED MID-STEP (Nov 30 2026) — resume here first
+Checklist: runbook/email-setup.md. Status:
+- Verified in Google Workspace: prstarpower.com, worldnewswirepress.com, hollywoodnewsaccess.com, gospelnewsaccess.com. djmatari.com NOT verified (parked; GoDaddy login gcievent2019@gmail.com).
+- Aliases saved: info@ + advertising@hollywoodnewsaccess.com (confirm saved). STILL TO ADD: info@ + advertising@ worldnewswirepress.com and gospelnewsaccess.com. Link: https://admin.google.com/ac/users/30j0zll3w33wmg/profile?action_id=ADD_ALIAS&journey=9 . Then desk re-runs the 6 test emails (all 6 bounced Nov 30 because no aliases were saved yet).
+- PAUSED AT: prstarpower.com SPF fix. GoDaddy (infomatari@gmail.com) > https://dcc.godaddy.com/control/dnsmanagement?domainName=prstarpower.com > Manage DNS records > edit TXT "v=spf1 include:dc-aa8e7229..." to: v=spf1 include:_spf.google.com ~all
+- Then DKIM for prstarpower.com (Authenticate email > Generate > TXT google._domainkey at GoDaddy > Start authentication), then SPF+DKIM for WNP, HNA, GNA.
+- gospelnewsaccess.com shows red "Action needed": open its status page, likely MX not pointed to Google.
+- Later: newswirehollywood.com + htaassociates.com (both have old GoDaddy mail: import first), djmatari.com, sender name, send-as, labels, profile photo for info@prstarpower.com, yearly plan by Dec 11.
+
 ## 📌 PINNED — CIRCLE BACK (Terry, Nov 30 2026: "very important")
 Paused mid-task to switch to email setup. Pick up here next:
 1. MONEY: Terry makes 4 Stripe/PayPal Payment Links ($99 release, $299 featured, $350 sponsored article, $29 ebook) → desk puts Pay buttons on all 5 sites. Plan: IP VAULT doc 1NFrCVNf42ir32noCtqKjHx8sF9XSbStV6dwFk1tjkB8 ("First Dollar Plan").
