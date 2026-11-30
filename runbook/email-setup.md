@@ -25,7 +25,7 @@ HTA note: Terry chose to keep HTA in the same inbox (Nov 30). A Gmail label keep
 
 ## Once, after the domains are in
 - Add the addresses: https://admin.google.com/ac/users > click Terry (info@prstarpower.com) > User information > Alternate emails (email aliases) > add each address in the table.
-- Reply as each brand: https://mail.google.com/mail/u/0/#settings/accounts > Send mail as > Add another email address (untick "Treat as an alias" off: leave it ticked).
+- Reply as each brand: https://mail.google.com/mail/u/0/#settings/accounts > Send mail as > Add another email address (leave "Treat as an alias" ticked).
 - Sender name: same page > Send mail as > edit info@prstarpower.com > Name: PR STARPOWER.
 - Old mail import: https://admin.google.com/ac/migrate (Data migration > Microsoft Office 365). If GoDaddy blocks it, the desk gives plan B.
 - Pick the yearly plan by Dec 11: https://admin.google.com/ac/billing
