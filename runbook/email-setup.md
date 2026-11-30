@@ -12,7 +12,7 @@ Domains going into this one inbox (as "secondary domains"):
 | hollywoodnewsaccess.com | info@, advertising@ | check |
 | gospelnewsaccess.com | info@, advertising@ | check |
 | htaassociates.com | info@ | check |
-| djmatari.com (later, once bought) | info@, booking@ | n/a |
+| djmatari.com (owned, Nov 30) | info@, booking@ | check |
 Total aliases: about 20 of 30 allowed.
 
 HTA note: Terry chose to keep HTA in the same inbox (Nov 30). A Gmail label keeps it apart. If HTA ever needs its own staff or confidentiality, add a second user (+$7/month).
