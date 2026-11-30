@@ -1,5 +1,12 @@
 # TO-DO LIST
 
+## 📌 PINNED — CIRCLE BACK (Terry, Nov 30 2026: "very important")
+Paused mid-task to switch to email setup. Pick up here next:
+1. MONEY: Terry makes 4 Stripe/PayPal Payment Links ($99 release, $299 featured, $350 sponsored article, $29 ebook) → desk puts Pay buttons on all 5 sites. Plan: IP VAULT doc 1NFrCVNf42ir32noCtqKjHx8sF9XSbStV6dwFk1tjkB8 ("First Dollar Plan").
+2. IP: find the "Digital Money / Forever Money" licensing doc (likely ChatGPT) or desk writes it fresh. Package Influencer Money Bible as first ebook. Terry names his selling platforms.
+3. ENTERTAINMENT PULSE: Terry creates the "🎬 Entertainment Pulse" Google Calendar → desk loads deadlines with reminders. Terry picks daily or weekly brief. Sheets: runbook/entertainment-pulse.md. Deadlines this week: Grammys + Variety Hitmakers Dec 1, Super Bowl + Game Awards Dec 3, Golden Globes Dec 8.
+
+
 Built from the October 5, 2026 session: Hollywood News Access launch, Freda Payne coverage, the Global Spotlight plan, the October-December LA calendar, contacts and sponsors. Named contacts live in Terry's private Google Drive, not here.
 
 | When | Who | Task | Why |
