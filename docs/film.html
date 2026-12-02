@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<title>Film | Newswire Hollywood</title>
+<meta name="description" content="Newswire Hollywood's Film desk: Premieres, festivals, and the fall awards runway.">
+<meta property="og:title" content="Film | Newswire Hollywood">
+<meta property="og:description" content="Newswire Hollywood's Film desk: Premieres, festivals, and the fall awards runway.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://newswirehollywood.com/film.html">
+<link rel="alternate" type="application/rss+xml" title="Newswire Hollywood" href="https://newswirehollywood.com/feed.xml">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#000;--body:#2B2B2B;--paper:#FDFBF6;--rule:#D6D4D0;--rule-soft:#EDEBE8;--signal:#D1002E;--date:#B8860B;--flag:#F5C518;--hed:'Archivo Narrow',Arial Narrow,sans-serif;--txt:'Newsreader',Georgia,serif;--wrap:1180px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--paper);color:var(--body);font-family:var(--txt);font-size:17px;line-height:1.55}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 18px}
+.masthead{background:var(--ink);color:#fff;padding:18px 0 14px}
+.brand{font-family:var(--hed);font-weight:700;font-size:34px;line-height:.95;letter-spacing:-.5px;text-transform:uppercase;display:block}
+.brand em{font-style:normal;color:var(--signal)}
+.standfirst{font-family:var(--hed);font-weight:500;font-size:12px;letter-spacing:.18em;color:#9A9A9A;margin-top:7px;text-transform:uppercase}
+.dateline{font-family:var(--hed);font-weight:500;font-size:11px;letter-spacing:.08em;color:#6A6A6A;margin-top:6px}
+.nav{background:var(--ink);border-top:1px solid #262626;overflow-x:auto}
+.nav ul{display:flex;list-style:none;white-space:nowrap;gap:22px;padding:11px 18px;max-width:var(--wrap);margin:0 auto}
+.nav a{font-family:var(--hed);font-weight:600;font-size:13.5px;letter-spacing:.06em;color:#E8E8E8;text-transform:uppercase}
+.nav a:hover,.nav a.current{color:var(--signal)}
+.takeover-banner{background:var(--signal);color:#fff;text-align:center;padding:9px 18px;font-family:var(--hed);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase}
+.takeover-banner a{color:#fff;border-bottom:1px solid rgba(255,255,255,.6)}
+.carpet{background:var(--ink);border-top:3px solid var(--date);border-bottom:3px solid var(--date);overflow:hidden;padding:10px 0}
+.carpet-track{display:flex;white-space:nowrap;font-family:var(--hed);font-weight:700;font-size:12.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--date)}
+.carpet-track span{padding:0 26px;flex:none}
+.carpet-track span:not(:last-child)::after{content:'\2726';margin-left:26px;color:var(--signal)}
+.lede{position:relative;min-height:60vh;display:flex;align-items:flex-end;background:var(--ink);overflow:hidden;border-bottom:3px solid var(--ink)}
+.lede>.wrap{width:100%}
+.lede-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.lede-fill{position:absolute;inset:0}
+@media(max-width:700px){.lede--face{display:block;min-height:0}.lede--face .lede-img{position:relative;inset:auto;display:block;height:auto;aspect-ratio:16/9;opacity:1}.lede--face .lede-shade{display:none}.lede--face .lede-copy{padding:22px 0 30px}}
+.lede-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 100%)}
+.lede-copy{position:relative;padding:60px 0 38px;color:#fff;max-width:26em}
+.lede h1{font-family:var(--hed);font-weight:700;font-size:clamp(2.5rem,6vw,5rem);line-height:.95;letter-spacing:-1.5px;color:#fff;margin:12px 0 14px}
+.lede h1 a:hover{color:var(--flag)}
+.lede p{font-size:19px;color:#E4E4E4;line-height:1.45;max-width:34em}
+.lede .credit{font-family:var(--hed);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:#B0B0B0;margin-top:16px}
+.tagrow{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.tag{font-family:var(--hed);font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;background:var(--signal);color:#fff}
+.tag.flag{background:var(--flag);color:#111}
+.tag.ours{background:var(--date);color:#111}
+h2.sect{font-family:var(--hed);font-weight:700;font-size:clamp(21px,4vw,30px);color:var(--ink);border-bottom:3px solid var(--ink);padding-bottom:8px;margin:48px 0 6px}
+.sect-note{font-size:15.5px;color:#6A6A6A;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
+.card{display:flex;flex-direction:column;border-bottom:1px solid var(--rule);padding-bottom:16px}
+.card .shot{position:relative;width:100%;padding-top:62%;margin-bottom:12px;overflow:hidden;background:var(--ink)}
+.card .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .shot .well{position:absolute;inset:0}
+.card .shot .well.plate{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px}
+.card .shot .well.plate::after{content:none}
+.plate-desk{font-family:var(--hed);font-weight:700;font-size:15px;letter-spacing:.1em;text-transform:uppercase;color:#fff;line-height:1.25}
+.plate-rule{display:block;width:34px;height:2px;background:var(--date);margin:9px 0}
+.plate-mark{font-family:var(--hed);font-weight:600;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.62)}
+.card .shot .well::after{content:attr(data-outlet);position:absolute;left:14px;bottom:12px;right:14px;font-family:var(--hed);font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.62)}
+.card h3{font-family:var(--hed);font-weight:600;font-size:19px;line-height:1.16;color:var(--ink);margin:9px 0 7px}
+.card:hover h3{color:var(--signal)}
+.card p{font-size:14.5px;line-height:1.48;color:#5A5A5A}
+.card .credit{font-family:var(--hed);font-size:11.5px;letter-spacing:.04em;color:#8A8A8A;margin-top:10px}
+.card .credit b{color:var(--ink);font-weight:600}
+.empty{border-top:2px solid var(--rule);padding:26px 0;margin-top:26px;color:#6A6A6A;font-size:16px;max-width:44em}
+.band{background:var(--ink);color:#fff;padding:36px 0;margin-top:56px}
+.band h2{font-family:var(--hed);font-weight:700;font-size:clamp(22px,4.5vw,32px);margin-bottom:9px}
+.band p{color:#B4B4B4;max-width:48em}
+.band a{color:var(--date);border-bottom:1px solid var(--date)}
+footer{border-top:3px solid var(--ink);padding:26px 0 46px;font-family:var(--hed);font-size:13px;color:#6A6A6A}
+footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:14px}
+footer nav a{color:var(--ink);font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:12.5px}
+footer nav a:hover{color:var(--signal)}
+.machine{font-size:12.5px;color:#8A8A8A;margin-top:10px;font-family:var(--hed)}
+</style>
+</head>
+<body>
+<header class="masthead"><div class="wrap">
+<a class="brand" href="index.html">Newswire <em>Hollywood</em></a>
+<div class="standfirst">The business behind the business</div>
+<div class="dateline">Los Angeles, California &middot; Wednesday, December 2, 2026</div>
+</div></header>
+<nav class="nav"><ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="film.html" class="current">Film</a></li>
+<li><a href="television.html">Television</a></li>
+<li><a href="music.html">Music</a></li>
+<li><a href="fashion.html">Fashion</a></li>
+<li><a href="deals.html">Deals</a></li>
+<li><a href="ai-tech.html">AI &amp; Big Tech</a></li>
+<li><a href="international.html">International</a></li>
+<li><a href="calendar.html">The Calendar</a></li>
+<li><a href="wire.html">The Wire</a></li>
+<li><a href="pressroom.html">Press Room</a></li>
+<li><a href="advertise.html">Advertise</a></li>
+</ul></nav>
+<section class="lede lede--face">
+<img class="lede-img" src="img/agff-2026-flyers-montage.jpg" style="object-position:75% 40%" alt="" loading="eager">
+<div class="lede-shade"></div>
+<div class="wrap"><div class="lede-copy">
+<div class="tagrow"><span class="tag ours">Official Media Partner</span></div>
+<h1><a href="agff-2026.html">Authentic Global Film Festival Winners' Celebration Today at N10: The Official Digital Press Kit</a></h1>
+<p>Today, 3-6:30 PM: the Authentic Global Film Festival Winners' Celebration at N10, 8436 W. 3rd Street. Live performances by London and TJ from Canada, a panel with filmmakers and producers, winning films, dinner and networking. Official digital press kit.</p>
+<div class="credit">By the Awards Desk, Newswire Hollywood</div>
+</div></div>
+</section>
+<main><div class="wrap">
+<h2 class="sect">Our film reporting</h2>
+<div class="grid"><article class="card"><div class="shot"><img src="img/godzilla-minus-zero-yamazaki-kamiki-nyff-2026.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag ours">Box office</span></div><h3><a href="godzilla-minus-zero-opening-weekend-box-office.html">Godzilla Minus Zero Stomps Into 3,254 Theaters, Tracking Nearly Triple the Last Monster's Opening</a></h3><p>The sequel to the Oscar-winning Godzilla Minus One is tracking near $30 million at home and about $60 million worldwide this weekend. Can a Japanese monster movie save a dead box office?</p><div class="credit">By the Film Desk, Newswire Hollywood &middot; Photo: Dodoeggs (CC BY-SA 4.0, Wikimedia Commons)</div></article><article class="card"><div class="shot"><img src="img/agff-2026-flyers-montage.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag ours">Press release</span></div><h3><a href="pr-agff-2026-global-film-awards-tonight.html">PRESS RELEASE: Richard T. Jones Hosts the 2026 Global Film Awards Tonight in Beverly Hills as DeVon Franklin and Oscar Winner Nick Vallelonga Lead a Red Carpet Spanning 30 Nations</a></h3><p>The Authentic Global Film Festival brings purpose-driven cinema from roughly 30 countries to the Writers Guild Theater, with screenings from 10 AM, a red carpet at 5 PM, a panel at 6 PM, the awards from 7 to 9 PM and an after-party at 10 PM.</p><div class="credit">Issued by PR STARPOWER &middot; Photo: Authentic Global Film Festival (Festival-supplied press artwork, used with permission)</div></article><article class="card"><div class="shot"><img src="https://upload.wikimedia.org/wikipedia/commons/9/90/Brad_Pitt-69858.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag ours">Box office</span></div><h3><a href="resident-evil-franchise-record-world-war-z.html">Zach Cregger's 'Resident Evil' opens to a franchise-best $108 million</a></h3><p>The video-game adaptation posts the biggest opening the series has ever had, and a long-dead 'World War Z' sequel comes back to life with Brad Pitt returning and Edward Berger directing.</p><div class="credit">By the Film Desk, Newswire Hollywood &middot; Photo: Harald Krichel (CC BY-SA 4.0)</div></article><article class="card"><div class="shot"><img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Judith_Heumann%2C_2014_%28cropped%29.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag ours">Toronto 2026</span></div><h3><a href="tiff-2026-being-heumann.html">Toronto opens with 'Being Heumann,' Sian Heder's follow-up to 'CODA'</a></h3><p>The 51st Toronto International Film Festival opened September 10 with the world premiere of a biopic on disability rights activist Judy Heumann, from the director whose last film won Best Picture.</p><div class="credit">By the Film Desk, Newswire Hollywood &middot; Photo: East Asia and Pacific Media Hub U.S. Depar (Public domain)</div></article></div>
+<h2 class="sect">Film on the wire</h2>
+<p class="sect-note">From the trades' own feeds, credited and linked to the outlet that reported it. Rebuilt hourly, seven-day window.</p>
+<div class="grid"><article class="card"><div class="shot"><img src="https://variety.com/wp-content/uploads/2026/12/MSDMUCH_EC001.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://variety.com/2026/film/features/the-muppet-christmas-carol-michael-caine-brian-henson-ebenezer-scrooge-1236962992/" target="_blank" rel="noopener">‘The Muppet Christmas Carol’ Director Brian Henson Pays Tribute to Michael Caine, His ‘Delightful’ Ebenezer Scrooge</a></h3><p>My father [Jim Henson] had passed away and I’d just taken over The Jim Henson Company. We were very motivated to make sure that the Muppets continued and really quite terrified of the first big project without…</p><div class="credit"><b>Variety</b> &middot; Photo: Variety &middot; <a href="https://variety.com/2026/film/features/the-muppet-christmas-carol-michael-caine-brian-henson-ebenezer-scrooge-1236962992/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><img src="https://deadline.com/wp-content/uploads/2026/10/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0612753.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/" target="_blank" rel="noopener">The Box Office Mis-Adventures Of ‘Cliff Booth’: Behind $4M+ Opening &amp; Netflix’s Theatrical Prospects With Michael De Luca &amp; Pam Abdy</a></h3><p>The $4.1M 5-day opening of Netflix’s Once Upon a Time in Hollywood sequel, The Further Mis-Adventures of Cliff Booth, didn’t exactly light up the domestic box office. Rather, it was more in a continued game of…</p><div class="credit"><b>Deadline</b> &middot; Photo: Deadline &middot; <a href="https://deadline.com/2026/12/cliff-booth-bomb-box-office-1237235787/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><img src="https://deadline.com/wp-content/uploads/2026/12/Shah-Rukh-Khan-2026-e1796123120980.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/" target="_blank" rel="noopener">Shah Rukh Khan Named India’s Top Star In Annual IMDb Ranking</a></h3><p>EXCLUSIVE: Shah Rukh Khan is once again India’s biggest star, according to IMDb’s annual ranking. Anticipation for Khan’s King on December 24 has led to him topping the Most Popular Indian Stars and Directors…</p><div class="credit"><b>Deadline</b> &middot; Photo: Deadline &middot; <a href="https://deadline.com/2026/12/shah-rukh-khan-top-india-top-star-imdbpro-starmeter-1237236788/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><div class="well" style="background:linear-gradient(200deg,#241C0A 0%,#100D05 55%,#8A6400 135%)" data-outlet="The Wrap"></div></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://www.thewrap.com/creative-content/tv-shows/adele-lim-crazy-rich-asians-overall-deal-hbo-max-warner-bros-television/" target="_blank" rel="noopener">Adele Lim ‘Elated’ About Return to TV, Signs Overall Deal with HBO Max and Warner Bros. Television</a></h3><p>The &quot;Crazy Rich Asians&quot; scribe is working on a sequel series for the small screen The post Adele Lim ‘Elated’ About Return to TV, Signs Overall Deal with HBO Max and Warner Bros. Television appeared first on…</p><div class="credit"><b>The Wrap</b> &middot; <a href="https://www.thewrap.com/creative-content/tv-shows/adele-lim-crazy-rich-asians-overall-deal-hbo-max-warner-bros-television/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><div class="well" style="background:linear-gradient(135deg,#3A0A16 0%,#12060A 55%,#D1002E 145%)" data-outlet="The Hollywood Reporter"></div></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://www.hollywoodreporter.com/movies/movie-news/matt-johnson-christopher-nolan-movies-cold-dead-1236766782/" target="_blank" rel="noopener">Matt Johnson Thinks Christopher Nolan Movies, Including ‘The Odyssey,’ Are “Cold and Dead”</a></h3><p>&quot;It’s like riding a ride. I find that they all have no soul,&quot; he said of the Oscar-winning director's films.</p><div class="credit"><b>The Hollywood Reporter</b> &middot; <a href="https://www.hollywoodreporter.com/movies/movie-news/matt-johnson-christopher-nolan-movies-cold-dead-1236766782/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><img src="https://deadline.com/wp-content/uploads/2026/12/olivia-colman-robert-pattinson-james-bond.jpg" alt="" loading="lazy"></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/" target="_blank" rel="noopener">Olivia Colman “Begging” To Be “M” In Robert Pattinson’s James Bond Movie</a></h3><p>With Robert Pattinson set to play James Bond, one new question has emerged: Who will play the iconic M? Olivia Colman has made it known that she would like to take on that role and revealed she has been…</p><div class="credit"><b>Deadline</b> &middot; Photo: Deadline &middot; <a href="https://deadline.com/2026/12/olivia-colman-chief-m-robert-pattinson-james-bond-movie-1237237913/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><div class="well" style="background:linear-gradient(160deg,#1A1A1A 0%,#0A0A0A 50%,#7A0019 130%)" data-outlet="Rolling Stone"></div></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://www.rollingstone.com/tv-movies/tv-movie-lists/michael-caine-best-movies-1333122/" target="_blank" rel="noopener">Michael Caine: 15 Essential Movies</a></h3><p>From elegant spies to Ebenezer Scrooge, tough guys to gentlemen doctors — the best of the late, great star's roles</p><div class="credit"><b>Rolling Stone</b> &middot; <a href="https://www.rollingstone.com/tv-movies/tv-movie-lists/michael-caine-best-movies-1333122/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><div class="well" style="background:linear-gradient(200deg,#241C0A 0%,#100D05 55%,#8A6400 135%)" data-outlet="Rolling Stone"></div></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://www.rollingstone.com/tv-movies/tv-movie-news/michael-caine-tribute-christopher-nolan-1235667366/" target="_blank" rel="noopener">Christopher Nolan Honors Michael Caine: ‘How Lucky Was I to Work With a Master’</a></h3><p>The director and late actor collaborated numerous times over 20 years, starting with Batman Begins in 2005</p><div class="credit"><b>Rolling Stone</b> &middot; <a href="https://www.rollingstone.com/tv-movies/tv-movie-news/michael-caine-tribute-christopher-nolan-1235667366/" target="_blank" rel="noopener">Read it there &rarr;</a></div></article><article class="card"><div class="shot"><img src="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306556584.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" alt="" loading="lazy"></div><div class="tagrow"><span class="tag">Film</span></div><h3><a href="https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores" target="_blank" rel="noopener">Best Buy is selling physical movies in stores again</a></h3><p></p><div class="credit"><b>The Verge</b> &middot; Photo: The Verge &middot; <a href="https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores" target="_blank" rel="noopener">Read it there &rarr;</a></div></article></div>
+</div></main>
+<!-- FOLLOW:START -->
+<style>section.sf{padding:0;margin:0;min-height:0}.sf .sf-h,.sf .sf-t{margin:0}.sf .sf-h{margin-bottom:6px}.sf{background:#0B0B0C;color:#F3F0EA;border-top:3px solid #D7192F;font-family:'Archivo Narrow','Arial Narrow',Arial,sans-serif}.sf-w{max-width:1240px;margin:0 auto;padding:30px 18px 26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px}.sf-h{font-weight:800;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:#fff;margin:0 0 6px}.sf-h b{color:#D7192F}.sf-t{font-size:14px;color:#A9A39A;margin:0}.sf-row{display:flex;gap:12px;flex-wrap:wrap}.sf-i{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid rgba(255,255,255,.35);color:#fff;transition:background .2s,border-color .2s,transform .2s}.sf-i svg{width:21px;height:21px}.sf-i:hover,.sf-i:focus-visible{background:#D7192F;border-color:#D7192F;color:#0A0A0A;transform:translateY(-2px)}.sf-net{flex-basis:100%;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;border-top:1px solid rgba(255,255,255,.12);padding-top:16px;font-size:13px;font-weight:600;letter-spacing:.06em}.sf-net span{text-transform:uppercase;letter-spacing:.2em;font-size:11px;color:#8C867D}.sf-net a{color:#E9E4DA;text-decoration:none}.sf-net a:hover{color:#D7192F}.sf-net a[aria-current]{color:#D7192F}@media (prefers-reduced-motion:reduce){.sf-i{transition:none}}.sf-g{display:inline-flex;align-items:center;gap:8px;align-self:center;background:#fff;color:#1F1F1F;border:0;border-radius:999px;padding:7px 14px 7px 10px;font-size:12.5px;font-weight:600;letter-spacing:.01em;line-height:1.2;text-decoration:none;transition:transform .2s}.sf-g svg{width:18px;height:18px;flex:none}.sf-g b{font-weight:800}.sf-g:hover,.sf-g:focus-visible{transform:translateY(-2px);color:#000}.sf-x{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px 22px}</style>
+<section class="sf" aria-label="Follow Newswire Hollywood"><div class="sf-w"><div><p class="sf-h">Follow <b>Newswire Hollywood</b></p><p class="sf-t">Breaking industry news, deals and premieres, all day.</p></div><div class="sf-row"><a class="sf-i" href="https://www.facebook.com/NewswireHollywood" target="_blank" rel="noopener me" aria-label="Newswire Hollywood on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z" fill="currentColor"/></svg></a><a class="sf-i" href="https://www.instagram.com/newswirehollywoodnetwork/" target="_blank" rel="noopener me" aria-label="Newswire Hollywood on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a class="sf-i" href="https://www.youtube.com/@newswirehollywood" target="_blank" rel="noopener me" aria-label="Newswire Hollywood on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8zM10 15V9l5.2 3L10 15z" fill="currentColor"/></svg></a><a class="sf-g" href="https://www.google.com/preferences/source?q=newswirehollywood.com" target="_blank" rel="noopener" aria-label="Add Newswire Hollywood as a preferred source on Google"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Add us as a <b>preferred source</b> on Google</span></a></div><div class="sf-net"><span>Our network</span><a href="https://newswirehollywood.com/" aria-current="page">Newswire Hollywood</a><a href="https://hollywoodnewsaccess.com/">Hollywood News Access</a><a href="https://gospelnewsaccess.com/">Gospel News Access</a><a href="https://prstarpower.com/">PR STARPOWER</a><span class="sf-x"><a href="https://newswirehollywood.com/advertise.html">Advertise</a><a href="https://newswirehollywood.com/privacy.html">Privacy &amp; ads</a></span></div></div></section>
+<!-- FOLLOW:END -->
+<footer><div class="wrap">
+<nav>
+<a href="index.html">Home</a>
+<a href="calendar.html">The Calendar</a>
+<a href="wire.html">The Wire</a>
+<a href="pressroom.html">Press Room</a>
+<a href="advertise.html">Advertise</a>
+<a href="pressroom.html#standards">Standards &amp; Corrections</a>
+<a href="privacy.html">Privacy</a>
+<a href="https://www.instagram.com/newswirehollywoodnetwork/" target="_blank" rel="noopener me">Instagram</a>
+<a href="https://www.facebook.com/NewswireHollywood" target="_blank" rel="noopener me">Facebook</a>
+</nav>
+<div>&copy; 2026 Newswire Hollywood. All rights reserved. Los Angeles, California.</div>
+<div class="machine">Headline cards credited to another outlet are that outlet's reporting, shown
+from their own public feed with their own photo and a link to the original. Our reporting carries a
+Newswire Hollywood desk byline. Page rebuilt automatically 2026-12-02 08:38 UTC from 9 of 9 feeds.</div>
+</div></footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Film | Newswire Hollywood","description":"Newswire Hollywood's Film desk: Premieres, festivals, and the fall awards runway.","url":"https://newswirehollywood.com/film.html","publisher":{"@type":"NewsMediaOrganization","name":"Newswire Hollywood"}}
+</script>
+</body>
+</html>

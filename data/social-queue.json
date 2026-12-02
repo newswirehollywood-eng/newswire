@@ -1,0 +1,620 @@
+{
+ "_note": "Social announcements that are not articles. The auto-poster (scripts/social_post.py) posts one per brand per run (every 30 min), photo + caption to Facebook and Instagram, then logs it in social-posted.json under 'queue'. Optional: not_before (UTC, YYYY-MM-DDTHH:MM), facebook/instagram false to skip one. Photos must be public JPGs; Instagram needs 4:5 to 1.91:1. Optional: video (public 1080x1920 MP4 URL) posts a Reel to Instagram and a video to Facebook; image is then used as the Reel cover. Also optional: collaborators (list of Instagram usernames invited as collab authors), instagram_story true (posts the image as an Instagram Story; set facebook false), facebook_caption (a different text for Facebook).",
+ "posts": [
+  {
+   "id": "agff26-nwh-1",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/agff-2026-share-feed.jpg",
+   "caption": "TONIGHT in Beverly Hills: the 2026 Global Film Awards 🎬\n\nRichard T. Jones of ABC's The Rookie hosts. DeVon Franklin and two-time Oscar winner Nick Vallelonga lead a red carpet of filmmakers from 30 nations at the Writers Guild Theater.\n\nRed carpet 5 PM · Panel 6 PM · Awards 7 PM\n\nNewswire Hollywood is the festival's official media partner. Full press room: newswirehollywood.com/agff-2026.html\n\n#AGFF2026 #GlobalFilmAwards #NewswireHollywood #Hollywood",
+   "link": "https://newswirehollywood.com/agff-2026.html"
+  },
+  {
+   "id": "agff26-nwh-2",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/agff-2026-run-of-show-ig.jpg",
+   "caption": "Tonight's run of show 🎟️\n\nScreenings all day, red carpet 5 to 7 PM, panel at 6, the Global Film Awards from 7 to 9, and the after-party at N10 at 10 PM.\n\nWe're on the carpet all night. Follow along for arrivals and every winner as it's announced.\n\n#AGFF2026 #GlobalFilmAwards #NewswireHollywood",
+   "link": "https://newswirehollywood.com/agff-2026.html"
+  },
+  {
+   "id": "agff26-nwh-3",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/agff-2026-card.jpg",
+   "caption": "950+ films. 30 countries. One red carpet. 🌍\n\nThe Authentic Global Film Festival gives filmmakers who have never seen their work on a big screen a night in Beverly Hills. Winners announced tonight from 7 PM.\n\nWhich country's film are you rooting for?\n\n#AGFF2026 #GlobalFilmAwards #NewswireHollywood #IndieFilm",
+   "link": "https://newswirehollywood.com/agff-2026.html"
+  },
+  {
+   "id": "agff26-prs-1",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/agff-2026-run-of-show-ig.jpg",
+   "caption": "Showtime. ✦ Tonight's run of show for the 2026 Global Film Awards at the Writers Guild Theater, Beverly Hills.\n\nRed carpet 5 PM · Panel 6 PM · Awards 7 PM · After-party 10 PM at N10\n\nPR STARPOWER leads publicity for the Authentic Global Film Festival. Media credentials: info@prstarpower.com\n\n#AGFF2026 #GlobalFilmAwards #PRSTARPOWER #HollywoodPR",
+   "link": "https://prstarpower.com/news-agff-2026-global-film-awards-tonight.html"
+  },
+  {
+   "id": "agff26-prs-2",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/agff-2026-feemster-flyer.jpg",
+   "caption": "On the carpet tonight: Grammy-nominated producer Theron \"Neff-U\" Feemster ✦\n\nHe joins DeVon Franklin and Oscar winner Nick Vallelonga on the 6 PM panel at the 2026 Global Film Awards, hosted by Richard T. Jones.\n\nInterviews on the carpet 5 to 7 PM. Press: info@prstarpower.com\n\n#AGFF2026 #GlobalFilmAwards #PRSTARPOWER #RedCarpet",
+   "link": "https://prstarpower.com/news-agff-2026-global-film-awards-tonight.html"
+  },
+  {
+   "id": "agff26-hna-1",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/agff-2026-share-feed.jpg",
+   "caption": "Beverly Hills is going global TONIGHT ✨\n\nRichard T. Jones hosts the 2026 Global Film Awards, with DeVon Franklin, Oscar winner Nick Vallelonga, Demetria McKinney and filmmakers from 30 nations on the carpet at 5 PM.\n\nWho do you want to see walk? 👀\n\n#AGFF2026 #GlobalFilmAwards #HollywoodNewsAccess #RedCarpet",
+   "link": "https://hollywoodnewsaccess.com/agff-2026-global-film-awards-red-carpet-tonight.html"
+  },
+  {
+   "id": "agff26-hna-2",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/agff-2026-card.jpg",
+   "caption": "The carpet is set at the Writers Guild Theater 🎬\n\n950+ films from 30 countries, one awards night. We're bringing you the arrivals, the looks and the winners as they happen.\n\nFull story on hollywoodnewsaccess.com\n\n#AGFF2026 #GlobalFilmAwards #HollywoodNewsAccess",
+   "link": "https://hollywoodnewsaccess.com/agff-2026-global-film-awards-red-carpet-tonight.html"
+  },
+  {
+   "id": "agff26-gna-1",
+   "brand": "Gospel News Access",
+   "image": "https://newswirehollywood.com/img/agff-2026-card.jpg",
+   "caption": "Stories of hope belong in Hollywood 🙏\n\nTonight DeVon Franklin and Zambian gospel artist Ephriam Mutalangue join filmmakers from 30 nations at the 2026 Global Film Awards in Beverly Hills, a festival built on peace, family and faith.\n\nWhich film of hope moved you most this year?\n\n#AGFF2026 #GlobalFilmAwards #GospelNewsAccess #FaithAndFilm",
+   "link": "https://gospelnewsaccess.com/story/agff-2026-devon-franklin-stories-of-hope-global-film-awards.html"
+  },
+  {
+   "id": "brand-verdict-reel-nwh",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/russell-brand-guilty-reel.mp4",
+   "image": "https://newswirehollywood.com/img/russell-brand-guilty-rape-sexual-assault-verdict-card.jpg",
+   "caption": "GUILTY. Russell Brand was taken into custody after a London jury convicted him of rape and sexual assault. 🚨\n\nThe judge warned of \"inevitably a significant custodial sentence.\" Sentencing is Monday.\n\nFull story: newswirehollywood.com (link in bio)\n\n#BreakingNews #RussellBrand #Hollywood #EntertainmentNews #NewswireHollywood",
+   "link": "https://newswirehollywood.com/russell-brand-guilty-rape-sexual-assault-verdict.html"
+  },
+  {
+   "id": "skvlk26-hna-1",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-fest-2026-ig.jpg",
+   "caption": "SKVLK FEST 2026 is TOMORROW in LA 🎡🖤\n\nHollywood News Access and Newswire Hollywood will be on the ground Saturday alongside Billboard and more: arrivals, performances and live coverage from the VIP Creator Lounge styled by Dolls Kill.\n\nLast year: 25,000 guests, 15,000 more turned away, GloRilla, Tyga, Leon Thomas and YK Osiris on stage.\n\nPress release: newswirehollywood.com/pr-skvlk-fest-2026-coverage.html\n\n#SKVLKFEST #HollywoodNewsAccess #LosAngeles #CelebrityNews",
+   "link": "https://newswirehollywood.com/pr-skvlk-fest-2026-coverage.html"
+  },
+  {
+   "id": "skvlk26-prs-1",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/skvlk-fest-2026-ig.jpg",
+   "caption": "PRESS: SKVLK FEST 2026 is Saturday, Nov. 7, in Los Angeles 🖤\n\nReporters, producers and bookers: interviews with the festival's creators, producers, sponsor Dolls Kill and the VIP Creator Lounge creators are coordinated by PR STARPOWER.\n\nRequests: info@prstarpower.com\nMedia advisory: newswirehollywood.com/pr-skvlk-fest-2026-media-advisory.html\n\nDisclosure: PR STARPOWER leads sponsorship, partnerships and publicity for SKVLK FEST.\n\n#SKVLKFEST #PRSTARPOWER #HollywoodPR #MediaAdvisory",
+   "link": "https://newswirehollywood.com/pr-skvlk-fest-2026-media-advisory.html"
+  },
+  {
+   "id": "skvlk26-nwh-1",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-statement-newswire.jpg",
+   "caption": "STATEMENT: Reports that a guest was stabbed at SKVLK Fest are false, says PR STARPOWER, the festival's publicist.\n\n\"No one was stabbed. There was no 'bloodbath.'\" Two teenagers had a brief scuffle and one received a minor scratch; Ventura County deputies responded. The festival celebrated Anelise's 18th birthday.\n\nFull statement: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #NewswireHollywood",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html"
+  },
+  {
+   "id": "skvlk26-hna-statement-1",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-statement-hna.jpg",
+   "caption": "No stabbing at SKVLK Fest. 🎃\n\nThe festival's publicist says the reports are false: two teens had a brief scuffle and one got a minor scratch. The night was Anelise's 18th birthday celebration, and guests say it was a great time.\n\nFull statement: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #HollywoodNewsAccess",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html"
+  },
+  {
+   "id": "skvlk26-gna-1",
+   "brand": "Gospel News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-statement-gospel.jpg",
+   "caption": "A family celebration, not a crime scene.\n\nPR STARPOWER, publicist for SKVLK Fest, says reports that a guest was stabbed at Anelise's 18th birthday festival are false. A brief scuffle between two teens left one with a minor scratch. Please keep the young people involved, and the family, in your prayers. 🙏\n\nFull statement: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #GospelNewsAccess",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html"
+  },
+  {
+   "id": "skvlk26-sheriff-prs",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-prstarpower.jpg",
+   "caption": "SHERIFF CONFIRMS: there was no stabbing at SKVLK Fest.\n\n\"Per their investigation it was determined the victim was not assaulted with a knife, and the injury appears to be from a mutual combat / simple battery.\" (Ventura County Sheriff's Office, report RB# 26-146404)\n\nWe ask every outlet that reported a stabbing to correct it.\nSheriff's release: local.nixle.com/alert/12829667\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #PRSTARPOWER",
+   "link": "https://local.nixle.com/alert/12829667/"
+  },
+  {
+   "id": "skvlk26-sheriff-nwh",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-newswire.jpg",
+   "caption": "UPDATE: The Ventura County Sheriff's Office says the young man reported stabbed at SKVLK Fest was not.\n\n\"Per their investigation it was determined the victim was not assaulted with a knife, and the injury appears to be from a mutual combat / simple battery.\" (Ventura County Sheriff's Office, report RB# 26-146404)\n\nThe Sheriff's release also describes two other altercations that night, still under investigation.\nFull release: local.nixle.com/alert/12829667\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #NewswireHollywood",
+   "link": "https://local.nixle.com/alert/12829667/"
+  },
+  {
+   "id": "skvlk26-sheriff-hna",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-hna.jpg",
+   "caption": "It's official: no stabbing at SKVLK Fest. 🎃\n\nThe Ventura County Sheriff's Office says detectives found the young man \"was not assaulted with a knife.\" So much for the headlines. 👀\n\nSheriff's release: local.nixle.com/alert/12829667\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #HollywoodNewsAccess",
+   "link": "https://local.nixle.com/alert/12829667/"
+  },
+  {
+   "id": "skvlk26-sheriff-gna",
+   "brand": "Gospel News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-gospel.jpg",
+   "caption": "The truth came out. 🙏\n\nThe Ventura County Sheriff's Office says the young man at SKVLK Fest \"was not assaulted with a knife.\" Keep praying for every young person who was in a fight that night, and for the family whose celebration was buried under a false headline.\n\nSheriff's release: local.nixle.com/alert/12829667\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #SKVLK #JamieFoxx #GospelNewsAccess",
+   "link": "https://local.nixle.com/alert/12829667/"
+  },
+  {
+   "id": "skvlk26-release-prs",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-prstarpower.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "OFFICIAL PRESS RELEASE: Sheriff's Investigation Finds No Stabbing at Jamie Foxx's SKVLK Fest Halloween Party.\n\nThe Ventura County Sheriff's Office investigated and confirmed that no one was stabbed at SKVLK Fest on November 7, contrary to widespread media reports. We urge every outlet that reported a stabbing to update its coverage.\n\nRead the full release: prstarpower.com/statement-skvlk-fest-2026.html\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #PRSTARPOWER"
+  },
+  {
+   "id": "skvlk26-release-nwh",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-newswire.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "THE RECORD: The Ventura County Sheriff's investigation found no stabbing at SKVLK Fest, the Halloween festival at Jamie Foxx's Hidden Valley home.\n\nDetectives determined the young man \"was not assaulted with a knife.\" Several outlets reported otherwise.\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #NewswireHollywood"
+  },
+  {
+   "id": "skvlk26-release-hna",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-hna.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "IT'S OFFICIAL: no stabbing at SKVLK Fest. 🎃\n\nThe Sheriff's investigation is in, and the headlines got it wrong. The real story? A packed night of music at Jamie Foxx's place. 🔥\n\nWere you there? Tell us your favorite moment. 👇\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #HollywoodNewsAccess"
+  },
+  {
+   "id": "skvlk26-release-gna",
+   "brand": "Gospel News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-gospel.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "The truth came out. 🙏\n\nThe Ventura County Sheriff's investigation found no stabbing at SKVLK Fest. A community came together to celebrate, and the record has been set straight. \"You shall not bear false witness\" (Exodus 20:16).\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #GospelNewsAccess"
+  },
+  {
+   "id": "skvlk26-release-prs-ig",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-prstarpower.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "OFFICIAL PRESS RELEASE: Sheriff's Investigation Finds No Stabbing at Jamie Foxx's SKVLK Fest Halloween Party.\n\nThe Ventura County Sheriff's Office investigated and confirmed that no one was stabbed at SKVLK Fest on November 7, contrary to widespread media reports. We urge every outlet that reported a stabbing to update its coverage.\n\nRead the full release: prstarpower.com/statement-skvlk-fest-2026.html\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #PRSTARPOWER",
+   "facebook": false
+  },
+  {
+   "id": "skvlk26-reel-prstarpower",
+   "brand": "PR STARPOWER",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-reel-prstarpower.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-prstarpower.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "SKVLK Fest 2026 was the party of the year. 🎃✨\n\nThousands came out to celebrate Anelise's 18th birthday with a night of music at Jamie Foxx's home. And for the record: the Sheriff's investigation found no stabbing.\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #Halloween #PRSTARPOWER"
+  },
+  {
+   "id": "skvlk26-reel-newswire",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-reel-newswire.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-newswire.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "Inside SKVLK Fest 2026: a packed crowd, a stage full of stars, and Anelise's 18th birthday at Jamie Foxx's Hidden Valley home. 🎥\n\nThe Ventura County Sheriff's investigation found no stabbing, contrary to early reports.\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #Halloween #NewswireHollywood"
+  },
+  {
+   "id": "skvlk26-reel-hna",
+   "brand": "Hollywood News Access",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-reel-hna.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-hna.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "POV: you're at SKVLK Fest 2026. 🎃🔥\n\nThousands of people, a stage that didn't quit, and Anelise's 18th birthday at her dad Jamie Foxx's place. The Sheriff's investigation is in: no stabbing. The party was the story.\n\nTag someone who was there! 👇\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #Halloween #HollywoodNewsAccess"
+  },
+  {
+   "id": "skvlk26-reel-gospel",
+   "brand": "Gospel News Access",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-reel-gospel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-release-gospel.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "A community celebrating together. 🙏🎉\n\nSKVLK Fest 2026 brought thousands of young people and families to celebrate Anelise's 18th birthday. The Sheriff's investigation found no stabbing, and the record has been set straight.\n\nOfficial release: prstarpower.com/statement-skvlk-fest-2026.html\n(Disclosure: PR STARPOWER, the festival's publicist, is owned by this outlet's publisher.)\n\n#SKVLKFest #SKVLKFest2026 #JamieFoxx #Halloween #GospelNewsAccess"
+  },
+  {
+   "id": "skvlk26-fun-hna",
+   "brand": "Hollywood News Access",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-fun-reel.mp4",
+   "image": "https://hollywoodnewsaccess.com/img/skvlk-2026-fun-montage.jpg",
+   "link": "https://hollywoodnewsaccess.com/skvlk-fest-2026-400-security-buses-families-grateful.html",
+   "caption": "400 security guards. Shuttle buses for families. Rides all night. 🎢✨\n\nInside the love behind Jamie Foxx's SKVLK Fest for Anelise's 18th birthday, and why parents went home grateful.\n\nEXCLUSIVE: hollywoodnewsaccess.com\n\nWere you there with your kids? 👇\n\n#SKVLKFest #JamieFoxx #HappyBirthday #Halloween #HollywoodNewsAccess"
+  },
+  {
+   "id": "skvlk26-faith-gna",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/skvlk-2026-faith-montage.jpg",
+   "link": "https://gospelnewsaccess.com/story/skvlk-fest-2026-faith-family-love-behind-jamie-foxx-party.html",
+   "caption": "Faith, family and 400 guards. 🙏\n\nBelievers worked alongside Jamie Foxx's team, buses carried families in, and parents went home grateful. The love behind Anelise's 18th birthday festival.\n\n\"Let all that you do be done in love.\" 1 Corinthians 16:14\n\nRead it at gospelnewsaccess.com\n\n#GospelNewsAccess #Faith #Family #JamieFoxx #GoodNews"
+  },
+  {
+   "id": "skvlk26-fun-gna",
+   "brand": "Gospel News Access",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-fun-reel.mp4",
+   "image": "https://gospelnewsaccess.com/assets/img/skvlk-2026-faith-montage.jpg",
+   "link": "https://gospelnewsaccess.com/press/skvlk-fest-2026-sheriff-investigation-no-stabbing.html",
+   "caption": "Joy, not a rumor. 🎢🙏\n\nRides, music and thousands of young people celebrating Anelise's 18th. And the Sheriff's investigation confirms: no one was stabbed.\n\nOfficial press release in our Press Room: gospelnewsaccess.com\n\n#GospelNewsAccess #SKVLKFest #GoodNews #Truth"
+  },
+  {
+   "id": "skvlk26-fun-nwh",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-fun-reel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-montage.jpg",
+   "link": "https://newswirehollywood.com/pr-skvlk-fest-2026-sheriff-investigation-no-stabbing.html",
+   "caption": "PRESS RELEASE: Sheriff's investigation finds no stabbing at Jamie Foxx's SKVLK Fest Halloween party.\n\nThe Ventura County Sheriff's Office confirmed the young man \"was not assaulted with a knife.\" Photos and video available for editorial use.\n\nFull release: newswirehollywood.com/pressroom.html\n\n#SKVLKFest #JamieFoxx #PressRelease #NewswireHollywood"
+  },
+  {
+   "id": "skvlk26-fun-prs",
+   "brand": "PR STARPOWER",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-fun-reel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-montage.jpg",
+   "link": "https://prstarpower.com/statement-skvlk-fest-2026.html",
+   "caption": "Rides all night. Thousands of friends. One big celebration. 🎢✦\n\nSKVLK Fest 2026 for Anelise's 18th, with 400+ security guards and shuttle buses for families. And for the record: the Sheriff found no stabbing.\n\nOfficial release: prstarpower.com\n\n#SKVLKFest #PRSTARPOWER #JamieFoxx #Publicity"
+  },
+  {
+   "id": "bnd-20261111-ramayana-uk-reel-nwh",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/ramayana-first-indian-film-number-one-uk-ireland-box-office-reel.mp4",
+   "image": "https://newswirehollywood.com/img/ramayana-first-indian-film-number-one-uk-ireland-box-office.jpg",
+   "link": "https://newswirehollywood.com/ramayana-first-indian-film-number-one-uk-ireland-box-office.html",
+   "caption": "No Indian film had ever opened No. 1 in the UK. Ramayana just did it. 🏆\n\n£2.1M opening in the UK and Ireland (Variety), about $55.7M worldwide (Deadline), and Part Two lands Diwali 2027.\n\nFull story: newswirehollywood.com\nPhoto: Bollywood Hungama, CC BY 3.0, via Wikimedia Commons\n\n#BreakingNews #Hollywood #Ramayana #RanbirKapoor #Yash #SaiPallavi #BoxOffice #NewswireHollywood"
+  },
+  {
+   "id": "bnd-20261111-usher-brown-sofi-reel-hna",
+   "brand": "Hollywood News Access",
+   "video": "https://newswirehollywood.com/video/usher-chris-brown-cancel-sofi-november-16-feud-reports-reel.mp4",
+   "image": "https://hollywoodnewsaccess.com/img/usher-chris-brown-cancel-sofi-november-16-feud-reports.jpg",
+   "link": "https://hollywoodnewsaccess.com/usher-chris-brown-cancel-sofi-november-16-feud-reports.html",
+   "caption": "One SoFi night is still on. The other one is gone. 👀\n\nUsher and Chris Brown's Nov 16 show is canceled (TMZ), Miami Dec 6 is off too, and Nov 15 is still happening. Feud? That's what TMZ's sources say. Neither singer has commented.\n\nGoing on the 15th? Tell us 👇\nPhoto: Eli Watson, CC BY 2.0, via Wikimedia Commons\n\n#BreakingNews #Hollywood #Usher #ChrisBrown #RnBTour #SoFiStadium #HollywoodNewsAccess"
+  },
+  {
+   "id": "bnd-20261111-gospel-of-christmas-reel-gna",
+   "brand": "Gospel News Access",
+   "video": "https://newswirehollywood.com/video/tyler-perry-gospel-of-christmas-netflix-reel.mp4",
+   "image": "https://gospelnewsaccess.com/assets/img/tyler-perry-gospel-of-christmas-netflix.jpg",
+   "link": "https://gospelnewsaccess.com/story/tyler-perry-gospel-of-christmas-netflix-fantasia-tank-kirk-franklin.html",
+   "caption": "Tyler Perry says this was the hardest film he's ever made. 🙏\n\n\"The Gospel of Christmas\" is on Netflix today: Fantasia and Tank star, Kirk Franklin produced the music, and gospel legends fill the cast. Perry told The Christian Post he felt \"under attack\" making it.\n\nWatching tonight? 👇\nPhoto: PhilipRomanoPhoto, CC BY-SA 4.0, via Wikimedia Commons\n\n#BreakingNews #Hollywood #TylerPerry #TheGospelOfChristmas #Fantasia #KirkFranklin #GospelMusic #GospelNewsAccess"
+  },
+  {
+   "id": "skvlk26-am-reel-nwh",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-morning-reel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-morning-poster.jpg",
+   "link": "https://newswirehollywood.com/pr-skvlk-fest-2026-community-thanks.html",
+   "caption": "Thank you, community. 🎃✨\n\nThousands of young people celebrated Anelise's 18th at SKVLK Fest, with 400+ security guards and shuttle buses for families, according to organizers. And the Ventura County Sheriff confirms: no one was stabbed.\n\nThe official release: newswirehollywood.com\n\n#SKVLKFest #JamieFoxx #NoStabbing #Community #NewswireHollywood #PressRelease"
+  },
+  {
+   "id": "skvlk26-am-quote-nwh",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-quote-card.jpg",
+   "link": "https://newswirehollywood.com/pr-skvlk-fest-2026-community-thanks.html",
+   "not_before": "2026-11-11T16:00",
+   "caption": "The official record. ⚖️\n\nVentura County Sheriff's Office: the young man at SKVLK Fest \"was not assaulted with a knife.\" No one was stabbed.\n\nRead the release and the Sheriff's report: newswirehollywood.com\n\nShare the truth. 🔁\n\n#SKVLKFest #JamieFoxx #FactCheck #TheRecord #NewswireHollywood #PressRelease"
+  },
+  {
+   "id": "skvlk26-am-photo-nwh",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-montage.jpg",
+   "link": "https://newswirehollywood.com/pr-skvlk-fest-2026-community-thanks.html",
+   "not_before": "2026-11-11T19:30",
+   "caption": "What SKVLK Fest really looked like. 🎢🎤\n\nRides all night, a packed main stage and a father who opened his home so his daughter could celebrate her 18th with her community. Families say thank you.\n\nnewswirehollywood.com\n\nWere you there? Drop your favorite moment 👇\n\n#SKVLKFest #JamieFoxx #HappyBirthday #NewswireHollywood #PressRelease"
+  },
+  {
+   "id": "skvlk26-am-reel-hna",
+   "brand": "Hollywood News Access",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-morning-reel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-morning-poster.jpg",
+   "link": "https://hollywoodnewsaccess.com/skvlk-fest-2026-400-security-buses-families-grateful.html",
+   "caption": "Thank you, community. 🎃✨\n\nThousands of young people celebrated Anelise's 18th at SKVLK Fest, with 400+ security guards and shuttle buses for families, according to organizers. And the Ventura County Sheriff confirms: no one was stabbed.\n\nThe official release: hollywoodnewsaccess.com\n\n#SKVLKFest #JamieFoxx #NoStabbing #Community #HollywoodNewsAccess #Celebrity"
+  },
+  {
+   "id": "skvlk26-am-quote-hna",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-quote-card.jpg",
+   "link": "https://hollywoodnewsaccess.com/skvlk-fest-2026-400-security-buses-families-grateful.html",
+   "not_before": "2026-11-11T16:00",
+   "caption": "The official record. ⚖️\n\nVentura County Sheriff's Office: the young man at SKVLK Fest \"was not assaulted with a knife.\" No one was stabbed.\n\nRead the release and the Sheriff's report: hollywoodnewsaccess.com\n\nShare the truth. 🔁\n\n#SKVLKFest #JamieFoxx #FactCheck #TheRecord #HollywoodNewsAccess #Celebrity"
+  },
+  {
+   "id": "skvlk26-am-photo-hna",
+   "brand": "Hollywood News Access",
+   "image": "https://hollywoodnewsaccess.com/img/skvlk-2026-fun-montage.jpg",
+   "link": "https://hollywoodnewsaccess.com/skvlk-fest-2026-400-security-buses-families-grateful.html",
+   "not_before": "2026-11-11T19:30",
+   "caption": "What SKVLK Fest really looked like. 🎢🎤\n\nRides all night, a packed main stage and a father who opened his home so his daughter could celebrate her 18th with her community. Families say thank you.\n\nhollywoodnewsaccess.com\n\nWere you there? Drop your favorite moment 👇\n\n#SKVLKFest #JamieFoxx #HappyBirthday #HollywoodNewsAccess #Celebrity"
+  },
+  {
+   "id": "skvlk26-am-reel-gna",
+   "brand": "Gospel News Access",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-morning-reel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-morning-poster.jpg",
+   "link": "https://gospelnewsaccess.com/press/skvlk-fest-2026-community-thanks.html",
+   "caption": "Thank you, community. 🎃✨\n\nThousands of young people celebrated Anelise's 18th at SKVLK Fest, with 400+ security guards and shuttle buses for families, according to organizers. And the Ventura County Sheriff confirms: no one was stabbed.\n\nThe official release: gospelnewsaccess.com\n\n#SKVLKFest #JamieFoxx #NoStabbing #Community #GospelNewsAccess #GoodNews #Faith"
+  },
+  {
+   "id": "skvlk26-am-reel-prs",
+   "brand": "PR STARPOWER",
+   "video": "https://newswirehollywood.com/video/skvlk-2026-morning-reel.mp4",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-morning-poster.jpg",
+   "link": "https://prstarpower.com/news-skvlk-fest-2026-community-thanks.html",
+   "caption": "Thank you, community. 🎃✨\n\nThousands of young people celebrated Anelise's 18th at SKVLK Fest, with 400+ security guards and shuttle buses for families, according to organizers. And the Ventura County Sheriff confirms: no one was stabbed.\n\nThe official release: prstarpower.com\n\n#SKVLKFest #JamieFoxx #NoStabbing #Community #PRSTARPOWER #Publicity"
+  },
+  {
+   "id": "skvlk26-am-quote-prs",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/skvlk-2026-sheriff-quote-card.jpg",
+   "link": "https://prstarpower.com/news-skvlk-fest-2026-community-thanks.html",
+   "not_before": "2026-11-11T16:00",
+   "caption": "The official record. ⚖️\n\nVentura County Sheriff's Office: the young man at SKVLK Fest \"was not assaulted with a knife.\" No one was stabbed.\n\nRead the release and the Sheriff's report: prstarpower.com\n\nShare the truth. 🔁\n\n#SKVLKFest #JamieFoxx #FactCheck #TheRecord #PRSTARPOWER #Publicity"
+  },
+  {
+   "id": "skvlk26-am-photo-prs",
+   "brand": "PR STARPOWER",
+   "image": "https://prstarpower.com/images/skvlk26/community-photos.jpg",
+   "link": "https://prstarpower.com/news-skvlk-fest-2026-community-thanks.html",
+   "not_before": "2026-11-11T19:30",
+   "caption": "What SKVLK Fest really looked like. 🎢🎤\n\nRides all night, a packed main stage and a father who opened his home so his daughter could celebrate her 18th with her community. Families say thank you.\n\nprstarpower.com\n\nWere you there? Drop your favorite moment 👇\n\n#SKVLKFest #JamieFoxx #HappyBirthday #PRSTARPOWER #Publicity"
+  },
+  {
+   "id": "gna-charts-launch-1",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/gna-charts-launch.jpg",
+   "link": "https://gospelnewsaccess.com/press/gna-charts-launch-music-submissions.html",
+   "not_before": "2026-11-11T17:30",
+   "caption": "Introducing THE GNA CHARTS. 🎶👑\n\nGospel and Christian music, measured honestly, every Tuesday at noon Pacific. And chart positions are never for sale.\n\nArtists and labels: get ready to submit your music. Details at gospelnewsaccess.com 🔗\n\nTag a gospel artist who needs to see this 👇\n\n#GNACharts #GospelMusic #ChristianMusic #NewGospelMusic #GospelArtist #Worship #IndependentArtist #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-kirk-franklin-reel",
+   "brand": "Gospel News Access",
+   "video": "https://newswirehollywood.com/video/kirk-franklin-ebony-power-100-reel.mp4",
+   "image": "https://gospelnewsaccess.com/assets/img/kirk-franklin-ebony-power-100-2026.jpg",
+   "link": "https://gospelnewsaccess.com/story/kirk-franklin-ebony-power-100-debbie-allen-i-am-what-i-am.html",
+   "not_before": "2026-11-11T16:30",
+   "caption": "Kirk Franklin turned the Ebony Power 100 into church. 🙌\n\nHe opened Monday's gala with \"Revolution,\" danced with Debbie Allen in the clip everybody is replaying, dropped his first double album \"I Am What I Am,\" and his music fills Netflix's \"The Gospel of Christmas.\" \"Praise him with the timbrel and dance\" (Psalm 150:4).\n\nWhich Kirk Franklin song carried you this year? Tell us below.\n\nFollow @gospelnewsaccess and join the GNA family for good news every day. More at gospelnewsaccess.com\n\nPhoto: CL Holly, CC BY 2.0, via Wikimedia Commons\n\n#KirkFranklin #GospelMusic #EbonyPower100 #IAmWhatIAm #Worship #ChristianMusic #GoodNews #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-cogic-convocation",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/cogic-holy-convocation-2026-mason-temple.jpg",
+   "link": "https://gospelnewsaccess.com/story/cogic-118th-holy-convocation-st-louis-answering-the-call.html",
+   "not_before": "2026-11-11T18:00",
+   "caption": "It started with an all-night prayer. 🙏\n\nThe Church of God in Christ closed its 118th Holy Convocation in St. Louis after eight days of preaching, praise and \"Answering the Call.\" Presiding Bishop J. Drew Sheard urged the saints to \"discern between what is trending and what is truth,\" as reported by the St. Louis American. \"Here am I; send me\" (Isaiah 6:8).\n\nSaints, what word from Convocation is still in your spirit?\n\nFollow @gospelnewsaccess and join the GNA family for good news every day. More at gospelnewsaccess.com\n\nPhoto: Mason Temple, Memphis. Alguyton, CC0, via Wikimedia Commons\n\n#COGIC #HolyConvocation #BlackChurch #Pentecostal #Faith #Jesus #ChurchFamily #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-prayer-requests",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/gna-prayer-requests-card.jpg",
+   "link": "https://gospelnewsaccess.com/",
+   "not_before": "2026-11-11T19:00",
+   "caption": "Drop a prayer request. We're praying with you. 🙏\n\nWhatever you are carrying today, you don't have to carry it alone. Leave it in the comments, GNA family, and take a moment to pray for the person above you. \"In every thing by prayer and supplication with thanksgiving let your requests be made known unto God\" (Philippians 4:6).\n\nFollow @gospelnewsaccess and join the GNA family for good news every day. More at gospelnewsaccess.com\n\nPhoto: Walter Giannetti, CC BY-SA 4.0, via Wikimedia Commons\n\n#Prayer #PrayerRequest #Faith #Jesus #PrayerWorks #ChristianCommunity #GoodNews #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-pope-leo-argentina",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/pope-leo-argentina-2026-popemobile.jpg",
+   "link": "https://gospelnewsaccess.com/story/pope-leo-argentina-youth-vigil-who-told-you-it-was-too-late.html",
+   "not_before": "2026-11-11T20:30",
+   "caption": "\"Who told you it was too late?\" 🌎\n\nAbout a million young people heard Pope Leo XIV ask that question in Buenos Aires, and answer it: no one has \"fallen so low that Christ cannot raise them up,\" as Vatican News reported. \"But when he was yet a great way off, his father saw him, and had compassion, and ran\" (Luke 15:20).\n\nWho are you praying for to come home? Tell us below.\n\nFollow @gospelnewsaccess and join the GNA family for good news every day. More at gospelnewsaccess.com\n\nPhoto: Gobierno de la Ciudad de Buenos Aires, CC BY 2.5 AR, via Wikimedia Commons\n\n#PopeLeoXIV #Argentina #Faith #Jesus #Hope #NeverTooLate #GoodNews #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-israel-houghton-india",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/israel-houghton-worship-2026.jpg",
+   "link": "https://gospelnewsaccess.com/story/israel-houghton-new-breed-tura-meghalaya-gospel-fest-grammy-nominations.html",
+   "not_before": "2026-11-11T22:00",
+   "caption": "Worship has no borders. 🎸\n\nIsrael Houghton and New Breed led a stadium night of praise in Tura, Meghalaya, India, wearing traditional Garo attire. Next Monday he helps reveal the 2027 Grammy nominations. \"A great multitude... of all nations, and kindreds, and people, and tongues\" (Revelation 7:9).\n\nWhere in the world would you love to worship? Tell us below.\n\nFollow @gospelnewsaccess and join the GNA family for good news every day. More at gospelnewsaccess.com\n\nPhoto: ARIC2006, CC BY-SA 3.0, via Wikimedia Commons\n\n#IsraelHoughton #NewBreed #Worship #GospelMusic #India #Grammys #ChristianMusic #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-chosen-s6-watchlist",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/the-chosen-season-6-jonathan-roumie.jpg",
+   "link": "https://gospelnewsaccess.com/story/the-chosen-season-6-prime-video-faith-watchlist-promised-land.html",
+   "not_before": "2026-11-11T23:30",
+   "caption": "Saturday, \"The Chosen\" arrives at the cross. ✝️\n\nSeason 6 covers Jesus' final day, with three episodes on Prime Video November 15. Plus a Moses workplace comedy, Fantasia in \"The Gospel of Christmas\" and more on your faith watchlist this week. \"It is finished\" (John 19:30).\n\nWhat are you watching first, and who are you watching with?\n\nFollow @gospelnewsaccess and join the GNA family for good news every day. More at gospelnewsaccess.com\n\nPhoto: Movieguide, CC BY-SA 2.0, via Wikimedia Commons\n\n#TheChosen #FaithTV #Jesus #PrimeVideo #ChristianMovies #GospelOfChristmas #GoodNews #GospelNewsAccess"
+  },
+  {
+   "id": "gna-20261111-welcome-family",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/gna-welcome-family-card.jpg",
+   "link": "https://gospelnewsaccess.com/",
+   "not_before": "2026-11-12T01:30",
+   "caption": "Welcome to the GNA family. 💛\n\nGospel music, the church, faith around the world and the good news nobody else is telling, all in one place. Follow @gospelnewsaccess, turn on notifications, and share this with someone who needs good news today. \"How beautiful upon the mountains are the feet of him that bringeth good tidings\" (Isaiah 52:7).\n\nNew here? Say hello and tell us where you're watching from.\n\nVisit gospelnewsaccess.com\n\nPhoto: LEEDS 2023 / JMA Photography, CC BY-SA 2.0, via Wikimedia Commons\n\n#GospelNewsAccess #GoodNews #GospelMusic #Faith #Jesus #Worship #ChristianCommunity #Blessed"
+  },
+  {
+   "id": "freda-motown-nwh-reel",
+   "brand": "Newswire Hollywood",
+   "not_before": "2026-11-19T01:07",
+   "image": "https://newswirehollywood.com/img/freda-motown-veterans-ig-nwh.jpg",
+   "video": "https://newswirehollywood.com/video/freda-payne-motown-for-veterans-reel-nwh.mp4",
+   "caption": "Freda Payne sings for veterans 🎖️\n\nThe “Band of Gold” legend joins the Former Ladies of the Supremes, Glenn Leonard's Temptations Revue and Jr. Walker's All-Star Band at the Motown for Veterans Benefit Concert.\n\n📅 Fri., Jan. 8, 2027 · 7 PM\n📍 Mullett Arena, Tempe, Ariz.\n💛 Proceeds: Green Homes for Vets\n🎟️ Tickets on Ticketmaster (link in story)\n\nFull story: newswirehollywood.com\n\nPhoto: courtesy of Freda Payne / PR STARPOWER. PR STARPOWER represents Freda Payne.\n\n#FredaPayne #BandOfGold #Motown #Veterans #NewswireHollywood",
+   "link": "https://newswirehollywood.com/freda-payne-motown-for-veterans-tempe.html"
+  },
+  {
+   "id": "freda-motown-hna-card",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/freda-motown-veterans-ig-hna.jpg",
+   "caption": "Freda Payne sings for veterans 🎖️\n\nThe “Band of Gold” legend joins the Former Ladies of the Supremes, Glenn Leonard's Temptations Revue and Jr. Walker's All-Star Band at the Motown for Veterans Benefit Concert.\n\n📅 Fri., Jan. 8, 2027 · 7 PM\n📍 Mullett Arena, Tempe, Ariz.\n💛 Proceeds: Green Homes for Vets\n🎟️ Tickets on Ticketmaster (link in story)\n\nPhoto: courtesy of Freda Payne / PR STARPOWER. PR STARPOWER represents Freda Payne.\n\n#FredaPayne #BandOfGold #Motown #Supremes #HollywoodNewsAccess",
+   "link": "https://newswirehollywood.com/freda-payne-motown-for-veterans-tempe.html"
+  },
+  {
+   "id": "freda-motown-hna-reel",
+   "brand": "Hollywood News Access",
+   "not_before": "2026-11-19T03:37",
+   "image": "https://newswirehollywood.com/img/freda-motown-veterans-ig-hna.jpg",
+   "video": "https://newswirehollywood.com/video/freda-payne-motown-for-veterans-reel-hna.mp4",
+   "caption": "At 84, still booking arenas. 🎤 Freda Payne plays the Motown for Veterans Benefit Concert, Jan. 8 at Mullett Arena in Tempe, with the Former Ladies of the Supremes and the Temptations Revue. Proceeds help build homes for returning combat veterans.\n\nWho's going? 👇\n\n#FredaPayne #Motown #Veterans #HollywoodNewsAccess",
+   "link": "https://newswirehollywood.com/freda-payne-motown-for-veterans-tempe.html"
+  },
+  {
+   "id": "freda-motown-gna-reel",
+   "brand": "Gospel News Access",
+   "not_before": "2026-11-19T02:07",
+   "image": "https://newswirehollywood.com/img/freda-motown-veterans-ig-gna.jpg",
+   "video": "https://newswirehollywood.com/video/freda-payne-motown-for-veterans-reel-gna.mp4",
+   "caption": "“I am so blessed to see another year and still be working. I thank God for that.” — Freda Payne\n\nAt 84, she's putting that gratitude to work: Freda Payne sings at the Motown for Veterans Benefit Concert, Jan. 8 at Mullett Arena in Tempe, Ariz. Proceeds help Green Homes for Vets build homes for returning combat service men and women.\n\nWho is the veteran you're praying for this season? 🙏\n\nGospel News Access is in the same media group as PR STARPOWER, which represents Freda Payne.\n\n#FredaPayne #Veterans #Gratitude #GospelNewsAccess",
+   "link": "https://gospelnewsaccess.com/story/freda-payne-motown-for-veterans-tempe-thank-god-still-working.html"
+  },
+  {
+   "id": "freda-motown-prs-card",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/freda-motown-veterans-ig-prs.jpg",
+   "caption": "CLIENT NEWS ✦ Our client Freda Payne will perform at the Motown for Veterans Benefit Concert on Friday, Jan. 8, 2027, at Mullett Arena in Tempe, Ariz., alongside the Former Ladies of the Supremes, Glenn Leonard's Temptations Revue and Jr. Walker's All-Star Band. Proceeds benefit Green Homes for Vets.\n\nPress release and photos in the link. Media requests: info@prstarpower.com\n\n#FredaPayne #PRSTARPOWER #Motown #Veterans",
+   "link": "https://newswirehollywood.com/pr-freda-payne-motown-for-veterans.html"
+  },
+  {
+   "id": "freda-motown-prs-reel",
+   "brand": "PR STARPOWER",
+   "not_before": "2026-11-19T04:07",
+   "image": "https://newswirehollywood.com/img/freda-motown-veterans-ig-prs.jpg",
+   "video": "https://newswirehollywood.com/video/freda-payne-motown-for-veterans-reel-prs.mp4",
+   "caption": "Jan. 8 ✦ Freda Payne sings for veterans at Mullett Arena, Tempe. Tickets on Ticketmaster. Press release and high-res photos: newswirehollywood.com\n\n#FredaPayne #PRSTARPOWER #Motown #Veterans",
+   "link": "https://newswirehollywood.com/pr-freda-payne-motown-for-veterans.html"
+  },
+  {
+   "id": "nwh-20261119-tevin50-reel",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/tevin-campbell-50th-reel-newswire.mp4",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-card-newswire.jpg",
+   "link": "https://newswirehollywood.com/tevin-campbell-50th-birthday-party-los-angeles.html",
+   "not_before": "2026-11-19T00:30",
+   "caption": "Most people get a cake for their 50th. Tevin Campbell gave the room a show. 🎤\n\nThe Quincy Jones discovery behind \"Can We Talk\" and \"Tell Me What You Want Me to Do\" celebrated his 50th birthday with a packed party in Los Angeles on Saturday, Nov 14, and took the mic for his guests. Newswire Hollywood was in the room.\n\nWhich Tevin song is your all-time favorite? 👇\n\nFull story: newswirehollywood.com (link in bio)\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #RnB #90sRnB #NewswireHollywood"
+  },
+  {
+   "id": "hna-20261119-tevin50-reel",
+   "brand": "Hollywood News Access",
+   "video": "https://newswirehollywood.com/video/tevin-campbell-50th-reel-hna.mp4",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-card-hna.jpg",
+   "link": "https://newswirehollywood.com/tevin-campbell-50th-birthday-party-los-angeles.html",
+   "not_before": "2026-11-19T00:30",
+   "caption": "Can we talk about this birthday party? 🎂🎤\n\nTevin Campbell turned 50 and celebrated with a full house of friends, family and fans in Los Angeles on Saturday, Nov 14. Then the birthday boy grabbed the mic and SANG.\n\nDrop a birthday wish for Tevin below. 👇\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #RnB #CelebrityNews #HollywoodNewsAccess"
+  },
+  {
+   "id": "gna-20261119-tevin50-reel",
+   "brand": "Gospel News Access",
+   "video": "https://newswirehollywood.com/video/tevin-campbell-50th-reel-gospel.mp4",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-card-gospel.jpg",
+   "link": "https://newswirehollywood.com/tevin-campbell-50th-birthday-party-los-angeles.html",
+   "not_before": "2026-11-19T00:30",
+   "caption": "He gave God the glory. 🙏\n\nTevin Campbell turned 50, and many believers came out to celebrate with him in Los Angeles on Saturday, Nov 14. Tevin loves God, and he personally thanked God for his birthday, according to Gospel News Access publisher Terry Bryant, who was there. Then he picked up the mic and sang.\n\n\"Every good gift and every perfect gift is from above\" (James 1:17).\n\nLeave a birthday blessing for Tevin below. 👇\n\nFollow @gospelnewsaccess for good news every day.\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #Gospel #Faith #GodIsGood #GospelNewsAccess"
+  },
+  {
+   "id": "prs-20261119-tevin50-reel",
+   "brand": "PR STARPOWER",
+   "video": "https://newswirehollywood.com/video/tevin-campbell-50th-reel-prs.mp4",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-card-prs.jpg",
+   "link": "https://prstarpower.com/news-tevin-campbell-50th-durability.html",
+   "not_before": "2026-11-19T01:40",
+   "caption": "A full room is a market signal. ✨\n\nTevin Campbell celebrated his 50th birthday in Los Angeles on Saturday, Nov 14, and sang for his guests. Thirty-seven years after Quincy Jones put him on \"Tomorrow,\" people still show up for that voice. That is not nostalgia. That is durability.\n\nWe were in the room. Our take: prstarpower.com (link in bio)\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #RnB #PRSTARPOWER #HollywoodPR"
+  },
+  {
+   "id": "nwh-20261119-tevin50-photo",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-party-photo-4x5.jpg",
+   "link": "https://newswirehollywood.com/tevin-campbell-50th-birthday-party-los-angeles.html",
+   "not_before": "2026-11-19T03:40",
+   "caption": "50 looks good on him. 📸\n\nTevin Campbell (left) at his 50th birthday party in Los Angeles on Saturday night. From a kid singing lead for Quincy Jones in 1989 to Grammy nominations for \"Round and Round\" and \"Can We Talk,\" this is a career worth celebrating.\n\n\"Can We Talk\" or \"Tell Me What You Want Me to Do\"? Vote below. 👇\n\nFull story: newswirehollywood.com (link in bio)\n\nPhoto: Newswire Hollywood / supplied by Terry Bryant\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #RnB #NewswireHollywood"
+  },
+  {
+   "id": "hna-20261119-tevin50-photo",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-save-the-date-4x5.jpg",
+   "link": "https://newswirehollywood.com/tevin-campbell-50th-birthday-party-los-angeles.html",
+   "not_before": "2026-11-19T03:40",
+   "caption": "Now THIS is how you announce a 50th. 🔥\n\nTevin Campbell's save-the-date: a phoenix in flames, gold letters, November 14, 2026, Los Angeles. The party lived up to it, with a packed room and the birthday boy singing for his guests.\n\nWhat would YOUR 50th theme be? Tell us. 👇\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #RnB #PartyGoals #HollywoodNewsAccess"
+  },
+  {
+   "id": "gna-20261119-tevin50-photo",
+   "brand": "Gospel News Access",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-party-photo-4x5.jpg",
+   "link": "https://newswirehollywood.com/tevin-campbell-50th-birthday-party-los-angeles.html",
+   "not_before": "2026-11-19T03:40",
+   "caption": "Fifty years of God's grace. 💛\n\nTevin Campbell (left) celebrating his 50th birthday in Los Angeles. Many Christians were in the room, and Tevin thanked God for his birthday, according to Gospel News Access publisher Terry Bryant, who attended. \"This is the day which the Lord hath made; we will rejoice and be glad in it\" (Psalm 118:24).\n\nType \"Happy birthday, Tevin\" and share a blessing. 🙏\n\nPhoto: supplied by Terry Bryant\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #Gospel #Faith #GodIsGood #GospelNewsAccess"
+  },
+  {
+   "id": "prs-20261119-tevin50-photo",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/tevin-campbell-50th/tevin-campbell-50th-party-photo-4x5.jpg",
+   "link": "https://prstarpower.com/news-tevin-campbell-50th-durability.html",
+   "not_before": "2026-11-19T04:40",
+   "caption": "Happy 50th, Tevin Campbell. 🥂\n\nA full room in Los Angeles on Saturday night for one of R&B's great voices. Thank you for the music, and for the song.\n\nPhoto: supplied by Terry Bryant\n\n#TevinCampbell #Tevin50 #HappyBirthdayTevin #RnB #PRSTARPOWER"
+  },
+  {
+   "id": "nwh-20261121-kinglarry-feed",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/king-larry/king-larry-graphic-newswire.jpg",
+   "link": "https://newswirehollywood.com/king-larry-party-god-life-of-party-tour.html",
+   "not_before": "2026-11-21T01:30",
+   "collaborators": [
+    "iampartygawddd"
+   ],
+   "caption": "New music, new tour. King Larry \"The Party God\" is coming off a standout season in LA and Vegas, and The Life of Party Tour is next. Full story at the link in bio.\n\n@iampartygawddd #ThePartyGod #KingLarry #TeamPartyyy #LifeOfPartyTour #NewMusic",
+   "facebook_caption": "New music, new tour. King Larry \"The Party God\" is coming off a standout season in Los Angeles and Las Vegas, and The Life of Party Tour is next. Read the full story: https://newswirehollywood.com/king-larry-party-god-life-of-party-tour.html\n\n#ThePartyGod #LifeOfPartyTour"
+  },
+  {
+   "id": "nwh-20261121-kinglarry-story",
+   "brand": "Newswire Hollywood",
+   "image": "https://newswirehollywood.com/img/king-larry/king-larry-graphic-story.jpg",
+   "not_before": "2026-11-21T01:45",
+   "instagram_story": true,
+   "facebook": false,
+   "caption": "Story: King Larry, The Life of Party Tour"
+  },
+  {
+   "id": "hna-20261121-kinglarry-feed",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/king-larry/king-larry-graphic-hna.jpg",
+   "link": "https://hollywoodnewsaccess.com/king-larry-party-god-life-of-party-tour-press-release.html",
+   "not_before": "2026-11-21T02:30",
+   "collaborators": [
+    "iampartygawddd"
+   ],
+   "caption": "From the studio to the biggest parties in Hollywood. King Larry \"The Party God\" is turning nights into moments, and his single \"Emotion Potion\" is the soundtrack. Tour news coming soon.\n\n@iampartygawddd #ThePartyGod #EmotionPotion #KingLarry #LifeOfPartyTour #NewMusic",
+   "facebook_caption": "From the studio to the biggest parties in Hollywood. King Larry \"The Party God\" just announced The Life of Party Tour. Read the release: https://hollywoodnewsaccess.com/king-larry-party-god-life-of-party-tour-press-release.html\n\n#EmotionPotion #ThePartyGod"
+  },
+  {
+   "id": "hna-20261121-kinglarry-story",
+   "brand": "Hollywood News Access",
+   "image": "https://newswirehollywood.com/img/king-larry/king-larry-graphic-hna.jpg",
+   "not_before": "2026-11-21T02:45",
+   "instagram_story": true,
+   "facebook": false,
+   "caption": "Story: Emotion Potion"
+  },
+  {
+   "id": "prs-20261121-kinglarry-feed",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/king-larry/king-larry-graphic-prstarpower.jpg",
+   "link": "https://prstarpower.com/news-king-larry-life-of-party-tour.html",
+   "not_before": "2026-11-21T03:30",
+   "collaborators": [
+    "iampartygawddd"
+   ],
+   "caption": "Client spotlight: King Larry \"The Party God.\" Artist, entertainer and connector. Congratulations on a big season, and we're proud to be part of what's next.\n\n@iampartygawddd #PRStarPower #ClientSpotlight #ThePartyGod #TeamPartyyy #LifeOfPartyTour",
+   "facebook_caption": "Client spotlight: King Larry \"The Party God\" announces The Life of Party Tour. Congratulations on a standout season, and we're proud to be part of what's next. https://prstarpower.com/news-king-larry-life-of-party-tour.html\n\n#PRStarPower #ClientSpotlight"
+  },
+  {
+   "id": "prs-20261121-kinglarry-story",
+   "brand": "PR STARPOWER",
+   "image": "https://newswirehollywood.com/img/king-larry/king-larry-graphic-story.jpg",
+   "not_before": "2026-11-21T03:45",
+   "instagram_story": true,
+   "facebook": false,
+   "caption": "Story: proud of our client"
+  },
+  {
+   "id": "wnp-launch-1",
+   "brand": "World Newswire Press",
+   "image": "https://worldnewswirepress.com/img/blue-marble.jpg",
+   "link": "https://worldnewswirepress.com/world-newswire-press-launches-global-newsroom.html",
+   "caption": "🌍 World Newswire Press is LIVE.\n\nA global newsroom built to give the world a voice: the day's biggest stories from every region, original reporting from our World Desk, and a press room open to the world.\n\nFollow us for the world's stories, all day, from every region.\n\nworldnewswirepress.com\n\n#WorldNews #BreakingNews #GlobalNews #WorldNewswirePress #NewsLaunch"
+  },
+  {
+   "id": "wnp-icj-rohingya-1",
+   "brand": "World Newswire Press",
+   "image": "https://worldnewswirepress.com/img/story-kutupalong.jpg",
+   "link": "https://worldnewswirepress.com/icj-rules-myanmar-committed-genocide-against-rohingya.html",
+   "not_before": "2026-11-21T21:33",
+   "caption": "⚖️ HISTORIC: The World Court has ruled that Myanmar committed genocide against the Rohingya, a first for the International Court of Justice.\n\nWhat the ruling means and what happens next, from our World Desk.\n\nworldnewswirepress.com\n\n#ICJ #Rohingya #Myanmar #HumanRights #WorldNews #BreakingNews #GlobalNews #WorldNewswirePress"
+  },
+  {
+   "id": "wnp-kyiv-bridges-1",
+   "brand": "World Newswire Press",
+   "image": "https://worldnewswirepress.com/img/story-kyiv-podil-bridge.jpg",
+   "link": "https://worldnewswirepress.com/russia-strikes-kyiv-bridges-dnipro.html",
+   "not_before": "2026-11-21T23:33",
+   "caption": "🇺🇦 Russian missiles hit three Kyiv bridges over the Dnipro in a second strike on the city's crossings.\n\nThe latest from Ukraine on our World Desk.\n\nworldnewswirepress.com\n\n#Ukraine #Kyiv #Russia #Europe #WorldNews #BreakingNews #GlobalNews #WorldNewswirePress"
+  },
+  {
+   "id": "wnp-cop31-1",
+   "brand": "World Newswire Press",
+   "image": "https://worldnewswirepress.com/img/story-antalya.jpg",
+   "link": "https://worldnewswirepress.com/cop31-antalya-climate-talks-overtime-fossil-fuels.html",
+   "not_before": "2026-11-22T01:33",
+   "caption": "🌡️ COP31 runs into overtime in Antalya, and the words 'fossil fuels' have vanished from the draft deal.\n\nWhere the climate talks stand now.\n\nworldnewswirepress.com\n\n#COP31 #Climate #ClimateChange #Turkey #WorldNews #BreakingNews #GlobalNews #WorldNewswirePress"
+  }
+ ]
+}
