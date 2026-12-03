@@ -47,3 +47,9 @@ What broke: after a high-profile event in Nov 2026, the crisis response was stro
 Why: no desk owned the close-out. The agents only did what they were asked, and nobody asked Terry the standard post-event questions.
 Fix: runbook/pr-event-protocol.md plus a standing PR EVENT PROTOCOL rule in CLAUDE.md (intake questions; +24h/+72h/+7d/+30d check-ins; wrap report, recaps, clip book, ledger, invoice). Catch-up plan and private full report in Drive. Outreach emails must be checked for a filled To line before sending.
 Also found Nov 30: the Nov 6 pre-event media advisory to 8 newsrooms was left in Drafts and never sent. Rule added to the protocol: the desk confirms every "ready to send" draft was actually sent (check the Sent folder) within 24 hours.
+
+## Dec 3, 2026 — Front page looked stale; face hidden behind headline
+- **What broke:** (1) The hourly Wire run actually ran about once a day (Dec 1 10:32, Dec 2 08:38, Dec 3 11:09 UTC), so stories sat for a day. (2) Front page kept wire stories up to 7 days old. (3) The same story from three outlets ran three times ("Fish Head Curry"). (4) No time shown on wire stories. (5) Hero headline sat over the left half of the photo, covering Michael Caine's face.
+- **Why:** GitHub's scheduler drops runs at :00 when busy; window and duplicate check were too loose; hero text overlaid the full-width photo.
+- **Fix (wire.py + wire.yml):** run moved to :17; front shows the last 48h (falls back to 7 days only if fewer than 24 stories); same-story check by headline words/quoted title keeps the newest; "Dec 3, 6:26 AM PT" stamp on every wire story; on desktop the hero photo sits on the right 62% with the headline on solid black to its left; on phones the photo sits above the headline.
+- **Still open:** if GitHub keeps skipping runs, add an outside free pinger (cron-job.org) to start the Wire run.

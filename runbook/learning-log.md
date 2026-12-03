@@ -162,3 +162,6 @@ Most big events repeat on a rule, like a birthday that always falls on "the seco
 
 ## Nov 30, 2026 — The close is where PR gets paid
 A big event is like a restaurant dinner: the cooking is the event, the crisis save is the rescue, but the bill comes at the end. If nobody brings the check (thank-yous, recaps, a wrap report, an invoice), the guests leave happy and you get nothing. Top firms run a fixed close-out at 24 hours, 7 days and 30 days. We now do too: runbook/pr-event-protocol.md.
+
+## Dec 3, 2026 — A timer is a request, not a promise
+We told GitHub "rebuild the site every hour." GitHub treats that like a bus timetable on a busy road: at the top of the hour everyone's job is waiting, so it quietly skips some runs. Ours ran about once a day, which is why the front page looked like yesterday's paper. Moving the run to 17 minutes past the hour (off the rush) gets more of them through. Lesson: when something is "scheduled," check the log to see that it actually ran.
