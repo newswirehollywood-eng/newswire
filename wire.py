@@ -110,6 +110,8 @@ def write_ads_txt(dry_run=False):
 LA = timezone(timedelta(hours=-7))
 
 WIRE_WINDOW_DAYS = 7          # house rule: wire items older than this drop off
+FRESH_HOURS = 48              # Terry, Dec 3 2026: the front shows the last 48 hours of news
+FRESH_MIN_ITEMS = 24          # ...unless that leaves fewer stories than this (thin news day)
 FETCH_TIMEOUT = 20            # seconds per feed
 MAX_PER_SECTION = 12
 HOME_WIRE_COUNT = 12
@@ -295,6 +297,41 @@ def parse_date(block):
     return dt.astimezone(timezone.utc)
 
 
+_STOP = set("""the a an and or of to in on for with from at by as is are was were be its it his her their
+this that after over into about new first says said will has have who what how why season series film show
+star stars sets set lead unveils debut debuts series' tv""".split())
+
+
+def story_words(title):
+    """The distinctive words of a headline, used to spot the same story from
+    different outlets (e.g. three trades all reporting one casting)."""
+    quoted = re.findall(r"(?:^|\s)[\'\u2018\u201c\"]([^\'\u2019\u201d\"]{3,60})[\'\u2019\u201d\"]", title)
+    quoted = [q.strip(" ,.:;!?") for q in quoted]
+    words = {w for w in re.findall(r"[a-z0-9]+", title.lower()) if len(w) > 2 and w not in _STOP}
+    return (words, {q.lower() for q in quoted if len(q) > 2})
+
+
+def same_story(a, b):
+    """True when two headlines are about the same thing: they share a quoted
+    title, or most of their distinctive words."""
+    (wa, qa), (wb, qb) = a, b
+    if qa & qb and len(wa & wb) >= 3:
+        return True
+    if not wa or not wb:
+        return False
+    return len(wa & wb) / min(len(wa), len(wb)) >= 0.6
+
+
+def stamp(dt):
+    """Published time in LA, shown on every wire story so readers see it is current."""
+    try:
+        from zoneinfo import ZoneInfo
+        t = dt.astimezone(ZoneInfo("America/Los_Angeles"))
+    except Exception:
+        t = dt.astimezone(LA)
+    return t.strftime("%b %-d, %-I:%M %p PT")
+
+
 def parse_feed(text, source_name):
     """Turn feed XML into item dicts. Regex-based on purpose: real trade feeds
     are frequently not strictly well-formed, and a parser that throws on one
@@ -432,7 +469,8 @@ img{display:block;max-width:100%}
 .lede>.wrap{width:100%}
 .lede-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
 .lede-fill{position:absolute;inset:0}
-@media(max-width:700px){.lede--face{display:block;min-height:0}.lede--face .lede-img{position:relative;inset:auto;display:block;height:auto;aspect-ratio:16/9;opacity:1}.lede--face .lede-shade{display:none}.lede--face .lede-copy{padding:22px 0 30px}}
+@media(min-width:701px){.lede-img{left:auto;width:62%;opacity:.95}.lede-shade{background:linear-gradient(90deg,var(--ink) 0%,var(--ink) 38%,rgba(0,0,0,.55) 52%,rgba(0,0,0,0) 72%),linear-gradient(0deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 40%)}}
+@media(max-width:700px){.lede{display:block;min-height:0}.lede .lede-img{position:relative;inset:auto;display:block;height:auto;aspect-ratio:16/9;opacity:1}.lede .lede-shade{display:none}.lede .lede-copy{padding:22px 0 30px}}
 .lede-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.92) 0%,rgba(0,0,0,.55) 45%,rgba(0,0,0,.15) 100%)}
 .lede-copy{position:relative;padding:60px 0 38px;color:#fff;max-width:26em}
 .lede h1{font-family:var(--hed);font-weight:700;font-size:clamp(2.5rem,6vw,5rem);line-height:.95;letter-spacing:-1.5px;color:#fff;margin:12px 0 14px}
@@ -580,6 +618,8 @@ def lede_html(item, is_ours):
         link_open = '<a href="%s" target="_blank" rel="noopener">' % esc(item["link"])
         link_close = "</a>"
         bits = ["Reported by %s" % esc(item["source"])]
+        if item.get("published"):
+            bits.append(stamp(item["published"]))
         if credit:
             bits.append(credit)
         credit_line = " &middot; ".join(bits)
@@ -636,9 +676,10 @@ def card_html(item, index, is_ours=False):
         head = ('<h3><a href="%s" target="_blank" rel="noopener">%s</a></h3>'
                 % (esc(item["link"]), esc(item["title"])))
         photo_credit = (" &middot; Photo: %s" % esc(item["source"])) if item.get("image") else ""
-        credit = ('<div class="credit"><b>%s</b>%s &middot; <a href="%s" target="_blank" '
+        when = (" &middot; %s" % stamp(item["published"])) if item.get("published") else ""
+        credit = ('<div class="credit"><b>%s</b>%s%s &middot; <a href="%s" target="_blank" '
                   'rel="noopener">Read it there &rarr;</a></div>'
-                  % (esc(item["source"]), photo_credit, esc(item["link"])))
+                  % (esc(item["source"]), when, photo_credit, esc(item["link"])))
         body = esc(item.get("summary", ""))
     return ('<article class="card">%s<div class="tagrow">%s</div>%s<p>%s</p>%s</article>'
             % (shot, tags, head, body, credit))
@@ -1391,6 +1432,8 @@ def main():
     cutoff = now_utc - timedelta(days=WIRE_WINDOW_DAYS)
     fresh, dropped_old = [], 0
     seen_links = set()
+    seen_stories = []
+    items = sorted(items, key=lambda i: i["published"], reverse=True)
     for it in items:
         if it["published"] < cutoff:
             dropped_old += 1
@@ -1398,8 +1441,19 @@ def main():
         if it["link"] in seen_links:
             continue
         seen_links.add(it["link"])
+        # Same story from three outlets reads as a stale, padded front page.
+        # Keep the newest version only (Terry, Dec 3 2026).
+        words = story_words(it["title"])
+        if any(same_story(words, w) for w in seen_stories):
+            continue
+        seen_stories.append(words)
         fresh.append(it)
     fresh.sort(key=lambda i: i["published"], reverse=True)
+    recent_cut = now_utc - timedelta(hours=FRESH_HOURS)
+    recent = [i for i in fresh if i["published"] >= recent_cut]
+    if len(recent) >= FRESH_MIN_ITEMS:
+        dropped_old += len(fresh) - len(recent)
+        fresh = recent
 
     by_section = {slug: [] for slug, _l, _b, _k in SECTIONS}
     unrouted = []

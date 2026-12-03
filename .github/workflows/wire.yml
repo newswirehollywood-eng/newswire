@@ -23,7 +23,7 @@ name: Wire
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"   # off the top of the hour: GitHub skips more runs at :00 (Dec 3 2026)
   workflow_dispatch: {}
 
 permissions:
