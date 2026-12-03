@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check Everything</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a newsroom's pre-broadcast checklist — fast, sure, no fluff
+   IDEA: the producer's run-of-show card ticked off before air
+   PICTURE: the live score meter: working / broken / left, filling as Terry taps
+   COLOUR and TYPE: wire-red on white, ink black; Oswald headlines, Inter body
+   LAYOUT: score band on top, brand cards stacked, one tap per row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0d0d);--ink:light-dark(#141212,#f3efee);--mut:light-dark(#5d5756,#b3aaa8);--line:light-dark(#e6e1e0,#2a2625);--card:light-dark(#faf8f7,#171515);--red:#d4111b;--ok:#0f8a4b;--bad:#d4111b;--warn:light-dark(#9a6500,#f0b34a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,52px)}h2{font-size:26px}
+a{color:inherit}
+.top{background:var(--red);color:#fff;padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.top p{margin:10px 0 0;max-width:62ch;opacity:.95}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px;max-width:640px}
+.score div{background:rgba(0,0,0,.22);border-radius:12px;padding:12px 14px}
+.score b{display:block;font:600 clamp(30px,6vw,44px)/1 Oswald,sans-serif}
+.score span{font-size:14px}
+.bar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:rgba(255,255,255,.3);margin-top:14px;max-width:640px}
+.bar i{display:block;height:100%;transition:width .3s}.bar .g{background:#fff}.bar .r{background:#1b0001}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+button{font:600 16px Inter,sans-serif;min-height:44px;border-radius:10px;cursor:pointer}
+.tools button{background:#fff;color:var(--red);border:0;padding:0 18px}
+.tools button.ghost{background:transparent;color:#fff;border:2px solid #fff}
+button:focus-visible,a:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:8px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:2}}
+main{padding:8px max(5vw,16px) 48px;max-width:1240px}
+section{margin-top:34px}
+.sub{color:var(--mut);margin:6px 0 12px;font-size:15px}
+ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.chk{width:44px;height:44px;border:3px solid var(--ink);background:transparent;border-radius:8px;font-size:24px;line-height:1;color:#fff;padding:0}
+li[data-s=ok] .chk{background:var(--ok);border-color:var(--ok)}
+li[data-s=bad] .chk{background:var(--bad);border-color:var(--bad)}
+li .nm{font-weight:600}
+li .nm a{text-decoration-thickness:2px;text-underline-offset:3px;word-break:break-word}
+li .look{color:var(--mut);font-size:15px;margin-top:2px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:1px 8px;border-radius:999px;margin-left:6px;vertical-align:2px}
+.tag.no{background:light-dark(#fff1d6,#3a2a08);color:var(--warn)}
+li.off .nm{color:var(--mut)}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+.foot{color:var(--mut);font-size:14px;margin-top:40px}
+@media(prefers-reduced-motion:reduce){.bar i,.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Check everything: every site, page and account</h1>
+  <p>Tap a link to open it. Then tap the box once if it works (green ✓) or twice if it's broken (red ✕). When you're done, tap <b>Copy broken list</b> and paste it to me. I'll fix those first.</p>
+  <div class="score">
+    <div><b id="nOk">0</b><span>working</span></div>
+    <div><b id="nBad">0</b><span>broken</span></div>
+    <div><b id="nLeft">0</b><span>left to check</span></div>
+  </div>
+  <div class="bar"><i class="g" id="bg"></i><i class="r" id="br"></i></div>
+  <div class="tools">
+    <button id="copy">Copy broken list</button>
+    <button id="reset" class="ghost">Start over</button>
+  </div>
+</header>
+<nav class="nav" id="nav"></nav>
+<main id="main"></main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const NO = "Not set up";
+const G = [
+ {id:"nwh",t:"Newswire Hollywood",s:"The flagship site. Every section page should show stories from the last two days with a time stamp.",items:[
+  ["Homepage","https://newswirehollywood.com/","Top story photo fully visible, times say today or yesterday"],
+  ["Film","https://newswirehollywood.com/film.html","Fresh film stories, photos load"],
+  ["Television","https://newswirehollywood.com/television.html","Fresh TV stories"],
+  ["Music","https://newswirehollywood.com/music.html","Fresh music stories"],
+  ["Fashion","https://newswirehollywood.com/fashion.html","Fresh fashion stories"],
+  ["Deals","https://newswirehollywood.com/deals.html","Industry deals"],
+  ["AI & Tech","https://newswirehollywood.com/ai-tech.html","Tech stories"],
+  ["International","https://newswirehollywood.com/international.html","World entertainment"],
+  ["The Wire","https://newswirehollywood.com/wire.html","Running feed of headlines"],
+  ["Events Calendar","https://newswirehollywood.com/calendar.html","Upcoming LA events"],
+  ["Press Room","https://newswirehollywood.com/pressroom.html","Press releases list"],
+  ["Sports","https://newswirehollywood.com/sports.html","Page opens"],
+  ["Advertise (media kit)","https://newswirehollywood.com/advertise.html","Rates and contact email show"],
+  ["Privacy","https://newswirehollywood.com/privacy.html","Page opens"],
+  ["News feed (for Google & apps)","https://newswirehollywood.com/feed.xml","Shows a page of code — that's normal"],
+  ["Facebook","https://www.facebook.com/NewswireHollywood","Latest post is from today or yesterday"],
+  ["Instagram","https://www.instagram.com/newswirehollywoodnetwork/","Latest post is recent"],
+  ["YouTube","https://www.youtube.com/@newswirehollywood","Channel opens; daily brief coming soon"],
+  ["X (Twitter)","",""],["TikTok","",""],["Threads","",""]]},
+ {id:"hna",t:"Hollywood News Access",s:"Sister news site.",items:[
+  ["Website","https://hollywoodnewsaccess.com/","Opens, stories are recent"],
+  ["Facebook","https://www.facebook.com/103046575359785","Latest post is recent"],
+  ["Instagram","https://www.instagram.com/hollywoodnewsaccess/","Latest post is recent"],
+  ["YouTube","",""],["X (Twitter)","",""],["TikTok","",""]]},
+ {id:"gna",t:"Gospel News Access",s:"Gospel news site.",items:[
+  ["Website","https://gospelnewsaccess.com/","Opens, stories are recent"],
+  ["Facebook","https://www.facebook.com/225290564204002","Latest post is recent"],
+  ["Instagram","","Account posts through the system, but I don't have the handle on file. Open Facebook above to find it"],
+  ["YouTube","",""],["X (Twitter)","",""],["TikTok","",""]]},
+ {id:"wnp",t:"World Newswire Press",s:"Press-release wire.",items:[
+  ["Website","https://worldnewswirepress.com/","Opens, releases show"],
+  ["Facebook","https://www.facebook.com/104087625253740","Latest post is recent"],
+  ["Instagram","","Account posts through the system, but I don't have the handle on file"],
+  ["YouTube","",""],["X (Twitter)","",""]]},
+ {id:"prs",t:"PR STARPOWER",s:"The PR agency.",items:[
+  ["Website","https://prstarpower.com/","Opens, contact info is info@ — no personal phone"],
+  ["Facebook","https://www.facebook.com/1345437525329241","Latest post is recent"],
+  ["Instagram","https://www.instagram.com/prstarpower/","Latest post is recent"],
+  ["YouTube","",""],["LinkedIn","",""],["X (Twitter)","",""]]},
+ {id:"mail",t:"Email & Google Workspace",s:"Sign in as info@prstarpower.com when Google asks.",items:[
+  ["Business inbox (info@)","https://mail.google.com/mail/u/1/","Inbox opens as info@prstarpower.com"],
+  ["Send-as names","https://mail.google.com/mail/u/1/#settings/accounts","info@ and newsroom@ show the right names"],
+  ["Newsroom group (8 addresses)","https://admin.google.com/ac/groups","newsroom group is listed"],
+  ["DKIM (email signature) for all 5 domains","https://admin.google.com/ac/apps/gmail/authenticateemail","Pick each domain: says Authenticating email"],
+  ["Billing — pay before Dec 12","https://admin.google.com/ac/billing/subscriptions","Business Standard, payment due"],
+  ["2-Step Verification (your turn, when ready)","https://myaccount.google.com/u/1/signinoptions/twosv","Turn on when you have 5 minutes"],
+  ["Daily Gmail (matariterry)","https://mail.google.com/mail/u/0/","Opens"]]},
+ {id:"eng",t:"Behind the scenes (the robots)",s:"Green check marks mean the agents ran. A red X means one failed.",items:[
+  ["Site rebuild runs (every hour)","https://github.com/newswirehollywood-eng/newswire/actions/workflows/wire.yml","Newest run is within the last couple of hours"],
+  ["Social auto-poster runs","https://github.com/newswirehollywood-eng/newswire/actions/workflows/social.yml","Newest run is recent, green"],
+  ["All agent runs","https://github.com/newswirehollywood-eng/newswire/actions","Mostly green"],
+  ["World Newswire Press code","https://github.com/worldnewswirepress/worldnewswirepress","Opens"],
+  ["Meta Business Suite (Facebook + Instagram)","https://business.facebook.com/latest/home","All 5 pages listed"],
+  ["YouTube Studio","https://studio.youtube.com/","Opens the Newswire Hollywood channel"],
+  ["GoDaddy domains","https://dcc.godaddy.com/control/portfolio","All domains active, none expiring soon"]]}
+];
+const K = "nwh-check-v1";
+let st = {};
+try { st = JSON.parse(localStorage.getItem(K) || "{}"); } catch(e) { st = {}; }
+const save = () => { try { localStorage.setItem(K, JSON.stringify(st)); } catch(e) {} };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+document.getElementById("nav").innerHTML = G.map(g => `<a href="#${g.id}">${esc(g.t)}</a>`).join("");
+document.getElementById("main").innerHTML = G.map(g => `
+ <section id="${g.id}"><h2>${esc(g.t)}</h2><p class="sub">${esc(g.s)}</p><ul>${
+  g.items.map((it, i) => {
+   const key = g.id + i, [n, u, l] = it;
+   if (!u) return `<li class="off"><span></span><div><div class="nm">${esc(n)}<span class="tag no">${NO}</span></div><div class="look">${esc(l || "No account on file yet")}</div></div></li>`;
+   return `<li data-k="${key}" data-s="${esc(st[key] || "")}"><button class="chk" aria-label="Mark ${esc(n)}"></button><div><div class="nm"><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></div><div class="look">${esc(l)}</div></div></li>`;
+  }).join("")}</ul></section>`).join("") +
+ `<p class="foot">"Not set up" means I found no account for it in the system. Tell me if one exists and I'll add it. Your ticks save on this device only.</p>`;
+
+const rows = () => [...document.querySelectorAll("li[data-k]")];
+const paint = () => {
+ const r = rows(); let ok = 0, bad = 0;
+ r.forEach(li => { const s = li.dataset.s; li.querySelector(".chk").textContent = s === "ok" ? "✓" : s === "bad" ? "✕" : ""; if (s === "ok") ok++; if (s === "bad") bad++; });
+ document.getElementById("nOk").textContent = ok;
+ document.getElementById("nBad").textContent = bad;
+ document.getElementById("nLeft").textContent = r.length - ok - bad;
+ document.getElementById("bg").style.width = (ok / r.length * 100) + "%";
+ document.getElementById("br").style.width = (bad / r.length * 100) + "%";
+};
+document.getElementById("main").addEventListener("click", e => {
+ const b = e.target.closest(".chk"); if (!b) return;
+ const li = b.closest("li"), next = {"":"ok", ok:"bad", bad:""}[li.dataset.s || ""];
+ li.dataset.s = next; if (next) st[li.dataset.k] = next; else delete st[li.dataset.k];
+ save(); paint();
+});
+const toast = m => { const t = document.getElementById("toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2200); };
+document.getElementById("copy").addEventListener("click", async () => {
+ const lines = [];
+ G.forEach(g => g.items.forEach((it, i) => { if (st[g.id + i] === "bad") lines.push(`- ${g.t}: ${it[0]} (${it[1]})`); }));
+ const txt = lines.length ? "Broken:\n" + lines.join("\n") : "Nothing marked broken.";
+ try { await navigator.clipboard.writeText(txt); toast("Copied. Paste it to Claude."); } catch(e) { toast("Copy blocked. Screenshot the red ones instead."); }
+});
+document.getElementById("reset").addEventListener("click", () => { st = {}; save(); rows().forEach(li => li.dataset.s = ""); paint(); toast("Cleared."); });
+paint();
+}
+</script>
+</body>
+</html>
