@@ -165,3 +165,6 @@ A big event is like a restaurant dinner: the cooking is the event, the crisis sa
 
 ## Dec 3, 2026 — A timer is a request, not a promise
 We told GitHub "rebuild the site every hour." GitHub treats that like a bus timetable on a busy road: at the top of the hour everyone's job is waiting, so it quietly skips some runs. Ours ran about once a day, which is why the front page looked like yesterday's paper. Moving the run to 17 minutes past the hour (off the rush) gets more of them through. Lesson: when something is "scheduled," check the log to see that it actually ran.
+
+## Dec 3, 2026 — A checklist is a smoke test
+Before a show, a producer walks the stage and taps every mic. Engineers call that a "smoke test": a fast pass that touches every part once to see if anything is obviously broken. runbook/check-everything.html is Terry's smoke test for every site, page and account. Without it, a broken page only gets found when a reader or client finds it first.
