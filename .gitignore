@@ -17,3 +17,4 @@ data/photo-cache.json
 data/rolodex*
 data/contacts-private*
 *.private.md
+build/

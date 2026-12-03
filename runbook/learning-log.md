@@ -168,3 +168,6 @@ We told GitHub "rebuild the site every hour." GitHub treats that like a bus time
 
 ## Dec 3, 2026 — A checklist is a smoke test
 Before a show, a producer walks the stage and taps every mic. Engineers call that a "smoke test": a fast pass that touches every part once to see if anything is obviously broken. runbook/check-everything.html is Terry's smoke test for every site, page and account. Without it, a broken page only gets found when a reader or client finds it first.
+
+## Dec 3, 2026 — A refresh token is a valet key
+When you hand a valet your car, you give them a valet key. It starts the car but can't open the trunk, and you can take it back. A "refresh token" works the same way for YouTube. Terry signs in once, and Google gives the agent a key that can only upload videos. The agent never learns Terry's password, and she can cancel the key anytime in her Google account. That's why the key lives in GitHub Secrets (a locked glovebox) and never in a file.
