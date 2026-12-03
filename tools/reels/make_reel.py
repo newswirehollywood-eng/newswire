@@ -36,6 +36,7 @@ BRANDS = {
     "hna": {"bg": "0x0C0811", "accent": "0xFF2E88", "rule": "0xFFC233", "name": "HOLLYWOOD NEWS ACCESS"},
     "gospel": {"bg": "0x0A0A0C", "accent": "0xF0B429", "rule": "0xF0B429", "name": "GOSPEL NEWS ACCESS"},
     "prstarpower": {"bg": "0x15101A", "accent": "0xE8708D", "rule": "0xD9A857", "name": "PR STARPOWER"},
+    "wnp": {"bg": "0x06101F", "accent": "0x2F7BFF", "rule": "0xC9D6EA", "name": "WORLD NEWSWIRE PRESS"},
     "prs": {"bg": "0x0B0A09", "accent": "0xB08D57", "rule": "0xE8D9B5", "name": "PR STARPOWER"},
 }
 BOLD = "/usr/share/fonts/opentype/inter/InterDisplay-Bold.otf"

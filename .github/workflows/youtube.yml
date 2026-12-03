@@ -1,0 +1,78 @@
+name: YouTube Daily Brief
+
+# What this does, plain English: once a day, for each of our five brands,
+# it turns that site's newest stories (last 48 hours, our reporting only)
+# into one vertical "Daily Brief" Short and uploads it to that brand's
+# YouTube channel. No new stories = no video that day.
+#
+# Needs (GitHub Secrets, never files): YT_CLIENT_ID, YT_CLIENT_SECRET, and
+# one YT_TOKEN_<BRAND> per channel (NWH, HNA, GNA, WNP, PRS). A brand with
+# no token still gets its video made: download it from the run's
+# "daily-briefs" artifact. See runbook/youtube-desk.md.
+#
+# Cost: zero. Free YouTube Data API, ffmpeg, free Actions minutes.
+# To pause: disable this workflow, or delete the YT_ secrets.
+
+on:
+  schedule:
+    - cron: "23 16 * * *"   # 8:23 AM Pacific (off the top of the hour so GitHub doesn't skip it)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Make the videos but don't upload"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q pillow
+      - name: Make and upload the briefs
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_TOKEN_NWH: ${{ secrets.YT_TOKEN_NWH }}
+          YT_TOKEN_HNA: ${{ secrets.YT_TOKEN_HNA }}
+          YT_TOKEN_GNA: ${{ secrets.YT_TOKEN_GNA }}
+          YT_TOKEN_WNP: ${{ secrets.YT_TOKEN_WNP }}
+          YT_TOKEN_PRS: ${{ secrets.YT_TOKEN_PRS }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 scripts/youtube_brief.py --dry-run
+          else
+            python3 scripts/youtube_brief.py
+          fi
+      - name: Keep the videos as a download
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-briefs
+          path: build/youtube/*.mp4
+          if-no-files-found: ignore
+          retention-days: 14
+      - name: Save the receipt log
+        run: |
+          git config user.name  "Newswire YouTube Desk"
+          git config user.email "wire-bot@users.noreply.github.com"
+          git add data/youtube-posted.json 2>/dev/null || true
+          git diff --staged --quiet && exit 0
+          git commit -m "YouTube: daily brief receipts"
+          for i in 1 2 3 4; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main || true
+          done
