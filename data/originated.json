@@ -2,6 +2,21 @@
   "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
   "articles": [
     {
+      "title": "PRESS RELEASE: PR STARPOWER Publishing Releases Six Books by Terry Bryant on Hollywood, AI and the Money Most Creators Never Collect",
+      "dek": "Hollywood publicist Terry Bryant releases six books: Hollywood Now, Digital Hollywood Now, The Forever Money Map and three Money Hunter guides. Available now at prstarpower.com.",
+      "url": "pr-terry-bryant-six-books-pr-starpower-publishing.html",
+      "section": "deals",
+      "tag": "Official press release",
+      "byline": "Issued by PR STARPOWER Publishing",
+      "date": "2026-12-04",
+      "image": "img/books-2026/terry-bryant-six-books.jpg",
+      "photo_author": "PR STARPOWER Publishing",
+      "photo_licence": "Own covers, PR STARPOWER Publishing",
+      "signed_off_by": "Terry Bryant (standing approval for PR STARPOWER press releases, Dec 4 2026)",
+      "disclosure": "Issued by PR STARPOWER Publishing. PR STARPOWER and Newswire Hollywood are sister companies.",
+      "embargo": ""
+    },
+    {
       "title": "Tevin Campbell Turns 50: The Quincy Jones Discovery Grabs the Mic at His Own Packed L.A. Party",
       "dek": "The \"Can We Talk\" singer celebrated his 50th on Saturday in Los Angeles, and the birthday boy did not just blow out candles. He sang. Which Tevin song is your all-time favorite?",
       "url": "tevin-campbell-50th-birthday-party-los-angeles.html",
