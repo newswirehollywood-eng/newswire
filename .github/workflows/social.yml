@@ -18,6 +18,14 @@ on:
   schedule:
     # Off-peak minutes: GitHub delays or skips jobs set for :00 and :30.
     - cron: "7,37 * * * *"
+  # GitHub runs the schedule only 2-3 times a day, so also run the moment a
+  # new story or queued post lands on main (after Pages has had time to deploy).
+  push:
+    branches: [main]
+    paths:
+      - "docs/feed.xml"
+      - "data/originated.json"
+      - "data/social-queue.json"
   workflow_dispatch:
     inputs:
       post_latest:
@@ -40,6 +48,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Wait for the website to publish
+        if: github.event_name == 'push'
+        run: sleep 120
       - name: Post new stories
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
