@@ -117,7 +117,7 @@ Have these ready before starting. Same answers every time.
 | Your name | Terry Bryant |
 | Your title | **Senior Editor** (never CEO, never Owner — standing rule) |
 | Email | info@newswirehollywood.com |
-| Phone | 646-315-2942 |
+| Phone |
 | Press credentials | International press credentials held |
 | Sample clips | See below — link three, not nine |
 | Masthead / standards | https://newswirehollywood.com/pressroom.html |
