@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://newswirehollywood.com/pr-terry-bryant-digital-hollywood-now.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Terry Bryant’s ‘Digital Hollywood Now’ Takes Readers Inside the AI Arms Race Rewriting Hollywood</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://newswirehollywood.com/pr-terry-bryant-hollywood-now.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Hollywood Celebrity Publicist Terry Bryant Releases ‘Hollywood Now: The AI Era,’ an Insider’s Map to Getting Cast, Signed and Seen</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://newswirehollywood.com/pr-terry-bryant-money-hunter-pro-toolkit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Terry Bryant Releases ‘Money Hunter Pro Toolkit,’ Done-for-You Pitch Templates for Creators, Brands and Event Producers</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://newswirehollywood.com/pr-terry-bryant-six-books-pr-starpower-publishing.html</loc>
     <news:news>
       <news:publication>
@@ -10,6 +43,39 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>Hollywood Celebrity Publicist Terry Bryant Unveils Seven-Book Series on Fame, AI and Ownership Wealth</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://newswirehollywood.com/pr-terry-bryant-the-ai-money-hunter.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>In ‘The AI Money Hunter Playbook,’ Terry Bryant Maps Where the Money in Artificial Intelligence Is Going</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://newswirehollywood.com/pr-terry-bryant-the-forever-money-map.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Terry Bryant Charts the Royalties, Masters and Licensing Behind Entertainment’s ‘Forever Money’</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://newswirehollywood.com/pr-terry-bryant-the-money-hunter-playbook.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Terry Bryant’s ‘The Money Hunter Playbook’ Shows Creators How to Find Every Dollar in What They Make</news:title>
     </news:news>
   </url>
 </urlset>
