@@ -18,16 +18,16 @@
    "url": "index.html"
   },
   {
+   "label": "Shop Newswire Hollywood",
+   "url": "shop.html"
+  },
+  {
    "label": "Advertise with us",
    "url": "advertise.html"
   },
   {
    "label": "Send us a news tip",
    "url": "mailto:news@newswirehollywood.com?subject=News%20tip"
-  },
-  {
-   "label": "Books by Terry Bryant",
-   "url": "https://prstarpower.com/books.html"
   }
  ],
  "social": {
@@ -35,5 +35,24 @@
   "facebook": "https://www.facebook.com/NewswireHollywood",
   "youtube": "https://www.youtube.com/@newswirehollywood"
  },
- "max": 24
+ "max": 24,
+ "shop": {
+  "out": "docs/shop.html",
+  "pitch": "The business behind the business, now something you can wear. Our first drop is in the works.",
+  "coming": [
+   "Newsroom tees",
+   "Hoodies",
+   "Caps",
+   "Press-pass mugs",
+   "Newswire Hollywood Publishing",
+   "Limited event drops"
+  ],
+  "now": [
+   {
+    "label": "Advertise on Newswire Hollywood",
+    "url": "advertise.html"
+   }
+  ],
+  "alert": "https://www.instagram.com/newswirehollywoodnetwork/"
+ }
 }
