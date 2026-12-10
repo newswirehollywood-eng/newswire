@@ -1,0 +1,39 @@
+{
+ "name": "Newswire Hollywood",
+ "short": "NEWSWIRE HOLLYWOOD",
+ "domain": "newswirehollywood.com",
+ "logo": "img/newswire-logo-square.png",
+ "tagline": "The business behind the business. Deals, premieres and power moves in Hollywood, every day.",
+ "colors": {
+  "bg": "#0B0B0C",
+  "ink": "#F4EFE6",
+  "muted": "#A39E94",
+  "line": "#2A2826",
+  "accent": "#D1002E"
+ },
+ "out": "docs/linkinbio.html",
+ "buttons": [
+  {
+   "label": "Read today's Hollywood news",
+   "url": "index.html"
+  },
+  {
+   "label": "Advertise with us",
+   "url": "advertise.html"
+  },
+  {
+   "label": "Send us a news tip",
+   "url": "mailto:news@newswirehollywood.com?subject=News%20tip"
+  },
+  {
+   "label": "Books by Terry Bryant",
+   "url": "https://prstarpower.com/books.html"
+  }
+ ],
+ "social": {
+  "instagram": "https://www.instagram.com/newswirehollywoodnetwork/",
+  "facebook": "https://www.facebook.com/NewswireHollywood",
+  "youtube": "https://www.youtube.com/@newswirehollywood"
+ },
+ "max": 24
+}
