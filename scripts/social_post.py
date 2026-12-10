@@ -44,16 +44,16 @@ MAX_PER_RUN = 2
 BRANDS = [
     {"name": "Newswire Hollywood", "feed": "https://newswirehollywood.com/feed.xml",
      "page_match": "newswire hollywood", "site": "newswirehollywood.com",
-     "tags": "#BreakingNews #Hollywood #EntertainmentNews #NewswireHollywood"},
+     "tags": "#HollywoodNews #EntertainmentIndustry #BreakingNews #ShowBusiness #NewswireHollywood"},
     {"name": "Hollywood News Access", "feed": "https://hollywoodnewsaccess.com/feed.xml",
      "page_match": "hollywood news access", "site": "hollywoodnewsaccess.com",
-     "tags": "#Hollywood #CelebrityNews #HollywoodNewsAccess"},
+     "tags": "#HollywoodNews #CelebrityNews #RedCarpet #PopCulture #HollywoodNewsAccess"},
     {"name": "Gospel News Access", "feed": "https://gospelnewsaccess.com/feed.xml",
      "page_match": "gospel news access", "site": "gospelnewsaccess.com",
-     "tags": "#Gospel #GospelMusic #GospelNewsAccess"},
+     "tags": "#GospelNews #Faith #ChristianNews #GospelMusic #GospelNewsAccess"},
     {"name": "PR STARPOWER", "feed": "https://prstarpower.com/feed.xml",
      "page_match": "pr starpower", "site": "prstarpower.com",
-     "tags": "#PRSTARPOWER #HollywoodPR #Publicity"},
+     "tags": "#TerryBryant #HollywoodPublicist #CelebrityPR #EntertainmentPR #PRSTARPOWER"},
     {"name": "World Newswire Press", "feed": "https://worldnewswirepress.com/feed.xml",
      "page_match": "world newswire press", "site": "worldnewswirepress.com",
      "tags": "#WorldNews #BreakingNews #GlobalNews #WorldNewswirePress"},
@@ -124,7 +124,10 @@ def caption(item, brand, for_instagram):
     lines = [item["title"], ""] + ([dek, ""] if dek and dek != item["title"] else [])
     if for_instagram:
         lines.append("Full story at %s (link in bio)" % brand["site"])
-    lines.append(brand["tags"])
+    tags = brand["tags"]
+    if "Terry Bryant" in item["title"] and "#TerryBryant" not in tags:
+        tags += " #TerryBryant #HollywoodPublicist #NewBook #CreatorEconomy"
+    lines.append(tags)
     return "\n".join(lines).strip()
 
 
