@@ -1,1 +1,22 @@
-{"cards":[{"commons_file":"Ariana_Grande_(32426962484)_(cropped).jpg","out":"docs/img/ariana-peacock-photo-card.jpg","brand":"Newswire Hollywood","accent":"#D1002E","bg":"#000000","kicker":"Music · Streaming this weekend","headline":"Ariana Grande’s tour doc Dec. 11, concert film Dec. 12, only on Peacock","domain":"newswirehollywood.com","focus_y":0.25,"pages":["docs/ariana-grande-eternal-sunshine-peacock-documentary-concert-film.html","data/originated.json"]}]}
+{
+ "_note": "Photo cards robot. Add a job; push; the card is built in Actions.",
+ "cards": [
+  {
+   "commons_file": "Ariana_Grande_(32426962484)_(cropped).jpg",
+   "out": "docs/img/ariana-peacock-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Music · Streaming this weekend",
+   "headline": "Ariana Grande’s tour doc Dec. 11, concert film Dec. 12, only on Peacock",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.25,
+   "pages": [
+    "docs/ariana-grande-eternal-sunshine-peacock-documentary-concert-film.html",
+    "data/originated.json"
+   ],
+   "done": true,
+   "credit": "Emma, CC BY-SA 2.0"
+  }
+ ]
+}
