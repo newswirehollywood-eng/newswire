@@ -16,7 +16,9 @@
     "data/originated.json"
    ],
    "done": true,
-   "credit": "Emma, CC BY-SA 2.0"
+   "credit": "Emma, CC BY-SA 2.0",
+   "out_web": "docs/img/ariana-peacock-photo-web.jpg",
+   "web_done": false
   }
  ]
 }
