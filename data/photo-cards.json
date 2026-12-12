@@ -53,7 +53,11 @@
    "focus_y": 0.45,
    "pages": [],
    "out_web": "docs/img/wnp-milwaukee-skyline-photo-web.jpg",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "commons_file": "Milwaukee March 2024 2 (Milwaukee skyline from Kadish Park).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Michael Barera, CC BY-SA 4.0"
   }
  ]
 }
