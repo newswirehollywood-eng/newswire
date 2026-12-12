@@ -111,7 +111,11 @@
     "docs/james-cameron-skydance-deal-avatar-disney-bad-blood.html"
    ],
    "out_web": "docs/img/cameron-skydance-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "James Cameron - 2012.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "MeJudice, CC BY 3.0"
   },
   {
    "commons_search": "Miami skyline",
@@ -125,7 +129,11 @@
    "focus_y": 0.45,
    "pages": [],
    "out_web": "docs/img/wnp-g20-miami-photo-web.jpg",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "commons_file": "Downtown Miami skyline 20100305.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Dori, CC BY-SA 3.0"
   }
  ]
 }
