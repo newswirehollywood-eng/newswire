@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "tag": "Deals",
+   "byline": "News Desk",
+   "date": "2026-12-12",
+   "image": "img/cameron-skydance-photo-web.jpg",
+   "photo_author": "Photo: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "title": "James Cameron Jumps to Skydance, Shoots Down ‘Bad Blood’ With Disney and Vows to Return to Pandora",
+   "dek": "The ‘Avatar’ and ‘Titanic’ director signed a film and TV deal with David Ellison’s Skydance, then hit back at a report that he fell out with Disney. Will ‘Avatar 4’ still arrive in 2029?",
+   "url": "james-cameron-skydance-deal-avatar-disney-bad-blood.html",
+   "section": "deals",
+   "social_image": "img/cameron-skydance-photo-card.jpg",
+   "revenue_angle": "Avatar films and Blu-ray affiliate links on follow-ups"
+  },
+  {
    "tag": "Box Office",
    "byline": "News Desk",
    "date": "2026-12-12",
