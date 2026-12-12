@@ -42,22 +42,18 @@
    "credit": "Gage Skidmore, CC BY-SA 2.0"
   },
   {
-   "commons_search": "Milwaukee City Hall",
-   "out": "docs/img/wnp-milwaukee-mosque-photo-card.jpg",
+   "commons_search": "Milwaukee skyline night",
+   "out": "docs/img/wnp-milwaukee-skyline-photo-card.jpg",
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "kicker": "Americas · Breaking",
    "headline": "Volunteer guard killed in ‘targeted attack’ on Milwaukee mosque",
    "domain": "worldnewswirepress.com",
-   "focus_y": 0.4,
+   "focus_y": 0.45,
    "pages": [],
-   "out_web": "docs/img/wnp-milwaukee-mosque-photo-web.jpg",
-   "web_focus_y": 0.4,
-   "commons_file": "Milwaukee 05741u.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "This image  is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsc.05741.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing., Public domain"
+   "out_web": "docs/img/wnp-milwaukee-skyline-photo-web.jpg",
+   "web_focus_y": 0.5
   }
  ]
 }
