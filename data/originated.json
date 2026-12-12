@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "tag": "Box Office",
+   "byline": "News Desk",
+   "date": "2026-12-12",
+   "image": "img/avengers-doomsday-photo-web.jpg",
+   "photo_author": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (\"update everything\" news desk order, Dec 12 2026)",
+   "disclosure": "",
+   "embargo": "",
+   "title": "‘Avengers: Doomsday’ Opens in Six Days With Over $150 Million in North American Presales",
+   "dek": "The Russo brothers’ return to Marvel lands December 18, and advance ticket sales have already passed $150 million. Is this the opening that beats ‘Endgame’?",
+   "url": "avengers-doomsday-presales-150-million-opens-dec-18.html",
+   "section": "film",
+   "social_image": "img/avengers-doomsday-photo-card.jpg"
+  },
+  {
    "tag": "Streaming",
    "byline": "News Desk",
    "date": "2026-12-10",
