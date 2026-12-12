@@ -58,6 +58,36 @@
    "web_done": true,
    "done": true,
    "credit": "Michael Barera, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Sam Worthington",
+   "out": "docs/img/zero-ad-box-office-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Film · Box Office",
+   "headline": "‘Zero A.D.’ dethrones ‘Hunger Games’ at the box office",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/zero-ad-birth-of-christ-no-1-box-office-angel-studios.html"
+   ],
+   "out_web": "docs/img/zero-ad-box-office-photo-web.jpg",
+   "web_focus_y": 0.2
+  },
+  {
+   "commons_search": "Barič Obrenovac",
+   "out": "docs/img/wnp-serbia-baric-photo-card.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "kicker": "Europe · Breaking",
+   "headline": "Blasts at Serbian explosives plant kill 11, injure 1,700+",
+   "domain": "worldnewswirepress.com",
+   "focus_y": 0.45,
+   "pages": [],
+   "out_web": "docs/img/wnp-serbia-baric-photo-web.jpg",
+   "web_focus_y": 0.5
   }
  ]
 }
