@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url>
+    <loc>https://newswirehollywood.com/avengers-doomsday-presales-150-million-opens-dec-18.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>‘Avengers: Doomsday’ Opens in Six Days With Over $150 Million in North American Presales</news:title>
+    </news:news>
+  </url>
 </urlset>
