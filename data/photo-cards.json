@@ -19,6 +19,37 @@
    "credit": "Emma, CC BY-SA 2.0",
    "out_web": "docs/img/ariana-peacock-photo-web.jpg",
    "web_done": true
+  },
+  {
+   "commons_search": "Robert Downey Jr. 2014",
+   "out": "docs/img/avengers-doomsday-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Film · Box Office",
+   "headline": "‘Avengers: Doomsday’ passes $150M in presales, opens Dec. 18",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/avengers-doomsday-presales-150-million-opens-dec-18.html",
+    "data/originated.json"
+   ],
+   "out_web": "docs/img/avengers-doomsday-photo-web.jpg",
+   "web_focus_y": 0.2
+  },
+  {
+   "commons_search": "Milwaukee City Hall",
+   "out": "docs/img/wnp-milwaukee-mosque-photo-card.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "kicker": "Americas · Breaking",
+   "headline": "Volunteer guard killed in ‘targeted attack’ on Milwaukee mosque",
+   "domain": "worldnewswirepress.com",
+   "focus_y": 0.4,
+   "pages": [],
+   "out_web": "docs/img/wnp-milwaukee-mosque-photo-web.jpg",
+   "web_focus_y": 0.4
   }
  ]
 }
