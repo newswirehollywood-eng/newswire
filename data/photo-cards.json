@@ -96,6 +96,36 @@
    "web_done": true,
    "done": true,
    "credit": "Mickey Mystique, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "James Cameron",
+   "out": "docs/img/cameron-skydance-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Deals · Film",
+   "headline": "James Cameron jumps to Skydance, denies ‘bad blood’ with Disney",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/james-cameron-skydance-deal-avatar-disney-bad-blood.html"
+   ],
+   "out_web": "docs/img/cameron-skydance-photo-web.jpg",
+   "web_focus_y": 0.2
+  },
+  {
+   "commons_search": "Miami skyline",
+   "out": "docs/img/wnp-g20-miami-photo-card.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "kicker": "Americas · G20 Summit",
+   "headline": "Trump to host Xi for dinner as G20 meets in Miami",
+   "domain": "worldnewswirepress.com",
+   "focus_y": 0.45,
+   "pages": [],
+   "out_web": "docs/img/wnp-g20-miami-photo-web.jpg",
+   "web_focus_y": 0.5
   }
  ]
 }
