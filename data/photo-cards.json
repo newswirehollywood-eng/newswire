@@ -35,7 +35,11 @@
     "data/originated.json"
    ],
    "out_web": "docs/img/avengers-doomsday-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "Robert Downey Jr 2014 Comic Con (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 2.0"
   },
   {
    "commons_search": "Milwaukee City Hall",
@@ -49,7 +53,11 @@
    "focus_y": 0.4,
    "pages": [],
    "out_web": "docs/img/wnp-milwaukee-mosque-photo-web.jpg",
-   "web_focus_y": 0.4
+   "web_focus_y": 0.4,
+   "commons_file": "Milwaukee 05741u.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "This image  is available from the United States Library of Congress's Prints and Photographs division under the digital ID ppmsc.05741.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing., Public domain"
   }
  ]
 }
