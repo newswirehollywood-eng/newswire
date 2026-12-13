@@ -272,7 +272,11 @@
    "focus_y": 0.2,
    "pages": [],
    "out_web": "docs/img/castronovo-nw-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Journey band.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Matt Becker, CC BY 3.0"
   },
   {
    "commons_file": "United States Capitol west front edit2.jpg",
@@ -286,7 +290,10 @@
    "focus_y": 0.45,
    "pages": [],
    "out_web": "docs/img/wnp-house-balance-photo-web.jpg",
-   "web_focus_y": 0.45
+   "web_focus_y": 0.45,
+   "web_done": true,
+   "done": true,
+   "credit": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work: O.J., Public domain"
   }
  ]
 }
