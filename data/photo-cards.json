@@ -259,6 +259,34 @@
    "web_done": true,
    "done": true,
    "credit": "Cpl. Gary Jayne III, Public domain"
+  },
+  {
+   "commons_search": "Deen Castronovo",
+   "out": "docs/img/castronovo-nw-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Music · Breaking",
+   "headline": "Journey drummer Deen Castronovo dies at 62",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.2,
+   "pages": [],
+   "out_web": "docs/img/castronovo-nw-photo-web.jpg",
+   "web_focus_y": 0.25
+  },
+  {
+   "commons_file": "United States Capitol west front edit2.jpg",
+   "out": "docs/img/wnp-house-balance-photo-card.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "kicker": "Americas · U.S. House",
+   "headline": "Final House count: Democrats 260, Republicans 175",
+   "domain": "worldnewswirepress.com",
+   "focus_y": 0.45,
+   "pages": [],
+   "out_web": "docs/img/wnp-house-balance-photo-web.jpg",
+   "web_focus_y": 0.45
   }
  ]
 }
