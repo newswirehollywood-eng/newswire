@@ -163,7 +163,11 @@
    "focus_y": 0.45,
    "pages": [],
    "out_web": "docs/img/wnp-epik-sydney-photo-web.jpg",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "commons_file": "Sacred Kingfisher- Sydney Olympic Park.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "JJ Harrison, CC BY-SA 3.0"
   }
  ]
 }
