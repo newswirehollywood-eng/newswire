@@ -237,7 +237,11 @@
    "focus_y": 0.2,
    "pages": [],
    "out_web": "docs/img/de-niro-snl-nw-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Springsteen and De Niro with Barack Obama.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "The White House, Public domain"
   },
   {
    "commons_file": "Strait of Hormuz.jpg",
