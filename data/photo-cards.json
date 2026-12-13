@@ -149,7 +149,11 @@
     "docs/janet-jackson-defends-justin-timberlake-timberlake-docuseries-apple-tv.html"
    ],
    "out_web": "docs/img/janet-timberlake-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Janet Jackson, 1998.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "John Mathew Smith from Laurel  Maryland, USA, CC BY-SA 2.0"
   },
   {
    "commons_search": "Olympic Boulevard Sydney Olympic Park",
@@ -163,7 +167,11 @@
    "focus_y": 0.45,
    "pages": [],
    "out_web": "docs/img/wnp-epik-sydney-photo-web.jpg",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "commons_file": "Olympic Boulevard, Sydney Olympic Park (5715511178).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Simon_sees from Australia, CC BY 2.0"
   }
  ]
 }
