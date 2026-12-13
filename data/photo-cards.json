@@ -183,7 +183,9 @@
    "headline": "A protective order is a court order. Violating it is a crime.",
    "domain": "newswirehollywood.com",
    "focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "done": true,
+   "credit": "Oakshade at en.wikipedia, CC BY-SA 3.0"
   }
  ]
 }
