@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "tag": "Television",
+   "byline": "News Desk",
+   "date": "2026-12-13",
+   "image": "img/lee-majors-nw-photo-web.jpg",
+   "photo_author": "Photo: Super Festivals from Ft. Lauderdale, USA, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "disclosure": "",
+   "embargo": "",
+   "title": "Lee Majors, TV’s ‘Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
+   "dek": "He was the bionic man of the 1970s and the stuntman hero of the 1980s, and he made a cameo in the 2024 ‘Fall Guy’ movie. Which Lee Majors role was yours?",
+   "url": "lee-majors-six-million-dollar-man-fall-guy-dies-at-87.html",
+   "section": "television",
+   "social_image": "img/lee-majors-nw-photo-card.jpg"
+  },
+  {
    "title": "WHEN A PROTECTIVE ORDER IS VIOLATED: WHAT THE LAW REQUIRES, AND WHAT WOODLAND HILLS RESIDENTS CAN DO",
    "dek": "As Woodland Hills residents question how domestic violence protective orders are being enforced in the West San Fernando Valley, here is what California law says, what police are required to do, and where victims can turn.",
    "url": "woodland-hills-protective-order-violated-what-the-law-requires.html",
