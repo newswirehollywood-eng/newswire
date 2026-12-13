@@ -349,7 +349,11 @@
    "focus_y": 0.2,
    "pages": [],
    "out_web": "tools/probe/p3-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Mardi Gras in Brussells, 2023 - Band.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Miguel Discart, CC BY-SA 2.0"
   }
  ]
 }
