@@ -226,7 +226,7 @@
    "credit": "Dati Bendo, CC BY 4.0"
   },
   {
-   "commons_search": "Robert De Niro 2023",
+   "commons_search": "Killers of the Flower Moon Cannes 2023 Robert De Niro",
    "out": "docs/img/de-niro-snl-nw-photo-card.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
@@ -237,14 +237,10 @@
    "focus_y": 0.2,
    "pages": [],
    "out_web": "docs/img/de-niro-snl-nw-photo-web.jpg",
-   "web_focus_y": 0.25,
-   "commons_file": "Springsteen and De Niro with Barack Obama.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "The White House, Public domain"
+   "web_focus_y": 0.25
   },
   {
-   "commons_file": "Strait of Hormuz.jpg",
+   "commons_file": "USS Stout Strait of Hormuz May 2020.jpg",
    "out": "docs/img/wnp-hormuz-tankers-photo-card.jpg",
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
