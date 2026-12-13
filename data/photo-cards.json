@@ -172,6 +172,18 @@
    "web_done": true,
    "done": true,
    "credit": "Simon_sees from Australia, CC BY 2.0"
+  },
+  {
+   "commons_file": "Woodland_Hills_vista.jpg",
+   "out": "docs/img/woodland-hills-know-your-rights-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Know your rights · Woodland Hills",
+   "headline": "A protective order is a court order. Violating it is a crime.",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.5,
+   "pages": []
   }
  ]
 }
