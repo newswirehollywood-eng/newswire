@@ -251,7 +251,10 @@
    "focus_y": 0.4,
    "pages": [],
    "out_web": "docs/img/wnp-hormuz-tankers-photo-web.jpg",
-   "web_focus_y": 0.4
+   "web_focus_y": 0.4,
+   "web_done": true,
+   "done": true,
+   "credit": "Cpl. Gary Jayne III, Public domain"
   }
  ]
 }
