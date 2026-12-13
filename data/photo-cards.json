@@ -136,7 +136,7 @@
    "credit": "Dori, CC BY-SA 3.0"
   },
   {
-   "commons_search": "Janet Jackson performing 2019",
+   "commons_search": "Janet Jackson",
    "out": "docs/img/janet-timberlake-photo-card.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
@@ -152,7 +152,7 @@
    "web_focus_y": 0.25
   },
   {
-   "commons_search": "Sydney Olympic Park",
+   "commons_search": "Olympic Boulevard Sydney Olympic Park",
    "out": "docs/img/wnp-epik-sydney-photo-card.jpg",
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
@@ -163,11 +163,7 @@
    "focus_y": 0.45,
    "pages": [],
    "out_web": "docs/img/wnp-epik-sydney-photo-web.jpg",
-   "web_focus_y": 0.5,
-   "commons_file": "Sacred Kingfisher- Sydney Olympic Park.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "JJ Harrison, CC BY-SA 3.0"
+   "web_focus_y": 0.5
   }
  ]
 }
