@@ -186,6 +186,36 @@
    "pages": [],
    "done": true,
    "credit": "Oakshade at en.wikipedia, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "Lee Majors",
+   "out": "docs/img/lee-majors-nw-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Television · In Memoriam",
+   "headline": "Lee Majors, TV’s ‘Six Million Dollar Man,’ dies at 87",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.2,
+   "pages": [
+    "docs/lee-majors-six-million-dollar-man-fall-guy-dies-at-87.html"
+   ],
+   "out_web": "docs/img/lee-majors-nw-photo-web.jpg",
+   "web_focus_y": 0.25
+  },
+  {
+   "commons_search": "Bart De Wever 2025",
+   "out": "docs/img/wnp-belgium-dewever-photo-card.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "kicker": "Europe · Breaking",
+   "headline": "Belgium’s government collapses as king accepts De Wever’s resignation",
+   "domain": "worldnewswirepress.com",
+   "focus_y": 0.25,
+   "pages": [],
+   "out_web": "docs/img/wnp-belgium-dewever-photo-web.jpg",
+   "web_focus_y": 0.3
   }
  ]
 }
