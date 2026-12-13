@@ -134,6 +134,36 @@
    "web_done": true,
    "done": true,
    "credit": "Dori, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "Janet Jackson performing 2019",
+   "out": "docs/img/janet-timberlake-photo-card.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Television · Documentary",
+   "headline": "Janet Jackson defends Justin Timberlake: ‘He didn’t deserve that’",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.25,
+   "pages": [
+    "docs/janet-jackson-defends-justin-timberlake-timberlake-docuseries-apple-tv.html"
+   ],
+   "out_web": "docs/img/janet-timberlake-photo-web.jpg",
+   "web_focus_y": 0.25
+  },
+  {
+   "commons_search": "Sydney Olympic Park",
+   "out": "docs/img/wnp-epik-sydney-photo-card.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "kicker": "Asia-Pacific · Breaking",
+   "headline": "Two die, three critical after Sydney’s Epik dance festival",
+   "domain": "worldnewswirepress.com",
+   "focus_y": 0.45,
+   "pages": [],
+   "out_web": "docs/img/wnp-epik-sydney-photo-web.jpg",
+   "web_focus_y": 0.5
   }
  ]
 }
