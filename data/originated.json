@@ -2,6 +2,37 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "music",
+   "date": "2026-12-13",
+   "image": "img/dj-matari-2026/make-the-night-move-web.jpg",
+   "photo_author": "Courtesy of DJ Matari / PR STARPOWER",
+   "photo_licence": "Client-supplied, courtesy of DJ Matari / PR STARPOWER",
+   "signed_off_by": "Terry Bryant (approved in chat, Dec 13, 2026)",
+   "embargo": "",
+   "title": "The World Slides Into His Groove: DJ Matari Brings Intimacy Back With ‘Make the Night Move’",
+   "dek": "With a single built for slow dances in the kitchen and long nights under a Los Angeles sky, DJ Matari makes a case for romance in an age of swipes.",
+   "url": "dj-matari-make-the-night-move-intimacy-los-angeles.html",
+   "tag": "Music",
+   "byline": "By the Music Desk, Newswire Hollywood",
+   "disclosure": "DJ Matari is represented by PR STARPOWER.",
+   "social_image": "img/dj-matari-2026/dj-matari-make-the-night-move-card.jpg"
+  },
+  {
+   "section": "music",
+   "date": "2026-12-13",
+   "image": "img/dj-matari-2026/make-the-night-move-web.jpg",
+   "photo_author": "Courtesy of DJ Matari / PR STARPOWER",
+   "photo_licence": "Client-supplied, courtesy of DJ Matari / PR STARPOWER",
+   "signed_off_by": "Terry Bryant (approved in chat, Dec 13, 2026)",
+   "embargo": "",
+   "title": "PRESS RELEASE: DJ Matari Brings Intimacy Back With New Single ‘Make the Night Move’",
+   "dek": "A hip-hop and R&B love song from Los Angeles about intimacy and connection, rolling out worldwide the week of DJ Matari’s Dec. 13 birthday.",
+   "url": "pr-dj-matari-make-the-night-move.html",
+   "tag": "Official press release",
+   "byline": "Press release issued by PR STARPOWER Publishing",
+   "disclosure": ""
+  },
+  {
    "tag": "Television",
    "byline": "News Desk",
    "date": "2026-12-13",
