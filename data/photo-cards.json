@@ -136,7 +136,7 @@
    "credit": "Dori, CC BY-SA 3.0"
   },
   {
-   "commons_search": "Janet Jackson",
+   "commons_search": "Justin Timberlake 2024",
    "out": "docs/img/janet-timberlake-photo-card.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
@@ -144,16 +144,12 @@
    "kicker": "Television · Documentary",
    "headline": "Janet Jackson defends Justin Timberlake: ‘He didn’t deserve that’",
    "domain": "newswirehollywood.com",
-   "focus_y": 0.25,
+   "focus_y": 0.15,
    "pages": [
     "docs/janet-jackson-defends-justin-timberlake-timberlake-docuseries-apple-tv.html"
    ],
    "out_web": "docs/img/janet-timberlake-photo-web.jpg",
-   "web_focus_y": 0.25,
-   "commons_file": "Janet Jackson, 1998.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "John Mathew Smith from Laurel  Maryland, USA, CC BY-SA 2.0"
+   "web_focus_y": 0.2
   },
   {
    "commons_search": "Olympic Boulevard Sydney Olympic Park",
