@@ -214,7 +214,7 @@
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "kicker": "Europe · Breaking",
-   "headline": "Belgium’s government collapses as king accepts De Wever’s resignation",
+   "headline": "Belgium’s government collapses in budget fight",
    "domain": "worldnewswirepress.com",
    "focus_y": 0.25,
    "pages": [],
@@ -222,8 +222,7 @@
    "web_focus_y": 0.3,
    "commons_file": "Visit of Bart De Wever, Belgian Prime Minister, to the European Commission.jpg",
    "web_done": true,
-   "done": true,
-   "credit": "Dati Bendo, CC BY 4.0"
+   "done": false
   }
  ]
 }
