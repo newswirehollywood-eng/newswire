@@ -149,7 +149,11 @@
     "docs/janet-jackson-defends-justin-timberlake-timberlake-docuseries-apple-tv.html"
    ],
    "out_web": "docs/img/janet-timberlake-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "Justin Timberlake (crop).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Joe Shlabotnik, CC BY 2.0"
   },
   {
    "commons_search": "Olympic Boulevard Sydney Olympic Park",
