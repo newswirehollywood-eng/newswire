@@ -295,6 +295,76 @@
    "web_done": true,
    "done": true,
    "credit": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work: O.J., Public domain"
+  },
+  {
+   "commons_search": "Robert Downey Jr. 2023",
+   "out": "docs/img/doomsday-premiere-nw-photo-card.jpg",
+   "kicker": "Film · Premiere",
+   "headline": "Avengers: Doomsday world premiere streams live Monday",
+   "focus_y": 0.2,
+   "pages": [],
+   "out_web": "docs/img/doomsday-premiere-nw-photo-web.jpg",
+   "web_focus_y": 0.25,
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
+  },
+  {
+   "commons_search": "Huining County Gansu",
+   "out": "docs/img/wnp-gansu-quake-photo-card.jpg",
+   "kicker": "Asia-Pacific · Earthquake",
+   "headline": "Earthquake in China's Gansu kills at least 39",
+   "focus_y": 0.45,
+   "pages": [],
+   "out_web": "docs/img/wnp-gansu-quake-photo-web.jpg",
+   "web_focus_y": 0.45,
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com"
+  },
+  {
+   "commons_search": "Intuit Dome",
+   "out": "tools/probe/p1-card.jpg",
+   "out_web": "tools/probe/p1-web.jpg",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
+  },
+  {
+   "commons_search": "Baiyin Gansu",
+   "out": "tools/probe/p2-card.jpg",
+   "out_web": "tools/probe/p2-web.jpg",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com"
+  },
+  {
+   "commons_search": "Robert Downey Jr. Oppenheimer",
+   "out": "tools/probe/p3-card.jpg",
+   "out_web": "tools/probe/p3-web.jpg",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.2,
+   "web_focus_y": 0.25,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
   }
  ]
 }
