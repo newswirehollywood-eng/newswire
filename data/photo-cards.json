@@ -308,7 +308,10 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "commons_file": "Intuit Dome Main Entrance.jpg"
+   "commons_file": "Intuit Dome Main Entrance.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Anthony De Leon  - Twitter/X, CC BY 4.0"
   },
   {
    "out": "docs/img/wnp-gansu-quake-photo-card.jpg",
@@ -322,7 +325,10 @@
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
-   "commons_file": "白银市平川区.jpg"
+   "commons_file": "白银市平川区.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Zicheng zic, CC BY 4.0"
   }
  ]
 }
