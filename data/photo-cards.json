@@ -342,7 +342,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Will Fisher from Richmond, VA, United States, CC BY-SA 2.0"
   },
   {
    "commons_file": "USMC-110403-M-EF299-216.jpg",
@@ -356,7 +359,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Staff Sgt. James R. Richardson, Public domain"
   }
  ]
 }
