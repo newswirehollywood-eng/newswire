@@ -341,7 +341,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Don Toliver",
    "out": "tools/probe/p1-card.jpg",
-   "out_web": "tools/probe/p1-web.jpg"
+   "out_web": "tools/probe/p1-web.jpg",
+   "commons_file": "Don Toliver by Sanchez Productions.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Sanchez Productions, CC BY-SA 4.0"
   },
   {
    "kicker": "Probe",
@@ -354,7 +358,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Azealia Banks",
    "out": "tools/probe/p3-card.jpg",
-   "out_web": "tools/probe/p3-web.jpg"
+   "out_web": "tools/probe/p3-web.jpg",
+   "commons_file": "Azealia Banks at Mermaid Ball by Peter Cruise.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Peter Cruise, CC BY 2.0"
   },
   {
    "kicker": "Probe",
@@ -367,7 +375,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Ballymena",
    "out": "tools/probe/p5-card.jpg",
-   "out_web": "tools/probe/p5-web.jpg"
+   "out_web": "tools/probe/p5-web.jpg",
+   "commons_file": "Ballymena Academy - geograph.org.uk - 3217931.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Jude Byrne, CC BY-SA 2.0"
   },
   {
    "kicker": "Probe",
@@ -380,7 +392,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Ali Al Salem Air Base C-17",
    "out": "tools/probe/p7-card.jpg",
-   "out_web": "tools/probe/p7-web.jpg"
+   "out_web": "tools/probe/p7-web.jpg",
+   "commons_file": "Evacuees arrive at Ali Al Salem Air Base 210823-F-RW874-0004.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "U.S. Air Force Photo by Staff Sgt. Daryn Murphy, Public domain"
   },
   {
    "kicker": "Probe",
@@ -393,7 +409,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Azealia Banks performing",
    "out": "tools/probe/p8-card.jpg",
-   "out_web": "tools/probe/p8-web.jpg"
+   "out_web": "tools/probe/p8-web.jpg",
+   "commons_file": "Azealia Banks at Mermaid Ball.png",
+   "web_done": true,
+   "done": true,
+   "credit": "Peter Cruise, CC BY 2.0"
   }
  ]
 }
