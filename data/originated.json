@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-14",
+   "image": "img/doomsday-premiere-nw-photo-web.jpg",
+   "photo_author": "Photo: Anthony De Leon, CC BY 4.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Robert Downey Jr.’s Doom Arrives: ‘Avengers: Doomsday’ World Premiere Streams Live on Disney+ Monday Night",
+   "dek": "Marvel is putting its biggest red carpet in years on Disney+ for everyone, four days before the Russo brothers’ film opens on Dec. 18. Who are you watching for on the carpet?",
+   "url": "avengers-doomsday-world-premiere-live-disney-plus-monday.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/doomsday-premiere-nw-photo-card.jpg"
+  },
+  {
    "section": "music",
    "date": "2026-12-13",
    "image": "img/castronovo-nw-photo-web.jpg",
