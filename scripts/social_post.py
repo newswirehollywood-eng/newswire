@@ -125,7 +125,11 @@ def caption(item, brand, for_instagram):
     if for_instagram:
         lines.append("Full story at %s (link in bio)" % brand["site"])
     tags = brand["tags"]
-    if "Terry Bryant" in item["title"] and "#TerryBryant" not in tags:
+    t = item["title"]
+    if ("DJ Matari" in t or "Night Move" in t) and "#DJMatari" not in tags:
+        # Artist and song always lead: DJ Matari is Terry Bryant (Dec 14 2026).
+        tags = "#DJMatari #TerryBryant #MakeTheNightMove #NewMusic #RnB #HipHop #LoveSong #LosAngeles " + tags
+    elif "Terry Bryant" in t and "#TerryBryant" not in tags:
         tags += " #TerryBryant #HollywoodPublicist #NewBook #CreatorEconomy"
     lines.append(tags)
     return "\n".join(lines).strip()
