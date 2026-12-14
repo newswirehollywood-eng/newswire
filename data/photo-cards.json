@@ -410,7 +410,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "web_done": true,
+   "done": true,
+   "credit": "John O'Neill (jjron)\n\nYou can contact me about this image, its re-use, or to make a gratuity (donation) by leaving a message on my talkpage or by sending me an email.\nThis and/or similar images may be available from me in a higher quality or higher resolution format if required. Different terms or a fee may apply., Public domain"
   },
   {
    "commons_file": "Warren Buffett KU Visit.jpg",
@@ -424,7 +427,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Mark Hirschey, CC BY-SA 2.0"
   }
  ]
 }
