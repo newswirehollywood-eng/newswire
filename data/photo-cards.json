@@ -495,6 +495,58 @@
    "web_done": true,
    "done": true,
    "credit": "Andreas Sandberg, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "Carrie Underwood 2019",
+   "out": "tools/probe/carrie3-card.jpg",
+   "out_web": "tools/probe/carrie3-web.jpg",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
+  },
+  {
+   "commons_search": "Carrie Underwood Cry Pretty Tour",
+   "out": "tools/probe/carrie4-card.jpg",
+   "out_web": "tools/probe/carrie4-web.jpg",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
+  },
+  {
+   "commons_search": "Carrie Underwood 2022",
+   "out": "tools/probe/carrie5-card.jpg",
+   "out_web": "tools/probe/carrie5-web.jpg",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
+  },
+  {
+   "commons_search": "Carrie Underwood Mike Fisher",
+   "out": "tools/probe/carrie6-card.jpg",
+   "out_web": "tools/probe/carrie6-web.jpg",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com"
   }
  ]
 }
