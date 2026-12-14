@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "music",
+   "date": "2026-12-14",
+   "image": "img/toliver-nitrous-nw-photo-web.jpg",
+   "photo_author": "Photo: Will Fisher from Richmond, VA, United States, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Don Toliver’s ‘Nitrous’ Roars In at No. 1 With 207,000 Units, His Biggest Week Ever and Second Chart-Topper of 2026",
+   "dek": "Christmas classics took half the Top 10, but the Houston star’s new album outran them all, beating his own February record by 45,000 units. Is ‘Nitrous’ in your rotation yet?",
+   "url": "don-toliver-nitrous-number-one-billboard-200-207000-units.html",
+   "tag": "Music",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/toliver-nitrous-nw-photo-card.jpg"
+  },
+  {
    "section": "film",
    "date": "2026-12-14",
    "image": "img/doomsday-premiere-nw-photo-web.jpg",
