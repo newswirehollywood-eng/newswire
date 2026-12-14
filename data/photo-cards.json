@@ -375,7 +375,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Sony Hall",
    "out": "tools/probe/r1-card.jpg",
-   "out_web": "tools/probe/r1-web.jpg"
+   "out_web": "tools/probe/r1-web.jpg",
+   "commons_file": "Sony Hall 2 (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Found5dollar, CC BY-SA 4.0"
   },
   {
    "kicker": "Probe",
@@ -388,7 +392,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Paramount Hotel New York City",
    "out": "tools/probe/r2-card.jpg",
-   "out_web": "tools/probe/r2-web.jpg"
+   "out_web": "tools/probe/r2-web.jpg",
+   "commons_file": "Paramount Hotel 45 jeh.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Jim.henderson, CC0"
   },
   {
    "kicker": "Probe",
@@ -401,7 +409,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Azealia Banks 2015",
    "out": "tools/probe/r3-card.jpg",
-   "out_web": "tools/probe/r3-web.jpg"
+   "out_web": "tools/probe/r3-web.jpg",
+   "commons_file": "Azealia Banks Mermaid Ball.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "https://www.flickr.com/photos/36292117@N00/, CC BY 2.0"
   },
   {
    "kicker": "Probe",
