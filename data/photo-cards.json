@@ -409,7 +409,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "Warren Buffett KU Visit.jpg",
+   "web_done": true
   },
   {
    "commons_search": "Warren Buffett Berkshire Hathaway shareholders meeting",
@@ -435,7 +437,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "Omaha to Sioux Falls 151.jpg",
+   "web_done": true
   },
   {
    "commons_search": "Vince McMahon",
@@ -448,7 +452,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "Vince McMahon 2.jpg",
+   "web_done": true
   },
   {
    "commons_search": "WWE headquarters Stamford",
@@ -461,7 +467,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "WWE Corporate HQ, Stamford, CT, jjron 02.05.2012.jpg",
+   "web_done": true
   },
   {
    "commons_search": "Kurt Carr",
@@ -474,7 +482,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "Kurt Carr Ministering At the Fountain of Praise In Houston, TX.png",
+   "web_done": true
   },
   {
    "commons_search": "Kurt Carr gospel singer",
@@ -500,7 +510,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "NASA astronaut Leland D. Melvin with his dogs Jake and Scout.jpg",
+   "web_done": true
   },
   {
    "commons_search": "Broward County Courthouse Fort Lauderdale",
@@ -513,7 +525,9 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "done": true
+   "done": true,
+   "commons_file": "Ft. Lauderdale, FL, Courthouse, Broward County, 11-21-2010 (10).JPG",
+   "web_done": true
   }
  ]
 }
