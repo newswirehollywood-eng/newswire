@@ -24,7 +24,14 @@ for j in jobs:
     if not names and j.get("commons_search"):
         sq = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": j["commons_search"] + " filetype:bitmap",
               "srnamespace": 6, "srlimit": 15, "format": "json"})
-        names = [r["title"][5:] for r in json.loads(get("https://commons.wikimedia.org/w/api.php?" + sq))["query"]["search"]]
+        res = json.loads(get("https://commons.wikimedia.org/w/api.php?" + sq))
+        if "query" not in res:
+            # Commons sometimes answers with an error (rate limit): retry once, then skip this job
+            import time; time.sleep(5)
+            res = json.loads(get("https://commons.wikimedia.org/w/api.php?" + sq))
+        if "query" not in res:
+            print("SEARCH FAILED, skipping job:", j.get("out"), str(res.get("error", res))[:200]); continue
+        names = [r["title"][5:] for r in res["query"]["search"]]
     ii = None
     for name in names:
         q = urllib.parse.urlencode({"action": "query", "titles": "File:" + name, "prop": "imageinfo",
