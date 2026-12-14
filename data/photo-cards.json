@@ -375,7 +375,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Jeffrey Dean Morgan by Gage Skidmore 3.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "commons_search": "Jeffrey Dean Morgan Walking Dead Comic Con",
@@ -388,7 +392,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Jeffrey Dean Morgan by Gage Skidmore 3.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "commons_search": "Taye Diggs",
@@ -401,7 +409,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Taye Diggs (21783).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Rhododendrites, CC BY-SA 4.0"
   },
   {
    "commons_search": "Keke Palmer",
@@ -414,7 +426,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Keke Palmer by Gage Skidmore.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "commons_search": "Carrie Underwood",
@@ -427,7 +443,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Carrie Underwood 5 (5694826253).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Matthew Wittkopp from Annapolis, USA, CC BY 2.0"
   },
   {
    "commons_search": "Carrie Underwood Denim Rhinestones Tour",
@@ -453,7 +473,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Vladimir Putin taking the Presidential Oath, 7 May 2000.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Presidential Press and Information Office, CC BY 4.0"
   },
   {
    "commons_search": "Trump National Doral",
@@ -466,7 +490,11 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Doral Golf Resort & Spa Clubhouse - back.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Andreas Sandberg, CC BY-SA 3.0"
   }
  ]
 }
