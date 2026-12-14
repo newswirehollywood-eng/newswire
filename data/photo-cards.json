@@ -339,45 +339,6 @@
    "accent": "#C8102E",
    "bg": "#111111",
    "domain": "newswirehollywood.com",
-   "commons_search": "Don Toliver Rolling Loud",
-   "out": "tools/probe/q1-card.jpg",
-   "out_web": "tools/probe/q1-web.jpg"
-  },
-  {
-   "kicker": "Probe",
-   "headline": "Probe",
-   "focus_y": 0.3,
-   "pages": [],
-   "brand": "Newswire Hollywood",
-   "accent": "#C8102E",
-   "bg": "#111111",
-   "domain": "newswirehollywood.com",
-   "commons_search": "Don Toliver Lollapalooza",
-   "out": "tools/probe/q2-card.jpg",
-   "out_web": "tools/probe/q2-web.jpg"
-  },
-  {
-   "kicker": "Probe",
-   "headline": "Probe",
-   "focus_y": 0.3,
-   "pages": [],
-   "brand": "Newswire Hollywood",
-   "accent": "#C8102E",
-   "bg": "#111111",
-   "domain": "newswirehollywood.com",
-   "commons_search": "Paramount Hotel Times Square 46th Street",
-   "out": "tools/probe/q3-card.jpg",
-   "out_web": "tools/probe/q3-web.jpg"
-  },
-  {
-   "kicker": "Probe",
-   "headline": "Probe",
-   "focus_y": 0.3,
-   "pages": [],
-   "brand": "Newswire Hollywood",
-   "accent": "#C8102E",
-   "bg": "#111111",
-   "domain": "newswirehollywood.com",
    "commons_search": "Ballymena Town Hall",
    "out": "tools/probe/q4-card.jpg",
    "out_web": "tools/probe/q4-web.jpg",
@@ -412,9 +373,48 @@
    "accent": "#C8102E",
    "bg": "#111111",
    "domain": "newswirehollywood.com",
-   "commons_search": "Ali Al Salem Air Base aerial view",
-   "out": "tools/probe/q6-card.jpg",
-   "out_web": "tools/probe/q6-web.jpg"
+   "commons_search": "Sony Hall",
+   "out": "tools/probe/r1-card.jpg",
+   "out_web": "tools/probe/r1-web.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#C8102E",
+   "bg": "#111111",
+   "domain": "newswirehollywood.com",
+   "commons_search": "Paramount Hotel New York City",
+   "out": "tools/probe/r2-card.jpg",
+   "out_web": "tools/probe/r2-web.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#C8102E",
+   "bg": "#111111",
+   "domain": "newswirehollywood.com",
+   "commons_search": "Azealia Banks 2015",
+   "out": "tools/probe/r3-card.jpg",
+   "out_web": "tools/probe/r3-web.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "brand": "Newswire Hollywood",
+   "accent": "#C8102E",
+   "bg": "#111111",
+   "domain": "newswirehollywood.com",
+   "commons_search": "Azealia Banks Coachella",
+   "out": "tools/probe/r4-card.jpg",
+   "out_web": "tools/probe/r4-web.jpg"
   }
  ]
 }
