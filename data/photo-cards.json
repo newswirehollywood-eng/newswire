@@ -380,7 +380,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Ballymena Town Hall",
    "out": "tools/probe/q4-card.jpg",
-   "out_web": "tools/probe/q4-web.jpg"
+   "out_web": "tools/probe/q4-web.jpg",
+   "commons_file": "Ballymena Town Hall (geograph 6611054).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gerald England, CC BY-SA 2.0"
   },
   {
    "kicker": "Probe",
@@ -393,7 +397,11 @@
    "domain": "newswirehollywood.com",
    "commons_search": "Ali Al Salem Air Base flightline",
    "out": "tools/probe/q5-card.jpg",
-   "out_web": "tools/probe/q5-web.jpg"
+   "out_web": "tools/probe/q5-web.jpg",
+   "commons_file": "USMC-110403-M-EF299-216.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Staff Sgt. James R. Richardson, Public domain"
   },
   {
    "kicker": "Probe",
