@@ -25,9 +25,10 @@ for j in jobs:
         sq = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": j["commons_search"] + " filetype:bitmap",
               "srnamespace": 6, "srlimit": 15, "format": "json"})
         res = json.loads(get("https://commons.wikimedia.org/w/api.php?" + sq))
-        if "query" not in res:
-            # Commons sometimes answers with an error (rate limit): retry once, then skip this job
-            import time; time.sleep(5)
+        for _try in range(4):
+            if "query" in res: break
+            # Commons sometimes answers "search too busy": wait and retry, then skip this job
+            import time; time.sleep(10 * (_try + 1))
             res = json.loads(get("https://commons.wikimedia.org/w/api.php?" + sq))
         if "query" not in res:
             print("SEARCH FAILED, skipping job:", j.get("out"), str(res.get("error", res))[:200]); continue
