@@ -311,7 +311,7 @@
    "domain": "newswirehollywood.com"
   },
   {
-   "commons_search": "Huining County Gansu",
+   "commons_search": "Huining",
    "out": "docs/img/wnp-gansu-quake-photo-card.jpg",
    "kicker": "Asia-Pacific · Earthquake",
    "headline": "Earthquake in China's Gansu kills at least 39",
@@ -365,6 +365,20 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com"
+  },
+  {
+   "commons_search": "Gansu rural village houses",
+   "out": "tools/probe/p4-card.jpg",
+   "out_web": "tools/probe/p4-web.jpg",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com"
   }
  ]
 }
