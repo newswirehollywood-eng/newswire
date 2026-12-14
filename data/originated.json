@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2026-12-14",
+   "image": "img/dead-city-nw-photo-web.jpg",
+   "photo_author": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "AMC Kills ‘The Walking Dead: Dead City’ After Three Seasons, but Negan Is Getting His Own ‘Unforgiven’-Style Show",
+   "dek": "Maggie and Negan’s Manhattan run is over, yet AMC is already building a Negan solo series, a Tokyo anime and a Gen-Z spinoff. Is the franchise growing or just reshuffling?",
+   "url": "walking-dead-dead-city-canceled-negan-spinoff-anime-amc.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/dead-city-nw-photo-card.jpg"
+  },
+  {
    "section": "music",
    "date": "2026-12-14",
    "image": "img/toliver-nitrous-nw-photo-web.jpg",
