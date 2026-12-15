@@ -476,7 +476,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Doechii",
-   "out": "tools/probe/doechii.jpg"
+   "out": "tools/probe/doechii.jpg",
+   "commons_file": "Doechii World Pride DC 01.jpg",
+   "done": true,
+   "credit": "Thesavagenorwegian, CC BY 4.0"
   },
   {
    "kicker": "Probe",
@@ -488,7 +491,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Doechii 2025",
-   "out": "tools/probe/doechii2.jpg"
+   "out": "tools/probe/doechii2.jpg",
+   "commons_file": "Doechii World Pride DC 01.jpg",
+   "done": true,
+   "credit": "Thesavagenorwegian, CC BY 4.0"
   },
   {
    "kicker": "Probe",
@@ -500,7 +506,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Gotye",
-   "out": "tools/probe/gotye.jpg"
+   "out": "tools/probe/gotye.jpg",
+   "commons_file": "Gotye, Wally de Backer (7286174858).jpg",
+   "done": true,
+   "credit": "Eva Rinaldi, CC BY-SA 2.0"
   },
   {
    "kicker": "Probe",
@@ -512,7 +521,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Riley Green singer",
-   "out": "tools/probe/riley.jpg"
+   "out": "tools/probe/riley.jpg",
+   "commons_file": "Welcome Riley Green (7) (cropped).jpg",
+   "done": true,
+   "credit": "Sgt. Jordan Arnold, Public domain"
   },
   {
    "kicker": "Probe",
@@ -524,7 +536,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Riley Green 2024",
-   "out": "tools/probe/riley2.jpg"
+   "out": "tools/probe/riley2.jpg",
+   "commons_file": "Riley Green.jpg",
+   "done": true,
+   "credit": "Pfc. Henry Benson, Public domain"
   },
   {
    "kicker": "Probe",
@@ -536,7 +551,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Qatar LNG carrier ship",
-   "out": "tools/probe/lng.jpg"
+   "out": "tools/probe/lng.jpg",
+   "commons_file": "Lijmiliya LNG carrier QatarGas.jpg",
+   "done": true,
+   "credit": "devopstom, CC BY-SA 2.0"
   },
   {
    "kicker": "Probe",
