@@ -478,7 +478,10 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Eva Rinaldi, CC BY-SA 2.0"
   },
   {
    "commons_file": "Lijmiliya LNG carrier QatarGas.jpg",
@@ -492,7 +495,10 @@
    "domain": "worldnewswirepress.com",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "devopstom, CC BY-SA 2.0"
   }
  ]
 }
