@@ -512,7 +512,10 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
   },
   {
    "commons_file": "Hugging at exchange of prisoners of war event in Ukraine, 23 May 2025 (cropped).jpg",
@@ -526,7 +529,10 @@
    "domain": "worldnewswirepress.com",
    "focus_y": 0.25,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "President Of Ukraine, CC0"
   }
  ]
 }
