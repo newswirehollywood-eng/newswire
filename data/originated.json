@@ -2,6 +2,38 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "title": "PRESS RELEASE: Freda Payne Dazzles Palm Springs at ‘Still Kicking,’ the Fabulous Palm Springs Follies Tribute",
+   "dek": "The ‘Band of Gold’ icon joined Donna Mills, Susan Anton and Trina Parks at the historic Plaza Theatre on Dec. 14.",
+   "url": "pr-freda-payne-still-kicking-palm-springs.html",
+   "section": "music",
+   "tag": "Press Release",
+   "byline": "PR STARPOWER Publishing",
+   "date": "2026-12-14",
+   "image": "img/freda-payne-2027-gown.jpg",
+   "social_image": "",
+   "photo_author": "PR STARPOWER",
+   "photo_licence": "Own photo",
+   "signed_off_by": "Terry (Freda Payne coverage, Dec 14 2026)",
+   "disclosure": "",
+   "embargo": ""
+  },
+  {
+   "title": "Still Standing, Still Electric: Freda Payne Heads Into 2027 With Fresh Energy",
+   "dek": "Fresh off a glittering turn at the Palm Springs Follies tribute, the ‘Band of Gold’ star already has a January date on the calendar. What do you want to hear from her next?",
+   "url": "freda-payne-still-standing-2027.html",
+   "section": "music",
+   "tag": "Legends",
+   "byline": "News Desk",
+   "date": "2026-12-14",
+   "image": "img/freda-payne-2027-portrait.jpg",
+   "social_image": "img/freda-payne-2027-card.jpg",
+   "photo_author": "Newswire Hollywood",
+   "photo_licence": "Own photo",
+   "signed_off_by": "Terry (Freda Payne coverage, Dec 14 2026)",
+   "disclosure": "",
+   "embargo": ""
+  },
+  {
    "section": "television",
    "date": "2026-12-14",
    "image": "img/mcmahon-ringleader-nw-photo-web.jpg",
