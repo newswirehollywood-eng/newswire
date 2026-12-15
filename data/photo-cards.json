@@ -499,6 +499,102 @@
    "web_done": true,
    "done": true,
    "credit": "devopstom, CC BY-SA 2.0"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Alex Kurtzman",
+   "out": "tools/probe/p0.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Alex Kurtzman by Gage Skidmore",
+   "out": "tools/probe/p1.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Dionne Warwick",
+   "out": "tools/probe/p2.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Dionne Warwick 2019",
+   "out": "tools/probe/p3.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Dionne Warwick 2014",
+   "out": "tools/probe/p4.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Dionne Warwick Kennedy Center",
+   "out": "tools/probe/p5.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Gomel Rumyantsev Paskevich Palace",
+   "out": "tools/probe/p6.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Ukrainian prisoners of war exchange",
+   "out": "tools/probe/p7.jpg"
   }
  ]
 }
