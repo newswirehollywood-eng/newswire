@@ -444,7 +444,10 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.4,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Troutfarm27, CC BY-SA 4.0"
   },
   {
    "commons_file": "80-391-9014 Kyiv Sofia 2 RB 24.jpg",
@@ -458,7 +461,10 @@
    "domain": "worldnewswirepress.com",
    "focus_y": 0.4,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Rbrechko, CC BY-SA 4.0"
   }
  ]
 }
