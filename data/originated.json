@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "music",
+   "date": "2026-12-15",
+   "image": "img/gotye-doechii-nw-photo-web.jpg",
+   "photo_author": "Photo: Eva Rinaldi, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Gotye Sues Doechii for $10 Million, Saying the ‘Anxiety’ Sample She Thanked Him For at the Grammys Was Never Cleared",
+   "dek": "The ‘Somebody That I Used to Know’ singer says he has not been paid a dollar for the hit built on his song, and names Capitol, Universal and Top Dawg too. Should samples be cleared before release?",
+   "url": "gotye-sues-doechii-anxiety-sample-10-million.html",
+   "tag": "Music",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/gotye-doechii-nw-photo-card.jpg"
+  },
+  {
    "title": "PRESS RELEASE: Freda Payne Dazzles Palm Springs at ‘Still Kicking,’ the Fabulous Palm Springs Follies Tribute",
    "dek": "The ‘Band of Gold’ icon joined Donna Mills, Susan Anton and Trina Parks at the historic Plaza Theatre on Dec. 14.",
    "url": "pr-freda-payne-still-kicking-palm-springs.html",
