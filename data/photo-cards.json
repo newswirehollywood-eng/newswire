@@ -465,6 +465,90 @@
    "web_done": true,
    "done": true,
    "credit": "Rbrechko, CC BY-SA 4.0"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Doechii",
+   "out": "tools/probe/doechii.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Doechii 2025",
+   "out": "tools/probe/doechii2.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Gotye",
+   "out": "tools/probe/gotye.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Riley Green singer",
+   "out": "tools/probe/riley.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Riley Green 2024",
+   "out": "tools/probe/riley2.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Qatar LNG carrier ship",
+   "out": "tools/probe/lng.jpg"
+  },
+  {
+   "kicker": "Probe",
+   "headline": "Probe",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Nakilat LNG tanker",
+   "out": "tools/probe/lng2.jpg"
   }
  ]
 }
