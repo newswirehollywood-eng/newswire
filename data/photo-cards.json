@@ -442,7 +442,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Sylvio et Robert Downey Jr.jpg",
+   "done": true,
+   "credit": "Filipo34, CC BY-SA 4.0"
   },
   {
    "commons_search": "Chris Evans by Gage Skidmore 2",
@@ -454,7 +457,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Chris Evans by Gage Skidmore cropped.jpg",
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 2.0"
   },
   {
    "commons_search": "Pedro Pascal by Gage Skidmore",
@@ -466,7 +472,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Pedro Pascal by Gage Skidmore.jpg",
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "commons_search": "Crypto.com Arena exterior",
@@ -478,7 +487,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Crypto.com Arena exterior 2023.jpg",
+   "done": true,
+   "credit": "Troutfarm27, CC BY-SA 4.0"
   },
   {
    "commons_search": "Saint Sophia Cathedral Kyiv",
@@ -490,7 +502,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "80-391-9014 Kyiv Sofia 2 RB 24.jpg",
+   "done": true,
+   "credit": "Rbrechko, CC BY-SA 4.0"
   },
   {
    "commons_search": "Kyiv Christmas tree Sophia Square",
@@ -502,7 +517,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Kyiv Sophia-Square 2021-2022-5.jpg",
+   "done": true,
+   "credit": "Greater Ukraine, CC0"
   },
   {
    "commons_search": "Robert Downey Jr. Avengers Endgame premiere",
@@ -526,7 +544,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "commons_file": "Florence Pugh by Gage Skidmore.jpg",
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 2.0"
   }
  ]
 }
