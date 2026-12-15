@@ -545,7 +545,11 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Johnny Depp-2821.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Harald Krichel, CC BY-SA 3.0"
   },
   {
    "commons_search": "Johnny Depp Venice Film Festival 2020",
@@ -584,7 +588,11 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Johnny Depp-2821.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Harald Krichel, CC BY-SA 3.0"
   },
   {
    "commons_search": "Bishop William Murphy",
@@ -597,7 +605,11 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Limerick - Swans At The Bishop's Quay (5770851641).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "William Murphy from Dublin, Ireland, CC BY-SA 2.0"
   },
   {
    "commons_search": "William Murphy dReam Center",
@@ -623,7 +635,11 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Atlanta skyline from Jackson Street Bridge 2020.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Marc Merlin, CC BY-SA 4.0"
   }
  ]
 }
