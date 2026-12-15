@@ -510,7 +510,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Alex Kurtzman",
-   "out": "tools/probe/p0.jpg"
+   "out": "tools/probe/p0.jpg",
+   "commons_file": "Alex Kurtzman San Diego Comic Con 2019.jpg",
+   "done": true,
+   "credit": "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -522,7 +525,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Alex Kurtzman by Gage Skidmore",
-   "out": "tools/probe/p1.jpg"
+   "out": "tools/probe/p1.jpg",
+   "commons_file": "Alex Kurtzman San Diego Comic Con 2019.jpg",
+   "done": true,
+   "credit": "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -534,7 +540,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Dionne Warwick",
-   "out": "tools/probe/p2.jpg"
+   "out": "tools/probe/p2.jpg",
+   "commons_file": "Dionne Warwick 2021.jpg",
+   "done": true,
+   "credit": "Montclair Film, CC BY 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -546,7 +555,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Dionne Warwick 2019",
-   "out": "tools/probe/p3.jpg"
+   "out": "tools/probe/p3.jpg",
+   "commons_file": "Dionne Warwicke 2002.jpg",
+   "done": true,
+   "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel  Maryland, USA, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -570,7 +582,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Dionne Warwick Kennedy Center",
-   "out": "tools/probe/p5.jpg"
+   "out": "tools/probe/p5.jpg",
+   "commons_file": "Joe Biden and Jill Biden at the 46th Kennedy Center honorees on December 3, 2023, in the White House Oval Office from left are Billy Crystal, Renée Fleming, Dionne Warwick, Queen Latifah and Barry Gibb.jpg",
+   "done": true,
+   "credit": "The White House, Public domain"
   },
   {
    "brand": "Newswire Hollywood",
@@ -582,7 +597,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Gomel Rumyantsev Paskevich Palace",
-   "out": "tools/probe/p6.jpg"
+   "out": "tools/probe/p6.jpg",
+   "commons_file": "Ruined Rumyantsev-Paskevich Palace in Gomel, 1943.jpg",
+   "done": true,
+   "credit": "Unknown authorUnknown author, CC BY-SA 3.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -594,7 +612,10 @@
    "focus_y": 0.3,
    "pages": [],
    "commons_search": "Ukrainian prisoners of war exchange",
-   "out": "tools/probe/p7.jpg"
+   "out": "tools/probe/p7.jpg",
+   "commons_file": "Hugging at exchange of prisoners of war event in Ukraine, 23 May 2025 (cropped).jpg",
+   "done": true,
+   "credit": "President Of Ukraine, CC0"
   }
  ]
 }
