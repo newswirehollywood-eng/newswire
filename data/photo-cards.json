@@ -476,12 +476,11 @@
    "accent": "#D1002E",
    "bg": "#000000",
    "domain": "newswirehollywood.com",
-   "focus_y": 0.3,
+   "focus_y": 0.0,
    "web_focus_y": 0.3,
    "pages": [],
    "web_done": true,
-   "done": true,
-   "credit": "Eva Rinaldi, CC BY-SA 2.0"
+   "done": false
   },
   {
    "commons_file": "Lijmiliya LNG carrier QatarGas.jpg",
