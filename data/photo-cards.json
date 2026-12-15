@@ -546,7 +546,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Harald Krichel, CC BY-SA 3.0"
   },
   {
    "commons_file": "Abelardo de la Espriella Candidato presidencial Colombia.jpg",
@@ -560,7 +563,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Abelardo de la Espriella, CC0"
   }
  ]
 }
