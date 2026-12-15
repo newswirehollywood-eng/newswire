@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2026-12-15",
+   "image": "img/kurtzman-cbs-nw-photo-web.jpg",
+   "photo_author": "Photo: Gage Skidmore, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘Star Trek’ Boss Alex Kurtzman Is Leaving CBS Studios After 15 Years, and No New Trek Series Is Lined Up Behind Him",
+   "dek": "The producer who rebuilt Star Trek for streaming exits when his deal ends this month. ‘Starfleet Academy’ and ‘Strange New Worlds’ wrap up in 2027. Where should Trek go next?",
+   "url": "alex-kurtzman-leaving-cbs-studios-star-trek.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/kurtzman-cbs-nw-photo-card.jpg"
+  },
+  {
    "section": "music",
    "date": "2026-12-15",
    "image": "img/gotye-doechii-nw-photo-web.jpg",
