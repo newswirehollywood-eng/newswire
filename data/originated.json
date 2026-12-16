@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-16",
+   "image": "img/doomsday-reviews-nw-photo-web.jpg",
+   "photo_author": "Photo: nagi usano, CC BY-SA 2.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Avengers: Doomsday Hits 50% on Rotten Tomatoes, and a Wall Street Analyst Warns the Reviews Could “Further Diminish the Marvel Brand”",
+   "dek": "TD Cowen’s Doug Creutz says “this much money and talent should have yielded a better result.” Morgan Stanley says fans will show up anyway. It opens Friday. Are you going?",
+   "url": "avengers-doomsday-reviews-wall-street-analyst-marvel-brand-warning.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/doomsday-reviews-nw-photo-card.jpg"
+  },
+  {
    "section": "television",
    "date": "2026-12-16",
    "image": "img/celine-dion-nw-photo-web.jpg",
