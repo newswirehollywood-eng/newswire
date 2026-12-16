@@ -628,7 +628,11 @@
    "pages": [],
    "commons_search": "Jon Favreau by Gage Skidmore",
    "out": "tools/probe/favreau-card.jpg",
-   "out_web": "tools/probe/favreau-web.jpg"
+   "out_web": "tools/probe/favreau-web.jpg",
+   "commons_file": "Jon Favreau & Ron Brownstein (27336432844).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -656,7 +660,11 @@
    "pages": [],
    "commons_search": "Robert Downey Jr. by Gage Skidmore",
    "out": "tools/probe/rdj2-card.jpg",
-   "out_web": "tools/probe/rdj2-web.jpg"
+   "out_web": "tools/probe/rdj2-web.jpg",
+   "commons_file": "Robert Downey Jr 2014 Comic Con (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -684,7 +692,11 @@
    "pages": [],
    "commons_search": "Jim Caviezel 2023",
    "out": "tools/probe/caviezel2-card.jpg",
-   "out_web": "tools/probe/caviezel2-web.jpg"
+   "out_web": "tools/probe/caviezel2-web.jpg",
+   "commons_file": "Thank you Jim Caviezel, Tim Ballard.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "RayRayForever, CC BY-SA 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -698,7 +710,11 @@
    "pages": [],
    "commons_search": "James Comey official portrait",
    "out": "tools/probe/comey-card.jpg",
-   "out_web": "tools/probe/comey-web.jpg"
+   "out_web": "tools/probe/comey-web.jpg",
+   "commons_file": "James Comey official portrait (3x4 cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Federal Bureau of Investigation, Public domain"
   },
   {
    "brand": "Newswire Hollywood",
