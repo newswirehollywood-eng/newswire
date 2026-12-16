@@ -681,7 +681,11 @@
    "pages": [],
    "commons_search": "Timothy Busfield",
    "out": "tools/probe/busfield1-card.jpg",
-   "out_web": "tools/probe/busfield1-web.jpg"
+   "out_web": "tools/probe/busfield1-web.jpg",
+   "commons_file": "Timothy Busfield 2016.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Allan Lundell, CC BY 3.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -694,7 +698,11 @@
    "pages": [],
    "commons_search": "Timothy Busfield 2019",
    "out": "tools/probe/busfield2-card.jpg",
-   "out_web": "tools/probe/busfield2-web.jpg"
+   "out_web": "tools/probe/busfield2-web.jpg",
+   "commons_file": "Guest Artist Laine Thom (53193992706).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "GrandTetonNPS, Public domain"
   },
   {
    "brand": "Newswire Hollywood",
@@ -707,7 +715,11 @@
    "pages": [],
    "commons_search": "James Talarico",
    "out": "tools/probe/talarico1-card.jpg",
-   "out_web": "tools/probe/talarico1-web.jpg"
+   "out_web": "tools/probe/talarico1-web.jpg",
+   "commons_file": "James Talarico Open Congress Austin 2023.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Larry D. Moore, CC BY 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -720,7 +732,11 @@
    "pages": [],
    "commons_search": "James Talarico 2025",
    "out": "tools/probe/talarico2-card.jpg",
-   "out_web": "tools/probe/talarico2-web.jpg"
+   "out_web": "tools/probe/talarico2-web.jpg",
+   "commons_file": "¡Viva Democracy! Awesome turnout last night at the James Talarico Rally at The Backyard.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "H. Michael Karshis, CC BY 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -733,7 +749,11 @@
    "pages": [],
    "commons_search": "Supreme Court of the United States building west facade",
    "out": "tools/probe/scotus1-card.jpg",
-   "out_web": "tools/probe/scotus1-web.jpg"
+   "out_web": "tools/probe/scotus1-web.jpg",
+   "commons_file": "Panorama of United States Supreme Court Building at Dusk.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Joe Ravi, CC BY-SA 3.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -746,7 +766,11 @@
    "pages": [],
    "commons_search": "E. Jean Carroll",
    "out": "tools/probe/carroll1-card.jpg",
-   "out_web": "tools/probe/carroll1-web.jpg"
+   "out_web": "tools/probe/carroll1-web.jpg",
+   "commons_file": "Ejean-two hands.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "julieannesmo, CC BY-SA 3.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -759,7 +783,11 @@
    "pages": [],
    "commons_search": "Bernalillo County Courthouse Albuquerque",
    "out": "tools/probe/abqcourt1-card.jpg",
-   "out_web": "tools/probe/abqcourt1-web.jpg"
+   "out_web": "tools/probe/abqcourt1-web.jpg",
+   "commons_file": "Bernalillo County Courthouse, Albuquerque, NM, 2008.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "teofilo, CC BY 2.0"
   }
  ]
 }
