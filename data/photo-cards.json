@@ -580,7 +580,10 @@
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
-   "domain": "newswirehollywood.com"
+   "domain": "newswirehollywood.com",
+   "web_done": true,
+   "done": true,
+   "credit": "iHeartRadioCA, CC BY 3.0"
   },
   {
    "commons_file": "Agents Shoot Less Lethals on Nicollet Avenue in Minneapolis-January 24, 2026.jpg",
@@ -594,7 +597,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Chad Davis, CC BY 4.0"
   },
   {
    "brand": "Hollywood News Access",
@@ -622,7 +628,11 @@
    "pages": [],
    "commons_search": "Billy Joel in concert 2014",
    "out": "tools/probe/joel4-card.jpg",
-   "out_web": "tools/probe/joel4-web.jpg"
+   "out_web": "tools/probe/joel4-web.jpg",
+   "commons_file": "Wrigley Field Billy Joel (15342024392).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "jai Mansson from Chicago, United States in America, CC BY-SA 2.0"
   },
   {
    "brand": "Hollywood News Access",
@@ -650,7 +660,11 @@
    "pages": [],
    "commons_search": "Billy Joel Hyde Park",
    "out": "tools/probe/joel6-card.jpg",
-   "out_web": "tools/probe/joel6-web.jpg"
+   "out_web": "tools/probe/joel6-web.jpg",
+   "commons_file": "BillyJoel Hyde Park 2023 (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Raph_PH, CC BY 2.0"
   },
   {
    "brand": "Hollywood News Access",
@@ -692,7 +706,11 @@
    "pages": [],
    "commons_search": "Wheaton College Blanchard Hall",
    "out": "tools/probe/wheaton-card.jpg",
-   "out_web": "tools/probe/wheaton-web.jpg"
+   "out_web": "tools/probe/wheaton-web.jpg",
+   "commons_file": "Blanchard Hall Wheaton College.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Sea Cow, CC BY-SA 4.0"
   }
  ]
 }
