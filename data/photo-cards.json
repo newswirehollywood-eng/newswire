@@ -669,6 +669,97 @@
    "web_done": true,
    "done": true,
    "credit": "Harrison Keely, CC BY 4.0"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Timothy Busfield",
+   "out": "tools/probe/busfield1-card.jpg",
+   "out_web": "tools/probe/busfield1-web.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Timothy Busfield 2019",
+   "out": "tools/probe/busfield2-card.jpg",
+   "out_web": "tools/probe/busfield2-web.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "James Talarico",
+   "out": "tools/probe/talarico1-card.jpg",
+   "out_web": "tools/probe/talarico1-web.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "James Talarico 2025",
+   "out": "tools/probe/talarico2-card.jpg",
+   "out_web": "tools/probe/talarico2-web.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Supreme Court of the United States building west facade",
+   "out": "tools/probe/scotus1-card.jpg",
+   "out_web": "tools/probe/scotus1-web.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "E. Jean Carroll",
+   "out": "tools/probe/carroll1-card.jpg",
+   "out_web": "tools/probe/carroll1-web.jpg"
+  },
+  {
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Bernalillo County Courthouse Albuquerque",
+   "out": "tools/probe/abqcourt1-card.jpg",
+   "out_web": "tools/probe/abqcourt1-web.jpg"
   }
  ]
 }
