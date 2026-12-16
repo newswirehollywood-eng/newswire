@@ -637,9 +637,9 @@
    "credit": "Federal Bureau of Investigation, Public domain"
   },
   {
-   "commons_search": "Celine Dion Courage World Tour",
-   "out": "tools/probe/celine1-card.jpg",
-   "out_web": "tools/probe/celine1-web.jpg",
+   "commons_search": "Céline Dion Courage World Tour 2019",
+   "out": "tools/probe/celine4-card.jpg",
+   "out_web": "tools/probe/celine4-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -651,27 +651,9 @@
    "pages": []
   },
   {
-   "commons_search": "Céline Dion 2019",
-   "out": "tools/probe/celine2-card.jpg",
-   "out_web": "tools/probe/celine2-web.jpg",
-   "brand": "Newswire Hollywood",
-   "accent": "#D1002E",
-   "bg": "#000000",
-   "kicker": "Probe",
-   "headline": "Probe",
-   "domain": "newswirehollywood.com",
-   "focus_y": 0.3,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "Céline Dion live at Hyde Park, London. July 2019.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "FerminDion, CC BY-SA 4.0"
-  },
-  {
-   "commons_search": "Celine Dion Olympics 2024",
-   "out": "tools/probe/celine3-card.jpg",
-   "out_web": "tools/probe/celine3-web.jpg",
+   "commons_search": "Céline Dion Cannes 2017",
+   "out": "tools/probe/celine5-card.jpg",
+   "out_web": "tools/probe/celine5-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -683,9 +665,9 @@
    "pages": []
   },
   {
-   "commons_search": "Brooke Shields by Gage Skidmore",
-   "out": "tools/probe/brooke1-card.jpg",
-   "out_web": "tools/probe/brooke1-web.jpg",
+   "commons_search": "Brooke Shields Tribeca",
+   "out": "tools/probe/brooke3-card.jpg",
+   "out_web": "tools/probe/brooke3-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -697,27 +679,9 @@
    "pages": []
   },
   {
-   "commons_search": "Brooke Shields 2023",
-   "out": "tools/probe/brooke2-card.jpg",
-   "out_web": "tools/probe/brooke2-web.jpg",
-   "brand": "Newswire Hollywood",
-   "accent": "#D1002E",
-   "bg": "#000000",
-   "kicker": "Probe",
-   "headline": "Probe",
-   "domain": "newswirehollywood.com",
-   "focus_y": 0.3,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "Comedian Bob Hope, actress Brooke Shields, left, and country music singer Barbara Mandrell perform in a skit during \"Bob Hope's High Flying Birthday Extravaganza,\" a television show - DPLA - 3c75dc331889fd48c97621df1eeeb696.jpeg",
-   "web_done": true,
-   "done": true,
-   "credit": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994, Public domain"
-  },
-  {
-   "commons_search": "St. Andrew's Church Mount Pleasant South Carolina",
-   "out": "tools/probe/acna1-card.jpg",
-   "out_web": "tools/probe/acna1-web.jpg",
+   "commons_search": "Brooke Shields 2015",
+   "out": "tools/probe/brooke4-card.jpg",
+   "out_web": "tools/probe/brooke4-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -729,9 +693,9 @@
    "pages": []
   },
   {
-   "commons_search": "Anglican Church in North America archbishop",
-   "out": "tools/probe/acna2-card.jpg",
-   "out_web": "tools/probe/acna2-web.jpg",
+   "commons_search": "Brooke Shields 2017",
+   "out": "tools/probe/brooke5-card.jpg",
+   "out_web": "tools/probe/brooke5-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -743,9 +707,9 @@
    "pages": []
   },
   {
-   "commons_search": "White House north facade 2023",
-   "out": "tools/probe/wh1-card.jpg",
-   "out_web": "tools/probe/wh1-web.jpg",
+   "commons_search": "Saint Vincent Archabbey Basilica Latrobe",
+   "out": "tools/probe/acna3-card.jpg",
+   "out_web": "tools/probe/acna3-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -754,11 +718,35 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "Hamburg, Elbphilharmonie -- 2023 -- 6569 (bw).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Dietmar Rabich, CC BY-SA 4.0"
+   "pages": []
+  },
+  {
+   "commons_search": "Anglican Church in North America",
+   "out": "tools/probe/acna4-card.jpg",
+   "out_web": "tools/probe/acna4-web.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "White House north portico",
+   "out": "tools/probe/wh2-card.jpg",
+   "out_web": "tools/probe/wh2-web.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "kicker": "Probe",
+   "headline": "Probe",
+   "domain": "newswirehollywood.com",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
