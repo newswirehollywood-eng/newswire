@@ -637,9 +637,9 @@
    "credit": "Federal Bureau of Investigation, Public domain"
   },
   {
-   "commons_search": "Céline Dion Courage World Tour 2019",
-   "out": "tools/probe/celine4-card.jpg",
-   "out_web": "tools/probe/celine4-web.jpg",
+   "commons_search": "Southampton Village New York Main Street",
+   "out": "tools/probe/south1-card.jpg",
+   "out_web": "tools/probe/south1-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -651,9 +651,9 @@
    "pages": []
   },
   {
-   "commons_search": "Céline Dion Cannes 2017",
-   "out": "tools/probe/celine5-card.jpg",
-   "out_web": "tools/probe/celine5-web.jpg",
+   "commons_search": "Jobs Lane Southampton",
+   "out": "tools/probe/south2-card.jpg",
+   "out_web": "tools/probe/south2-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -665,9 +665,9 @@
    "pages": []
   },
   {
-   "commons_search": "Brooke Shields Tribeca",
-   "out": "tools/probe/brooke3-card.jpg",
-   "out_web": "tools/probe/brooke3-web.jpg",
+   "commons_search": "Saint Vincent Archabbey",
+   "out": "tools/probe/acna5-card.jpg",
+   "out_web": "tools/probe/acna5-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -679,45 +679,9 @@
    "pages": []
   },
   {
-   "commons_search": "Brooke Shields 2015",
-   "out": "tools/probe/brooke4-card.jpg",
-   "out_web": "tools/probe/brooke4-web.jpg",
-   "brand": "Newswire Hollywood",
-   "accent": "#D1002E",
-   "bg": "#000000",
-   "kicker": "Probe",
-   "headline": "Probe",
-   "domain": "newswirehollywood.com",
-   "focus_y": 0.3,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "Some People With Severe Depression - People With Mental Illnesses Who Enrich Or Have Enriched Our Lives (22741192277).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Chic Bee, CC BY 2.0"
-  },
-  {
-   "commons_search": "Brooke Shields 2017",
-   "out": "tools/probe/brooke5-card.jpg",
-   "out_web": "tools/probe/brooke5-web.jpg",
-   "brand": "Newswire Hollywood",
-   "accent": "#D1002E",
-   "bg": "#000000",
-   "kicker": "Probe",
-   "headline": "Probe",
-   "domain": "newswirehollywood.com",
-   "focus_y": 0.3,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "2017-07-23 14 01 02 View east along U.S. Route 22 (Robert C. Byrd Expressway) just east of Exit 4 (Brooke County Route 13-Three Springs Drive) in Weirton, Brooke County, West Virginia.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Famartin, CC BY-SA 4.0"
-  },
-  {
-   "commons_search": "Saint Vincent Archabbey Basilica Latrobe",
-   "out": "tools/probe/acna3-card.jpg",
-   "out_web": "tools/probe/acna3-web.jpg",
+   "commons_search": "Saint Vincent Basilica Latrobe Pennsylvania",
+   "out": "tools/probe/acna6-card.jpg",
+   "out_web": "tools/probe/acna6-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -729,9 +693,9 @@
    "pages": []
   },
   {
-   "commons_search": "Anglican Church in North America",
-   "out": "tools/probe/acna4-card.jpg",
-   "out_web": "tools/probe/acna4-web.jpg",
+   "commons_search": "Anglican bishops procession",
+   "out": "tools/probe/acna7-card.jpg",
+   "out_web": "tools/probe/acna7-web.jpg",
    "brand": "Newswire Hollywood",
    "accent": "#D1002E",
    "bg": "#000000",
@@ -740,29 +704,7 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "Archbishop Robert Duncan of the Anglican Church in North America.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Flickr user jakeliefer, CC BY 2.5"
-  },
-  {
-   "commons_search": "White House north portico",
-   "out": "tools/probe/wh2-card.jpg",
-   "out_web": "tools/probe/wh2-web.jpg",
-   "brand": "Newswire Hollywood",
-   "accent": "#D1002E",
-   "bg": "#000000",
-   "kicker": "Probe",
-   "headline": "Probe",
-   "domain": "newswirehollywood.com",
-   "focus_y": 0.3,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "The White House North Portico in Washington, D.C.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Harrison Keely, CC BY 4.0"
+   "pages": []
   }
  ]
 }
