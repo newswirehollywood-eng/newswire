@@ -612,9 +612,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Jodie Foster by Gage Skidmore",
-   "out": "tools/probe/foster-card.jpg",
-   "out_web": "tools/probe/foster-web.jpg"
+   "commons_search": "Robert Downey Jr. Spider-Man Homecoming premiere",
+   "out": "tools/probe/rdj3-card.jpg",
+   "out_web": "tools/probe/rdj3-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -626,13 +626,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Jon Favreau by Gage Skidmore",
-   "out": "tools/probe/favreau-card.jpg",
-   "out_web": "tools/probe/favreau-web.jpg",
-   "commons_file": "Jon Favreau & Ron Brownstein (27336432844).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Gage Skidmore from Surprise, AZ, United States of America, CC BY-SA 2.0"
+   "commons_search": "Robert Downey Jr. 2019",
+   "out": "tools/probe/rdj4-card.jpg",
+   "out_web": "tools/probe/rdj4-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -644,9 +640,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Robert Downey Jr. McNeal",
-   "out": "tools/probe/rdj-card.jpg",
-   "out_web": "tools/probe/rdj-web.jpg"
+   "commons_search": "Jodie Foster 2021",
+   "out": "tools/probe/foster2-card.jpg",
+   "out_web": "tools/probe/foster2-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -658,13 +654,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Robert Downey Jr. by Gage Skidmore",
-   "out": "tools/probe/rdj2-card.jpg",
-   "out_web": "tools/probe/rdj2-web.jpg",
-   "commons_file": "Robert Downey Jr 2014 Comic Con (cropped).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Gage Skidmore, CC BY-SA 2.0"
+   "commons_search": "Hollywood Walk of Fame stars sidewalk",
+   "out": "tools/probe/wof-card.jpg",
+   "out_web": "tools/probe/wof-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -676,9 +668,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Jim Caviezel by Gage Skidmore",
-   "out": "tools/probe/caviezel-card.jpg",
-   "out_web": "tools/probe/caviezel-web.jpg"
+   "commons_search": "Meryl Streep Cannes 2024",
+   "out": "tools/probe/streep-card.jpg",
+   "out_web": "tools/probe/streep-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -690,13 +682,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Jim Caviezel 2023",
-   "out": "tools/probe/caviezel2-card.jpg",
-   "out_web": "tools/probe/caviezel2-web.jpg",
-   "commons_file": "Thank you Jim Caviezel, Tim Ballard.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "RayRayForever, CC BY-SA 4.0"
+   "commons_search": "Meryl Streep 2024",
+   "out": "tools/probe/streep2-card.jpg",
+   "out_web": "tools/probe/streep2-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -708,13 +696,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "James Comey official portrait",
-   "out": "tools/probe/comey-card.jpg",
-   "out_web": "tools/probe/comey-web.jpg",
-   "commons_file": "James Comey official portrait (3x4 cropped).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Federal Bureau of Investigation, Public domain"
+   "commons_search": "Greta Gerwig 2024",
+   "out": "tools/probe/gerwig-card.jpg",
+   "out_web": "tools/probe/gerwig-web.jpg"
   },
   {
    "brand": "Newswire Hollywood",
@@ -726,9 +710,9 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "E. Barrett Prettyman United States Courthouse",
-   "out": "tools/probe/court-card.jpg",
-   "out_web": "tools/probe/court-web.jpg"
+   "commons_search": "Greta Gerwig Barbie premiere",
+   "out": "tools/probe/gerwig2-card.jpg",
+   "out_web": "tools/probe/gerwig2-web.jpg"
   }
  ]
 }
