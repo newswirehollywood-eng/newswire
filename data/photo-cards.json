@@ -628,7 +628,11 @@
    "pages": [],
    "commons_search": "Robert Downey Jr. 2019",
    "out": "tools/probe/rdj4-card.jpg",
-   "out_web": "tools/probe/rdj4-web.jpg"
+   "out_web": "tools/probe/rdj4-web.jpg",
+   "commons_file": "Robert Downey Jr. - 2019 Disney Legends Awards Ceremony - D23 EXPO 2019 - 51440746578.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "nagi usano, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -656,7 +660,11 @@
    "pages": [],
    "commons_search": "Hollywood Walk of Fame stars sidewalk",
    "out": "tools/probe/wof-card.jpg",
-   "out_web": "tools/probe/wof-web.jpg"
+   "out_web": "tools/probe/wof-web.jpg",
+   "commons_file": "Hollywood Walk of Fame, Hollywood, California.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Ken Lund, CC BY-SA 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -670,7 +678,11 @@
    "pages": [],
    "commons_search": "Meryl Streep Cannes 2024",
    "out": "tools/probe/streep-card.jpg",
-   "out_web": "tools/probe/streep-web.jpg"
+   "out_web": "tools/probe/streep-web.jpg",
+   "commons_file": "Meryl Streep interview at Festival de Cannes 2024.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Kevin Payravi, CC BY-SA 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -684,7 +696,11 @@
    "pages": [],
    "commons_search": "Meryl Streep 2024",
    "out": "tools/probe/streep2-card.jpg",
-   "out_web": "tools/probe/streep2-web.jpg"
+   "out_web": "tools/probe/streep2-web.jpg",
+   "commons_file": "Meryl Streep interview at Festival de Cannes 2024.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Kevin Payravi, CC BY-SA 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -698,7 +714,11 @@
    "pages": [],
    "commons_search": "Greta Gerwig 2024",
    "out": "tools/probe/gerwig-card.jpg",
-   "out_web": "tools/probe/gerwig-web.jpg"
+   "out_web": "tools/probe/gerwig-web.jpg",
+   "commons_file": "Greta Gerwig at the 2024 Cannes Film Festival.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Frank Sun, CC BY-SA 4.0"
   },
   {
    "brand": "Newswire Hollywood",
