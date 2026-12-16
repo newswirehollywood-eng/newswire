@@ -648,7 +648,11 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Southampton (village), New York.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Hayden Soloviev, CC BY 4.0"
   },
   {
    "commons_search": "Jobs Lane Southampton",
@@ -662,7 +666,11 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Southampton Village Historic District Jobs Lane Antique Store.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Michael O'Connor, CC BY-SA 4.0"
   },
   {
    "commons_search": "Saint Vincent Archabbey",
@@ -676,7 +684,11 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "St. Vincent Archabbey Basilica.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Jcs7708, CC BY-SA 3.0"
   },
   {
    "commons_search": "Saint Vincent Basilica Latrobe Pennsylvania",
@@ -690,7 +702,11 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Saint Vincent Basilica - Latrobe, Pennsylvania 06.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Farragutful, CC BY-SA 4.0"
   },
   {
    "commons_search": "Anglican bishops procession",
@@ -704,7 +720,11 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Consecration procession at Bishop Seabury.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Julian Dobbs, Public domain"
   }
  ]
 }
