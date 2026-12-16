@@ -614,7 +614,10 @@
    "domain": "newswirehollywood.com",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Troutfarm27, CC BY-SA 4.0"
   },
   {
    "commons_file": "James Comey official portrait (3x4 cropped).jpg",
@@ -628,7 +631,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Federal Bureau of Investigation, Public domain"
   }
  ]
 }
