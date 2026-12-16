@@ -580,7 +580,11 @@
    "pages": [],
    "commons_search": "Taylor Swift The Eras Tour",
    "out": "tools/probe/swift-card.jpg",
-   "out_web": "tools/probe/swift-web.jpg"
+   "out_web": "tools/probe/swift-web.jpg",
+   "commons_file": "Eras Tour - Inglewood, California - Red act 7.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Paolo V, CC BY 2.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -594,7 +598,11 @@
    "pages": [],
    "commons_search": "Taylor Swift 2023",
    "out": "tools/probe/swift2-card.jpg",
-   "out_web": "tools/probe/swift2-web.jpg"
+   "out_web": "tools/probe/swift2-web.jpg",
+   "commons_file": "Taylor Swift at the 2023 MTV Video Music Awards (3).png",
+   "web_done": true,
+   "done": true,
+   "credit": "iHeartRadioCA, CC BY 3.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -636,7 +644,11 @@
    "pages": [],
    "commons_search": "Billy Joel 2022",
    "out": "tools/probe/joel2-card.jpg",
-   "out_web": "tools/probe/joel2-web.jpg"
+   "out_web": "tools/probe/joel2-web.jpg",
+   "commons_file": "Traditional Portrait Must Love Dogs Low resolution BIlly Joel and his Pug.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "JohnDowlingJr, CC BY-SA 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -650,7 +662,11 @@
    "pages": [],
    "commons_search": "Bill Gothard",
    "out": "tools/probe/gothard-card.jpg",
-   "out_web": "tools/probe/gothard-web.jpg"
+   "out_web": "tools/probe/gothard-web.jpg",
+   "commons_file": "Marvels of the new West - a vivid portrayal of the stupendous marvels in the vast wonderland west of the Missouri River - comprising marvels of nature, marvels of race, marvels of enterprise, marvels (14578466967).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Thayer, William Makepeace, 1820-1898, No restrictions"
   },
   {
    "brand": "Newswire Hollywood",
@@ -664,7 +680,11 @@
    "pages": [],
    "commons_search": "Institute in Basic Life Principles",
    "out": "tools/probe/iblp-card.jpg",
-   "out_web": "tools/probe/iblp-web.jpg"
+   "out_web": "tools/probe/iblp-web.jpg",
+   "commons_file": "Little Beggar (1880), by William-Adolphe Bouguereau.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "William-Adolphe Bouguereau, Public domain"
   },
   {
    "brand": "Newswire Hollywood",
@@ -678,7 +698,11 @@
    "pages": [],
    "commons_search": "Hennepin County Government Center",
    "out": "tools/probe/hennepin-card.jpg",
-   "out_web": "tools/probe/hennepin-web.jpg"
+   "out_web": "tools/probe/hennepin-web.jpg",
+   "commons_file": "Hennepin County Government Center 2018.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "McGhiever, CC BY-SA 4.0"
   },
   {
    "brand": "Newswire Hollywood",
@@ -692,7 +716,11 @@
    "pages": [],
    "commons_search": "Nicollet Avenue Whittier Minneapolis",
    "out": "tools/probe/nicollet-card.jpg",
-   "out_web": "tools/probe/nicollet-web.jpg"
+   "out_web": "tools/probe/nicollet-web.jpg",
+   "commons_file": "Agents Shoot Less Lethals on Nicollet Avenue in Minneapolis-January 24, 2026.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Chad Davis, CC BY 4.0"
   }
  ]
 }
