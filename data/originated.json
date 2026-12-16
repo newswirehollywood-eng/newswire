@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-16",
+   "image": "img/oscar-shortlists-nw-photo-web.jpg",
+   "photo_author": "Photo: iHeartRadioCA, CC BY 3.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘The Odyssey’ Leads the Oscar Shortlists With Seven Mentions as Taylor Swift’s ‘Toy Story 5’ Song Advances and ‘Avengers: Doomsday’ Misses",
+   "dek": "Christopher Nolan’s epic made every list it was eligible for. ‘Wildwood’ made animated history, ‘Spider-Man: Brand New Day’ is in, and Marvel’s biggest swing is out of the effects race. Who was robbed?",
+   "url": "oscar-shortlists-the-odyssey-seven-taylor-swift-toy-story-5-avengers-doomsday-misses.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/oscar-shortlists-nw-photo-card.jpg"
+  },
+  {
    "section": "television",
    "date": "2026-12-15",
    "image": "img/depp-netflix-nw-photo-web.jpg",
