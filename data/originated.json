@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2026-12-16",
+   "image": "img/celine-dion-nw-photo-web.jpg",
+   "photo_author": "Photo: FerminDion, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Celine Dion Returns to Prime Video With ‘I Will Go On,’ a New Documentary on Her Comeback After Stiff-Person Syndrome",
+   "dek": "Irene Taylor, who made ‘I Am: Celine Dion,’ follows her from the Eiffel Tower at the 2024 Olympics to a 16-show Paris run. “What a chance, to have another chance,” Dion says. Will you watch?",
+   "url": "celine-dion-i-will-go-on-prime-video-documentary-irene-taylor.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/celine-dion-nw-photo-card.jpg"
+  },
+  {
    "section": "deals",
    "date": "2026-12-16",
    "image": "img/lakers-theft-nw-photo-web.jpg",
