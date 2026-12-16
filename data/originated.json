@@ -2,6 +2,22 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "deals",
+   "date": "2026-12-16",
+   "image": "img/lakers-theft-nw-photo-web.jpg",
+   "photo_author": "Photo: Troutfarm27, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, free licence (credited on the card)",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Lakers Call Charter’s Plan to Keep Airing Games but Stop Paying ‘Theft’ and Warn a Lawsuit Is ‘Reasonably Anticipated’",
+   "dek": "Spectrum SportsNet wants to keep broadcasting Lakers games through this season while cutting off the $200 million-a-year rights fee on Dec. 31. Team president Lon Rosen fired back in writing. Who blinks first?",
+   "url": "lakers-call-charter-spectrum-sportsnet-plan-theft-lon-rosen-letter.html",
+   "tag": "Deals",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/lakers-theft-nw-photo-card.jpg"
+  },
+  {
    "section": "film",
    "date": "2026-12-16",
    "image": "img/oscar-shortlists-nw-photo-web.jpg",
