@@ -777,7 +777,7 @@
    "credit": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work: O.J., Public domain"
   },
   {
-   "commons_search": "50 Cent Final Lap Tour",
+   "commons_search": "Floyd Mayweather 2022",
    "out": "docs/img/mayweather-50cent-hna-photo-card.jpg",
    "out_web": "docs/img/mayweather-50cent-hna-photo-web.jpg",
    "brand": "Hollywood News Access",
@@ -788,14 +788,10 @@
    "pages": [],
    "accent": "#FF2E88",
    "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "commons_file": "Final Lap Tour 50cent Montreal.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "MChloeLB, CC BY-SA 4.0"
+   "domain": "hollywoodnewsaccess.com"
   },
   {
-   "commons_search": "Southern Baptist Convention Building Nashville",
+   "commons_search": "First Baptist Church Nashville",
    "out": "docs/img/sbc-baptisms-gna-photo-card.jpg",
    "out_web": "docs/img/sbc-baptisms-gna-photo-web.jpg",
    "brand": "Gospel News Access",
@@ -807,6 +803,34 @@
    "focus_y": 0.4,
    "web_focus_y": 0.4,
    "pages": []
+  },
+  {
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Church · Southern Baptists",
+   "headline": "SBC baptisms up 70% since 2021",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "commons_file": "Floyd Mayweather, Jr. cropped.jpg",
+   "out": "tools/probe/fm1-card.jpg",
+   "out_web": "tools/probe/fm1-web.jpg"
+  },
+  {
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Church · Southern Baptists",
+   "headline": "SBC baptisms up 70% since 2021",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "commons_search": "Southern Baptist Theological Seminary",
+   "out": "tools/probe/sbts-card.jpg",
+   "out_web": "tools/probe/sbts-web.jpg"
   }
  ]
 }
