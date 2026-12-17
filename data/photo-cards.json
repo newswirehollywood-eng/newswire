@@ -753,7 +753,11 @@
    "headline": "Crichton estate sues Warner Bros. over ‘ER’ money",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "MichaelCrichton.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Jon Chase photo/Harvard News Office, CC BY 3.0"
   },
   {
    "commons_file": "United States Capitol west front edit2.jpg",
@@ -767,7 +771,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work: O.J., Public domain"
   }
  ]
 }
