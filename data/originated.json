@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "music",
+   "date": "2026-12-17",
+   "image": "img/goldsmith-live-aid-nw-photo-web.jpg",
+   "photo_author": "Photo: Mpoggi0fa, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, CC BY-SA 4.0",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Harvey Goldsmith, the Promoter Who Put Live Aid in Front of 1.5 Billion People, Dies at 80 While Planning One Last Benefit for Ukraine",
+   "dek": "The man who brought Springsteen to Hammersmith and Queen to Wembley’s biggest day died “unexpectedly” after a short illness, with a Rod Stewart concert for Ukraine still on his desk. Which Live Aid moment do you still remember?",
+   "url": "harvey-goldsmith-live-aid-promoter-dies-80.html",
+   "tag": "Music",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/goldsmith-live-aid-nw-photo-card.jpg",
+   "revenue_angle": "Live-music legacy tribute; sponsor slot for concert ticketing and Live Aid anniversary merch"
+  },
+  {
    "section": "television",
    "date": "2026-12-17",
    "image": "img/crichton-er-nw-photo-web.jpg",
