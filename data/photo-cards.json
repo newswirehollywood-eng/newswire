@@ -798,7 +798,6 @@
    "focus_y": 0.35,
    "web_focus_y": 0.35,
    "pages": [],
-   "commons_file": "Peter Hayes & Robert Been of BRMC w Roger Daltrey of the Who and Harvey Goldsmith (58394853).jpg",
    "out": "docs/img/goldsmith-live-aid-nw-photo-card.jpg",
    "out_web": "docs/img/goldsmith-live-aid-nw-photo-web.jpg",
    "brand": "Newswire Hollywood",
@@ -806,7 +805,8 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "kicker": "Music · Live Business",
-   "headline": "Live Aid promoter Harvey Goldsmith dies at 80"
+   "headline": "Live Aid promoter Harvey Goldsmith dies at 80",
+   "commons_search": "Wembley Stadium arch London"
   },
   {
    "focus_y": 0.35,
@@ -827,10 +827,9 @@
    "credit": "watchwithkristin, CC BY-SA 2.0"
   },
   {
-   "focus_y": 0.35,
-   "web_focus_y": 0.35,
+   "focus_y": 0.45,
+   "web_focus_y": 0.45,
    "pages": [],
-   "commons_search": "Thomas Massie official portrait",
    "out": "docs/img/wnp-epstein-override-photo-card.jpg",
    "out_web": "docs/img/wnp-epstein-override-photo-web.jpg",
    "brand": "World Newswire Press",
@@ -838,7 +837,8 @@
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
    "kicker": "United States · Congress",
-   "headline": "Congress overrides Trump: Epstein files bill is law"
+   "headline": "Congress overrides Trump: Epstein files bill is law",
+   "commons_file": "United States Capitol west front edit2.jpg"
   },
   {
    "focus_y": 0.35,
