@@ -777,24 +777,6 @@
    "credit": "United_States_Capitol_-_west_front.jpg: Architect of the Capitol\nderivative work: O.J., Public domain"
   },
   {
-   "commons_search": "Floyd Mayweather 2022",
-   "out": "docs/img/mayweather-50cent-hna-photo-card.jpg",
-   "out_web": "docs/img/mayweather-50cent-hna-photo-web.jpg",
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Lawsuit",
-   "headline": "Mayweather sues 50 Cent",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "commons_file": "Floyd Mayweather The Best Jacket World Art Vladi.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Floyd Mayweather The Best Jacket World Art Vladi, CC BY-SA 4.0"
-  },
-  {
    "commons_search": "First Baptist Church Nashville",
    "out": "docs/img/sbc-baptisms-gna-photo-card.jpg",
    "out_web": "docs/img/sbc-baptisms-gna-photo-web.jpg",
@@ -811,52 +793,6 @@
    "web_done": true,
    "done": true,
    "credit": "Mx. Granger, CC0"
-  },
-  {
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Lawsuit",
-   "headline": "Mayweather sues 50 Cent",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "commons_search": "50 Cent Power premiere",
-   "out": "tools/probe/p0-card.jpg",
-   "out_web": "tools/probe/p0-web.jpg",
-   "commons_file": "Le Cours du Danube depuis sa source, Jusqu'a ses Embouchures ou sont partie de l'Empire d'Allemagne; et des Estats qui ont (IA dr le-cours-du-danube-depuis-sa-source-jusqua-ses-embouchures-ou-sont-partie-14353041).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Nolin, Jean Baptiste, 1648-1708\nCoronelli, Vincenzo (1650-1718)\nDu Tralage, Jean Nicolas, -169, Public domain"
-  },
-  {
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Lawsuit",
-   "headline": "Mayweather sues 50 Cent",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "commons_search": "Curtis Jackson 50 Cent 2018",
-   "out": "tools/probe/p1-card.jpg",
-   "out_web": "tools/probe/p1-web.jpg"
-  },
-  {
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Lawsuit",
-   "headline": "Mayweather sues 50 Cent",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "commons_search": "Floyd Mayweather Jr. 2017 press conference",
-   "out": "tools/probe/p2-card.jpg",
-   "out_web": "tools/probe/p2-web.jpg"
   }
  ]
 }
