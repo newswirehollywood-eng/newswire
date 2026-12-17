@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://newswirehollywood.com/alex-kurtzman-leaving-cbs-studios-star-trek.html</loc>
+    <loc>https://newswirehollywood.com/avengers-doomsday-reviews-wall-street-analyst-marvel-brand-warning.html</loc>
     <news:news>
       <news:publication>
         <news:name>Newswire Hollywood</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>‘Star Trek’ Boss Alex Kurtzman Is Leaving CBS Studios After 15 Years, and No New Trek Series Is Lined Up Behind Him</news:title>
+      <news:publication_date>2026-12-16T23:55:00Z</news:publication_date>
+      <news:title>Avengers: Doomsday Hits 50% on Rotten Tomatoes, and a Wall Street Analyst Warns the Reviews Could “Further Diminish the Marvel Brand”</news:title>
     </news:news>
   </url>
   <url>
@@ -24,28 +24,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://newswirehollywood.com/gotye-sues-doechii-anxiety-sample-10-million.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Gotye Sues Doechii for $10 Million, Saying the ‘Anxiety’ Sample She Thanked Him For at the Grammys Was Never Cleared</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/johnny-depp-netflix-docuseries-allen-hughes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Johnny Depp Opens His Journals for a Four-Part Netflix Docuseries From Allen Hughes, and ‘Nothing Was Off Limits’</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://newswirehollywood.com/lakers-call-charter-spectrum-sportsnet-plan-theft-lon-rosen-letter.html</loc>
     <news:news>
       <news:publication>
@@ -54,17 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Lakers Call Charter’s Plan to Keep Airing Games but Stop Paying ‘Theft’ and Warn a Lawsuit Is ‘Reasonably Anticipated’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/lakers-spectrum-sportsnet-stops-200-million-tv-rights-payments.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Lakers TV Bombshell: Spectrum SportsNet Says It Will Stop Paying the Team’s $200 Million-a-Year Rights Fee</news:title>
     </news:news>
   </url>
   <url>
