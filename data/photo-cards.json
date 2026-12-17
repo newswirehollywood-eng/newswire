@@ -820,7 +820,11 @@
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
    "kicker": "TV · Survivor 51",
-   "headline": "Dr. Sharonda Cox wins Survivor 51 with a perfect game"
+   "headline": "Dr. Sharonda Cox wins Survivor 51 with a perfect game",
+   "commons_file": "Jeff Probst.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "watchwithkristin, CC BY-SA 2.0"
   },
   {
    "focus_y": 0.35,
@@ -848,7 +852,11 @@
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
    "kicker": "Church · Abuse case",
-   "headline": "Ex-priest’s victims speak; judge weighs life term"
+   "headline": "Ex-priest’s victims speak; judge weighs life term",
+   "commons_file": "St Thomas's Church, Crookes, Sheffield - geograph.org.uk - 5664313.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Ian S, CC BY-SA 2.0"
   }
  ]
 }
