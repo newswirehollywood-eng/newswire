@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2026-12-17",
+   "image": "img/crichton-er-nw-photo-web.jpg",
+   "photo_author": "Photo: Jon Chase/Harvard News Office, CC BY 3.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, CC BY 3.0",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Michael Crichton’s Estate Sues Warner Bros. Again, Saying the Studio Sold ‘ER’ to Its Own HBO Max on the Cheap and Shorted Him Millions",
+   "dek": "A new 34-page suit says the studio that made $3.2 billion from the hospital drama took from Crichton’s legacy “twice,” while its fight over ‘The Pitt’ heads to California’s top court. Who should get paid when old shows find new life?",
+   "url": "crichton-estate-sues-warner-bros-er-profits-hbo-max.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/crichton-er-nw-photo-card.jpg",
+   "revenue_angle": "Streaming self-dealing explainer; sponsor slot for entertainment-law and royalty-audit services"
+  },
+  {
    "section": "film",
    "date": "2026-12-16",
    "image": "img/doomsday-reviews-nw-photo-web.jpg",
