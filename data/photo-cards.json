@@ -793,6 +793,62 @@
    "web_done": true,
    "done": true,
    "credit": "Mx. Granger, CC0"
+  },
+  {
+   "focus_y": 0.35,
+   "web_focus_y": 0.35,
+   "pages": [],
+   "commons_file": "Peter Hayes & Robert Been of BRMC w Roger Daltrey of the Who and Harvey Goldsmith (58394853).jpg",
+   "out": "docs/img/goldsmith-live-aid-nw-photo-card.jpg",
+   "out_web": "docs/img/goldsmith-live-aid-nw-photo-web.jpg",
+   "brand": "Newswire Hollywood",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "kicker": "Music · Live Business",
+   "headline": "Live Aid promoter Harvey Goldsmith dies at 80"
+  },
+  {
+   "focus_y": 0.35,
+   "web_focus_y": 0.35,
+   "pages": [],
+   "commons_search": "Jeff Probst",
+   "out": "docs/img/survivor-51-sharonda-hna-photo-card.jpg",
+   "out_web": "docs/img/survivor-51-sharonda-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "kicker": "TV · Survivor 51",
+   "headline": "Dr. Sharonda Cox wins Survivor 51 with a perfect game"
+  },
+  {
+   "focus_y": 0.35,
+   "web_focus_y": 0.35,
+   "pages": [],
+   "commons_search": "Thomas Massie official portrait",
+   "out": "docs/img/wnp-epstein-override-photo-card.jpg",
+   "out_web": "docs/img/wnp-epstein-override-photo-web.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "kicker": "United States · Congress",
+   "headline": "Congress overrides Trump: Epstein files bill is law"
+  },
+  {
+   "focus_y": 0.35,
+   "web_focus_y": 0.35,
+   "pages": [],
+   "commons_search": "St Thomas Church Crookes Sheffield",
+   "out": "docs/img/chris-brain-nos-gna-photo-card.jpg",
+   "out_web": "docs/img/chris-brain-nos-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Church · Abuse case",
+   "headline": "Ex-priest’s victims speak; judge weighs life term"
   }
  ]
 }
