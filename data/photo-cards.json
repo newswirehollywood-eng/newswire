@@ -788,7 +788,11 @@
    "pages": [],
    "accent": "#FF2E88",
    "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com"
+   "domain": "hollywoodnewsaccess.com",
+   "commons_file": "Floyd Mayweather The Best Jacket World Art Vladi.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Floyd Mayweather The Best Jacket World Art Vladi, CC BY-SA 4.0"
   },
   {
    "commons_search": "First Baptist Church Nashville",
@@ -802,7 +806,11 @@
    "headline": "SBC baptisms up 70% since 2021",
    "focus_y": 0.4,
    "web_focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "commons_file": "First Baptist Church, Capitol Hill, Nashville.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Mx. Granger, CC0"
   },
   {
    "brand": "Gospel News Access",
@@ -830,7 +838,11 @@
    "pages": [],
    "commons_search": "Southern Baptist Theological Seminary",
    "out": "tools/probe/sbts-card.jpg",
-   "out_web": "tools/probe/sbts-web.jpg"
+   "out_web": "tools/probe/sbts-web.jpg",
+   "commons_file": "Martin Luther King Jr. at the Southern Baptist Theological Seminary.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Southern Baptist Theological Seminary, CC BY-SA 2.5"
   }
  ]
 }
