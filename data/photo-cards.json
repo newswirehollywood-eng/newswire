@@ -1068,14 +1068,41 @@
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
    "kicker": "Americas · Justice",
-   "headline": "Luigi Mangione sentenced for CEO killing",
+   "headline": "Luigi Mangione gets 35 years for CEO killing",
    "focus_y": 0.4,
    "web_focus_y": 0.4,
    "pages": [],
    "commons_file": "Moynihan-courthouse.jpg",
    "web_done": true,
-   "done": true,
-   "credit": "Americasroof, CC BY-SA 3.0"
+   "done": false
+  },
+  {
+   "commons_file": "Geneviève Bujold - 1969.jpg",
+   "out": "docs/img/bujold-dies-84-hna-photo-card.jpg",
+   "out_web": "docs/img/bujold-dies-84-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "kicker": "In Memoriam",
+   "headline": "Geneviève Bujold dies at 84",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_file": "Pope Leo XIV 2.jpg",
+   "out": "docs/img/pope-leo-children-draw-peace-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-children-draw-peace-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Vatican · Christmas",
+   "headline": "Pope Leo to kids: draw a more peaceful world",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
