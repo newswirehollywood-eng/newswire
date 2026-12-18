@@ -917,6 +917,48 @@
    "web_done": true,
    "done": true,
    "credit": "Lorenzo Iorfino, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "Berlaymont building 2024.jpg",
+   "out": "docs/img/wnp-tiktok-eu-fine-photo-card.jpg",
+   "out_web": "docs/img/wnp-tiktok-eu-fine-photo-web.jpg",
+   "kicker": "Europe · Tech",
+   "headline": "EU fines TikTok a record €1.9 billion",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com"
+  },
+  {
+   "commons_search": "Hilary Duff 2023",
+   "out": "docs/img/hilary-duff-jingle-ball-hna-photo-card.jpg",
+   "out_web": "docs/img/hilary-duff-jingle-ball-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · Doctor's orders",
+   "headline": "Hilary Duff pulls out of Jingle Ball",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
+  },
+  {
+   "commons_file": "James Talarico Open Congress Austin 2023.jpg",
+   "out": "docs/img/talarico-pope-leo-gna-photo-card.jpg",
+   "out_web": "docs/img/talarico-pope-leo-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Faith · Vatican",
+   "headline": "Talarico meets Pope Leo after ICE sermon",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
