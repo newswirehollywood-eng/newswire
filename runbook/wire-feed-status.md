@@ -12890,3 +12890,19 @@ Feeds answered: 9 of 9. Items kept inside the 7-day window: 96 (0 dropped as old
 | Music Business Worldwide | ok | 10 | 0 | feed publishes no image fields at all |
 | TechCrunch AI | ok | 20 | 0 | feed publishes no image fields at all |
 | The Verge | ok | 10 | 10 | - |
+
+## Run 2026-12-18 18:56 UTC
+
+Feeds answered: 9 of 9. Items kept inside the 7-day window: 93 (0 dropped as older).
+
+| Feed | Status | Items | With photo | Note |
+| --- | --- | --- | --- | --- |
+| Variety | ok | 10 | 10 | - |
+| Deadline | ok | 12 | 11 | - |
+| The Wrap | ok | 10 | 0 | carries content:encoded but no usable photo URL |
+| The Hollywood Reporter | ok | 10 | 0 | feed publishes no image fields at all |
+| Billboard | ok | 10 | 7 | - |
+| Rolling Stone | ok | 10 | 0 | feed publishes no image fields at all |
+| Music Business Worldwide | ok | 10 | 0 | feed publishes no image fields at all |
+| TechCrunch AI | ok | 20 | 0 | feed publishes no image fields at all |
+| The Verge | ok | 10 | 9 | - |
