@@ -1089,7 +1089,10 @@
    "headline": "Geneviève Bujold dies at 84",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Unknown authorUnknown author, Public domain"
   },
   {
    "commons_file": "Pope Leo XIV 2.jpg",
