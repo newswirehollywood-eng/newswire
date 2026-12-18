@@ -1091,7 +1091,8 @@
    "web_focus_y": 0.3,
    "pages": [],
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Unknown authorUnknown author, Public domain"
   },
   {
    "commons_file": "Pope Leo XIV 2.jpg",
