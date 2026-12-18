@@ -936,7 +936,7 @@
    "credit": "Cbliu, CC BY-SA 4.0"
   },
   {
-   "commons_search": "Hilary Duff 2023",
+   "commons_search": "Hilary Duff",
    "out": "docs/img/hilary-duff-jingle-ball-hna-photo-card.jpg",
    "out_web": "docs/img/hilary-duff-jingle-ball-hna-photo-web.jpg",
    "brand": "Hollywood News Access",
@@ -965,6 +965,20 @@
    "web_done": true,
    "done": true,
    "credit": "Larry D. Moore, CC BY 4.0"
+  },
+  {
+   "commons_search": "Bridgestone Arena Nashville",
+   "out": "tools/probe/bridgestone-card.jpg",
+   "out_web": "tools/probe/bridgestone-web.jpg",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · Doctor's orders",
+   "headline": "Hilary Duff pulls out of Jingle Ball",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com"
   }
  ]
 }
