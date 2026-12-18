@@ -1074,7 +1074,8 @@
    "pages": [],
    "commons_file": "Moynihan-courthouse.jpg",
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Americasroof, CC BY-SA 3.0"
   },
   {
    "commons_file": "Geneviève Bujold - 1969.jpg",
@@ -1102,7 +1103,10 @@
    "headline": "Pope Leo to kids: draw a more peaceful world",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
   }
  ]
 }
