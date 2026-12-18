@@ -1087,12 +1087,11 @@
    "domain": "hollywoodnewsaccess.com",
    "kicker": "In Memoriam",
    "headline": "Geneviève Bujold dies at 84",
-   "focus_y": 0.2,
+   "focus_y": 0.0,
    "web_focus_y": 0.3,
    "pages": [],
    "web_done": true,
-   "done": true,
-   "credit": "Unknown authorUnknown author, Public domain"
+   "done": false
   },
   {
    "commons_file": "Pope Leo XIV 2.jpg",
