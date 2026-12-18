@@ -930,7 +930,10 @@
    "brand": "World Newswire Press",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com"
+   "domain": "worldnewswirepress.com",
+   "web_done": true,
+   "done": true,
+   "credit": "Cbliu, CC BY-SA 4.0"
   },
   {
    "commons_search": "Hilary Duff 2023",
@@ -958,7 +961,10 @@
    "headline": "Talarico meets Pope Leo after ICE sermon",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Larry D. Moore, CC BY 4.0"
   }
  ]
 }
