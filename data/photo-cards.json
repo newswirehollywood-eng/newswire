@@ -1271,6 +1271,48 @@
    "web_done": true,
    "done": true,
    "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "Delta Goodrem 2026 Eurovision Song Contest (cropped).jpg",
+   "out": "docs/img/strictly-final-hna-photo-card.jpg",
+   "out_web": "docs/img/strictly-final-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "TV · Strictly Final",
+   "headline": "Olympian Tabby Stoecker wins Strictly over Delta Goodrem",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Ayalon Highway Tel Aviv",
+   "out": "docs/img/wnp-tel-aviv-protest-photo-card.jpg",
+   "out_web": "docs/img/wnp-tel-aviv-protest-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Israel",
+   "headline": "Netanyahu vows to topple Israel’s new government",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "Rudolf Lunkenbein",
+   "out": "docs/img/new-martyrs-gna-photo-card.jpg",
+   "out_web": "docs/img/new-martyrs-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Vatican · New Martyrs",
+   "headline": "Pope Leo declares three new martyrs, two from Brazil",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
