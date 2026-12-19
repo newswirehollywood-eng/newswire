@@ -1123,7 +1123,11 @@
    "headline": "Chi McBride's cause of death revealed",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "ChiMcBrideSDCCJuly10.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Cameron Yee at https://www.flickr.com/photos/ygx/, CC BY 2.0"
   },
   {
    "commons_search": "Robert F. Kennedy Department of Justice Building",
@@ -1137,7 +1141,11 @@
    "headline": "Report: banks cut off Christian ministries",
    "focus_y": 0.4,
    "web_focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "commons_file": "Robert F. Kennedy Department of Justice Building exterior door.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Sdkb, CC BY-SA 4.0"
   },
   {
    "commons_search": "Crimean Bridge",
@@ -1151,7 +1159,11 @@
    "headline": "Ukraine hits the Crimean Bridge again",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Крымский мост 21 декабря 2019 года.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Росавтодор, CC BY 4.0"
   }
  ]
 }
