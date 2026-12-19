@@ -1218,6 +1218,49 @@
    "web_done": true,
    "done": true,
    "credit": "Bedford at en.wikipedia, Public domain"
+  },
+  {
+   "commons_file": "A'ja Wilson (53756794398).jpg",
+   "commons_search": "A'ja Wilson",
+   "out": "docs/img/aja-wilson-baby-hna-photo-card.jpg",
+   "out_web": "docs/img/aja-wilson-baby-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love & Family · Baby News",
+   "headline": "A’ja Wilson and Bam Adebayo expecting a baby",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Place de la République Paris monument",
+   "out": "docs/img/wnp-france-protests-photo-card.jpg",
+   "out_web": "docs/img/wnp-france-protests-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Europe · France",
+   "headline": "73,000 march across France; 370 arrested",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_file": "Pope Leo XIV 2.jpg",
+   "out": "docs/img/cavadini-ratzinger-gna-photo-card.jpg",
+   "out_web": "docs/img/cavadini-ratzinger-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Vatican · Theology",
+   "headline": "Pope Leo gives Ratzinger Prize to Notre Dame’s Cavadini",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
