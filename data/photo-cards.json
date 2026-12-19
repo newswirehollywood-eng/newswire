@@ -1232,7 +1232,10 @@
    "headline": "A’ja Wilson and Bam Adebayo expecting a baby",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "John Mac, CC BY-SA 2.0"
   },
   {
    "commons_search": "Place de la République Paris monument",
@@ -1246,7 +1249,11 @@
    "headline": "73,000 march across France; 370 arrested",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "A la Gloire de la République Française.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Léopold Morice, CC BY-SA 3.0"
   },
   {
    "commons_file": "Pope Leo XIV 2.jpg",
@@ -1260,7 +1267,10 @@
    "headline": "Pope Leo gives Ratzinger Prize to Notre Dame’s Cavadini",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
   }
  ]
 }
