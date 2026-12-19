@@ -1177,7 +1177,11 @@
    "headline": "Dan Aykroyd: staph infection ate my ankle",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Dan Aykroyd cropped.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Rnunezart, CC BY-SA 4.0"
   },
   {
    "commons_search": "Harry S Truman Building",
@@ -1191,7 +1195,11 @@
    "headline": "Rubio clears way to deport 4,400 Somali refugees",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "HarryTruman.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Greta Kempton, Public domain"
   },
   {
    "commons_search": "New Albany Indiana downtown",
@@ -1205,7 +1213,11 @@
    "headline": "Indiana pastor resigns over unfaithfulness",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Old State Bank 47150.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Bedford at en.wikipedia, Public domain"
   }
  ]
 }
