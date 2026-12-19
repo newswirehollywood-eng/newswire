@@ -1284,7 +1284,10 @@
    "headline": "Olympian Tabby Stoecker wins Strictly over Delta Goodrem",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Quejaytee, CC BY-SA 4.0"
   },
   {
    "commons_search": "Ayalon Highway Tel Aviv",
@@ -1298,7 +1301,11 @@
    "headline": "Netanyahu vows to topple Israel’s new government",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Ayalon Highway - Tel Aviv, January 2025 05.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Chenspec, CC BY-SA 4.0"
   },
   {
    "commons_search": "Rudolf Lunkenbein",
@@ -1312,7 +1319,11 @@
    "headline": "Pope Leo declares three new martyrs, two from Brazil",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Rudolf Lunkenbein Gedenktafel.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Stefan-Xp, CC BY-SA 3.0"
   }
  ]
 }
