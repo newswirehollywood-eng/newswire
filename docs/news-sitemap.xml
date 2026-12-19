@@ -1,48 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url>
-    <loc>https://newswirehollywood.com/avengers-doomsday-reviews-wall-street-analyst-marvel-brand-warning.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T23:55:00Z</news:publication_date>
-      <news:title>Avengers: Doomsday Hits 50% on Rotten Tomatoes, and a Wall Street Analyst Warns the Reviews Could “Further Diminish the Marvel Brand”</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/clark-gable-ai-king-of-hollywood-microdrama-shortical-son-approves.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Clark Gable Is Back on Screen 65 Years After His Death, as an AI ‘King of Hollywood’ in a 20-Episode Microdrama His Son Signed Off On</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/crichton-estate-sues-warner-bros-er-profits-hbo-max.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Michael Crichton’s Estate Sues Warner Bros. Again, Saying the Studio Sold ‘ER’ to Its Own HBO Max on the Cheap and Shorted Him Millions</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/harvey-goldsmith-live-aid-promoter-dies-80.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>Harvey Goldsmith, the Promoter Who Put Live Aid in Front of 1.5 Billion People, Dies at 80 While Planning One Last Benefit for Ukraine</news:title>
-    </news:news>
-  </url>
 </urlset>
