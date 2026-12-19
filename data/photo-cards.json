@@ -1184,7 +1184,7 @@
    "credit": "Rnunezart, CC BY-SA 4.0"
   },
   {
-   "commons_search": "Harry S Truman Building",
+   "commons_search": "Harry S. Truman Federal Building Department of State",
    "out": "docs/img/wnp-somali-refugees-rubio-photo-card.jpg",
    "out_web": "docs/img/wnp-somali-refugees-rubio-photo-web.jpg",
    "accent": "#D9A93B",
@@ -1195,11 +1195,7 @@
    "headline": "Rubio clears way to deport 4,400 Somali refugees",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": [],
-   "commons_file": "HarryTruman.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Greta Kempton, Public domain"
+   "pages": []
   },
   {
    "commons_search": "New Albany Indiana downtown",
