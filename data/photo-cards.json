@@ -1110,6 +1110,48 @@
    "web_done": true,
    "done": true,
    "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Chi McBride",
+   "out": "docs/img/chi-mcbride-cause-of-death-hna-photo-card.jpg",
+   "out_web": "docs/img/chi-mcbride-cause-of-death-hna-photo-web.jpg",
+   "brand": "Hollywood News Access",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "kicker": "In Memoriam",
+   "headline": "Chi McBride's cause of death revealed",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Robert F. Kennedy Department of Justice Building",
+   "out": "docs/img/doj-debanking-ministries-gna-photo-card.jpg",
+   "out_web": "docs/img/doj-debanking-ministries-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Faith · Religious Liberty",
+   "headline": "Report: banks cut off Christian ministries",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": []
+  },
+  {
+   "commons_search": "Crimean Bridge",
+   "out": "docs/img/wnp-kerch-bridge-strike-photo-card.jpg",
+   "out_web": "docs/img/wnp-kerch-bridge-strike-photo-web.jpg",
+   "brand": "World Newswire Press",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "kicker": "Europe · War in Ukraine",
+   "headline": "Ukraine hits the Crimean Bridge again",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
   }
  ]
 }
