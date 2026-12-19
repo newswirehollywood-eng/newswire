@@ -1164,6 +1164,48 @@
    "web_done": true,
    "done": true,
    "credit": "Росавтодор, CC BY 4.0"
+  },
+  {
+   "commons_search": "Dan Aykroyd",
+   "out": "docs/img/aykroyd-ankle-hna-photo-card.jpg",
+   "out_web": "docs/img/aykroyd-ankle-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Health",
+   "headline": "Dan Aykroyd: staph infection ate my ankle",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Harry S Truman Building",
+   "out": "docs/img/wnp-somali-refugees-rubio-photo-card.jpg",
+   "out_web": "docs/img/wnp-somali-refugees-rubio-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Americas · Immigration",
+   "headline": "Rubio clears way to deport 4,400 Somali refugees",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "New Albany Indiana downtown",
+   "out": "docs/img/millican-graceland-gna-photo-card.jpg",
+   "out_web": "docs/img/millican-graceland-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Church · Leadership",
+   "headline": "Indiana pastor resigns over unfaithfulness",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
   }
  ]
 }
