@@ -1337,7 +1337,11 @@
    "headline": "Princess Eugenie is moving to Dubai",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Princess Eugenie of York.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "GuitarStrummer, CC BY 2.0"
   },
   {
    "commons_search": "Sanaa old city",
@@ -1369,7 +1373,11 @@
    "headline": "Jordan to execute 3 men for church massacre",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Madaba BW 7.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Berthold Werner, CC BY 3.0"
   }
  ]
 }
