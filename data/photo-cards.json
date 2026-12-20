@@ -1481,7 +1481,11 @@
    "headline": "SpaceX scrubs Starship’s 16th flight over a fuel leak",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "SpaceX Starship Superheavy Testing February 2023 (cropped horizontal).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Mobilus In Mobili, CC BY-SA 2.0"
   },
   {
    "commons_search": "Bozoma Saint John",
@@ -1495,7 +1499,11 @@
    "headline": "Bozoma Saint John in ICU after a 3-story honeymoon fall",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Bozoma Saint John (Photo Cred - Maya A Darasaw, MAD Works Photography).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Bozomaasst, CC BY-SA 4.0"
   },
   {
    "commons_file": "Card. Pierbattista Pizzaballa.jpg",
@@ -1509,7 +1517,10 @@
    "headline": "Cardinal in Gaza: ‘You have not been abandoned’",
    "focus_y": 0.25,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Lorenzo Iorfino, CC BY-SA 4.0"
   }
  ]
 }
