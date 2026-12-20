@@ -1414,6 +1414,48 @@
    "web_done": true,
    "done": true,
    "credit": "INFOWeather1, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Riad Al Solh Square Beirut",
+   "out": "docs/img/wnp-beirut-hezbollah-rally-photo-card.jpg",
+   "out_web": "docs/img/wnp-beirut-hezbollah-rally-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Lebanon",
+   "headline": "Two killed after Hezbollah’s biggest Beirut rally",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "Robert Downey Jr",
+   "out": "docs/img/doomsday-record-hna-photo-card.jpg",
+   "out_web": "docs/img/doomsday-record-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Movies · Box office",
+   "headline": "‘Avengers: Doomsday’ smashes the record: $365M",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Greek Orthodox Church Amman Jordan",
+   "out": "docs/img/jordan-executions-gna-photo-card.jpg",
+   "out_web": "docs/img/jordan-executions-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Persecution · Jordan",
+   "headline": "Jordan hangs 3 men for the church funeral massacre",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
   }
  ]
 }
