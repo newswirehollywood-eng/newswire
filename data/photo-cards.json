@@ -1324,6 +1324,48 @@
    "web_done": true,
    "done": true,
    "credit": "Stefan-Xp, CC BY-SA 3.0"
+  },
+  {
+   "commons_search": "Princess Eugenie",
+   "out": "docs/img/eugenie-dubai-hna-photo-card.jpg",
+   "out_web": "docs/img/eugenie-dubai-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Royals · Moving abroad",
+   "headline": "Princess Eugenie is moving to Dubai",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Sanaa old city",
+   "out": "docs/img/wnp-sanaa-strikes-photo-card.jpg",
+   "out_web": "docs/img/wnp-sanaa-strikes-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Yemen",
+   "headline": "Saudi-led jets hit Sanaa as Houthis strike back",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "Karak Jordan",
+   "out": "docs/img/jordan-church-gna-photo-card.jpg",
+   "out_web": "docs/img/jordan-church-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Persecuted Church · Jordan",
+   "headline": "Jordan to execute 3 men for church massacre",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
   }
  ]
 }
