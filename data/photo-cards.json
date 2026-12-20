@@ -1427,7 +1427,11 @@
    "headline": "Two killed after Hezbollah’s biggest Beirut rally",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Riad Al Solh Square 1971.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Unknown authorUnknown author, Public domain"
   },
   {
    "commons_search": "Robert Downey Jr",
@@ -1441,7 +1445,11 @@
    "headline": "‘Avengers: Doomsday’ smashes the record: $365M",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Robert Downey Jr 2014 Comic Con (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 2.0"
   },
   {
    "commons_search": "Greek Orthodox Church Amman Jordan",
@@ -1455,7 +1463,11 @@
    "headline": "Jordan hangs 3 men for the church funeral massacre",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Saint George Orthodox Church safout.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Mohammad hajeer, CC BY-SA 4.0"
   }
  ]
 }
