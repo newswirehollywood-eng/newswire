@@ -1468,6 +1468,48 @@
    "web_done": true,
    "done": true,
    "credit": "Mohammad hajeer, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "SpaceX Starship Super Heavy Starbase launch pad",
+   "out": "docs/img/wnp-starship-flight-16-scrub-photo-card.jpg",
+   "out_web": "docs/img/wnp-starship-flight-16-scrub-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Science · Space",
+   "headline": "SpaceX scrubs Starship’s 16th flight over a fuel leak",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "Bozoma Saint John",
+   "out": "docs/img/bozoma-fall-hna-photo-card.jpg",
+   "out_web": "docs/img/bozoma-fall-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Bravo · RHOBH",
+   "headline": "Bozoma Saint John in ICU after a 3-story honeymoon fall",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_file": "Card. Pierbattista Pizzaballa.jpg",
+   "out": "docs/img/pizzaballa-gaza-mass-gna-photo-card.jpg",
+   "out_web": "docs/img/pizzaballa-gaza-mass-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Holy Land · Gaza",
+   "headline": "Cardinal in Gaza: ‘You have not been abandoned’",
+   "focus_y": 0.25,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
