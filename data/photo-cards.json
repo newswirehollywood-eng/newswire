@@ -1326,7 +1326,7 @@
    "credit": "Stefan-Xp, CC BY-SA 3.0"
   },
   {
-   "commons_search": "Princess Eugenie",
+   "commons_search": "Princess Eugenie of York",
    "out": "docs/img/eugenie-dubai-hna-photo-card.jpg",
    "out_web": "docs/img/eugenie-dubai-hna-photo-web.jpg",
    "accent": "#FF2E88",
@@ -1358,7 +1358,7 @@
    "credit": "Rod Waddington from Kergunyah, Australia, CC BY-SA 2.0"
   },
   {
-   "commons_search": "Karak Jordan",
+   "commons_search": "St George's Church Madaba",
    "out": "docs/img/jordan-church-gna-photo-card.jpg",
    "out_web": "docs/img/jordan-church-gna-photo-web.jpg",
    "accent": "#E3B341",
@@ -1369,11 +1369,7 @@
    "headline": "Jordan to execute 3 men for church massacre",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": [],
-   "commons_file": "Saladin in Al-Karak (Jordan) - لواء قصبة الكرك.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Petar Milošević, CC BY-SA 4.0"
+   "pages": []
   }
  ]
 }
