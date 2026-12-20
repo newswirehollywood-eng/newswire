@@ -1378,6 +1378,34 @@
    "web_done": true,
    "done": true,
    "credit": "Berthold Werner, CC BY 3.0"
+  },
+  {
+   "commons_search": "Australian Parliament House Canberra",
+   "out": "docs/img/wnp-home-affairs-cyber-photo-card.jpg",
+   "out_web": "docs/img/wnp-home-affairs-cyber-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Asia-Pacific · Cyber-attacks",
+   "headline": "Hackers knock Australia’s Home Affairs portals offline",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "Pope Leo XIV St. Peter's Square",
+   "out": "docs/img/pope-angelus-truce-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-angelus-truce-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Pope Leo XIV · Angelus",
+   "headline": "Pope Leo: let the guns truly fall silent",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
