@@ -1326,7 +1326,7 @@
    "credit": "Stefan-Xp, CC BY-SA 3.0"
   },
   {
-   "commons_search": "Princess Eugenie of York",
+   "commons_search": "Princess Eugenie Jack Brooksbank",
    "out": "docs/img/eugenie-dubai-hna-photo-card.jpg",
    "out_web": "docs/img/eugenie-dubai-hna-photo-web.jpg",
    "accent": "#FF2E88",
@@ -1337,11 +1337,7 @@
    "headline": "Princess Eugenie is moving to Dubai",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": [],
-   "commons_file": "Princess Eugenie of York.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "GuitarStrummer, CC BY 2.0"
+   "pages": []
   },
   {
    "commons_search": "Sanaa old city",
