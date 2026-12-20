@@ -1416,7 +1416,7 @@
    "credit": "INFOWeather1, CC BY-SA 4.0"
   },
   {
-   "commons_search": "Riad Al Solh Square Beirut",
+   "commons_search": "Mohammad Al-Amin Mosque Beirut",
    "out": "docs/img/wnp-beirut-hezbollah-rally-photo-card.jpg",
    "out_web": "docs/img/wnp-beirut-hezbollah-rally-photo-web.jpg",
    "accent": "#D9A93B",
@@ -1427,11 +1427,7 @@
    "headline": "Two killed after Hezbollah’s biggest Beirut rally",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": [],
-   "commons_file": "Riad Al Solh Square 1971.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Unknown authorUnknown author, Public domain"
+   "pages": []
   },
   {
    "commons_search": "Robert Downey Jr",
