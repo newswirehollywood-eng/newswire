@@ -1534,7 +1534,11 @@
    "headline": "Timothée Chalamet's F-bomb plea on AI: 'We don't all want to die'",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Timothée Chalamet 2024.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "ManoSolo13241324, CC0"
   },
   {
    "commons_search": "GRU headquarters Moscow",
@@ -1548,7 +1552,11 @@
    "headline": "U.S. intel: Russia's GRU behind deadly Serbia factory blasts",
    "focus_y": 0.4,
    "web_focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "commons_file": "GRU new headquarters opening 04.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Пресс-служба Президента России, CC BY 4.0"
   }
  ]
 }
