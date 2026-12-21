@@ -1523,7 +1523,6 @@
    "credit": "Lorenzo Iorfino, CC BY-SA 4.0"
   },
   {
-   "commons_search": "Timothée Chalamet 2024",
    "out": "docs/img/chalamet-snl-ai-hna-photo-card.jpg",
    "out_web": "docs/img/chalamet-snl-ai-hna-photo-web.jpg",
    "accent": "#FF2E88",
@@ -1535,13 +1534,9 @@
    "focus_y": 0.2,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_file": "Timothée Chalamet 2024.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "ManoSolo13241324, CC0"
+   "commons_search": "Timothée Chalamet Dune Part Two premiere"
   },
   {
-   "commons_search": "GRU headquarters Moscow",
    "out": "docs/img/wnp-serbia-gru-blasts-photo-card.jpg",
    "out_web": "docs/img/wnp-serbia-gru-blasts-photo-web.jpg",
    "accent": "#D9A93B",
@@ -1553,10 +1548,7 @@
    "focus_y": 0.4,
    "web_focus_y": 0.4,
    "pages": [],
-   "commons_file": "GRU new headquarters opening 04.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Пресс-служба Президента России, CC BY 4.0"
+   "commons_file": "Barič, Crkva svetog arhangela Mihaila, 15.JPG"
   }
  ]
 }
