@@ -1534,7 +1534,10 @@
    "focus_y": 0.15,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_file": "Timothée Chalamet 2017 Berlinale.jpg"
+   "commons_file": "Timothée Chalamet 2017 Berlinale.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Maximilian Bühn, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/wnp-serbia-gru-blasts-photo-card.jpg",
