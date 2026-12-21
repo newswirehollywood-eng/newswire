@@ -1677,6 +1677,34 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": []
+  },
+  {
+   "commons_search": "Lance Henriksen Comic Con",
+   "out": "tools/probe/2-card.jpg",
+   "out_web": "tools/probe/2-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Mark Wahlberg 2023",
+   "out": "tools/probe/3-card.jpg",
+   "out_web": "tools/probe/3-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
