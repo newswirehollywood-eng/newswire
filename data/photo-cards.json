@@ -1555,6 +1555,48 @@
    "web_done": true,
    "done": true,
    "credit": "Mickey Mystique, CC BY-SA 3.0"
+  },
+  {
+   "commons_file": "Frankie Valli 2012-10-27.jpg",
+   "out": "docs/img/frankie-valli-dies-hna-photo-card.jpg",
+   "out_web": "docs/img/frankie-valli-dies-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · Legend",
+   "headline": "Frankie Valli, voice of the Four Seasons, dies at 92",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Eurostar e320 London St Pancras",
+   "out": "docs/img/wnp-eurostar-hack-photo-card.jpg",
+   "out_web": "docs/img/wnp-eurostar-hack-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Europe · Cyberattack",
+   "headline": "Eurostar hacked: names, trips and bookings exposed",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_file": "Pope Leo XIV 2.jpg",
+   "out": "docs/img/pope-leo-curia-abuse-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-curia-abuse-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Vatican · Christmas",
+   "headline": "Pope Leo to the Vatican: help abuse survivors heal",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
