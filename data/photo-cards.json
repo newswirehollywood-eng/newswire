@@ -1583,7 +1583,11 @@
    "pages": [],
    "commons_search": "Timothée Chalamet Berlinale",
    "out": "tools/probe/ch1-card.jpg",
-   "out_web": "tools/probe/ch1-web.jpg"
+   "out_web": "tools/probe/ch1-web.jpg",
+   "commons_file": "Timothée Chalamet 2017 Berlinale.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Maximilian Bühn, CC BY-SA 4.0"
   },
   {
    "accent": "#FF2E88",
@@ -1611,7 +1615,11 @@
    "pages": [],
    "commons_search": "Chalamet Cannes",
    "out": "tools/probe/ch3-card.jpg",
-   "out_web": "tools/probe/ch3-web.jpg"
+   "out_web": "tools/probe/ch3-web.jpg",
+   "commons_file": "Paul Atreides actors.png",
+   "web_done": true,
+   "done": true,
+   "credit": "Georges Biard; Burmaman74; Maximilian Bühn, CC BY-SA 4.0"
   }
  ]
 }
