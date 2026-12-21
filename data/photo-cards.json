@@ -1568,7 +1568,10 @@
    "headline": "Frankie Valli, voice of the Four Seasons, dies at 92",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "SolarScott, CC BY 2.0"
   },
   {
    "commons_search": "Eurostar e320 London St Pancras",
@@ -1582,7 +1585,11 @@
    "headline": "Eurostar hacked: names, trips and bookings exposed",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Eurostar e320 at St Pancras International - 2025-07-04.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Amanda Slater, CC BY-SA 4.0"
   },
   {
    "commons_file": "Pope Leo XIV 2.jpg",
@@ -1596,7 +1603,10 @@
    "headline": "Pope Leo to the Vatican: help abuse survivors heal",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
   }
  ]
 }
