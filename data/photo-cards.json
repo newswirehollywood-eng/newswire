@@ -1531,14 +1531,10 @@
    "brand": "Hollywood News Access",
    "kicker": "SNL · Viral",
    "headline": "Timothée Chalamet's F-bomb plea on AI: 'We don't all want to die'",
-   "focus_y": 0.2,
+   "focus_y": 0.15,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Timothée Chalamet Dune Part Two premiere",
-   "commons_file": "Timothée Chalamet 2024.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "ManoSolo13241324, CC0"
+   "commons_file": "Timothée Chalamet 2017 Berlinale.jpg"
   },
   {
    "out": "docs/img/wnp-serbia-gru-blasts-photo-card.jpg",
@@ -1556,70 +1552,6 @@
    "web_done": true,
    "done": true,
    "credit": "Mickey Mystique, CC BY-SA 3.0"
-  },
-  {
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "probe",
-   "headline": "probe",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_search": "Timothée Chalamet Venice Film Festival 2022",
-   "out": "tools/probe/ch0-card.jpg",
-   "out_web": "tools/probe/ch0-web.jpg"
-  },
-  {
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "probe",
-   "headline": "probe",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_search": "Timothée Chalamet Berlinale",
-   "out": "tools/probe/ch1-card.jpg",
-   "out_web": "tools/probe/ch1-web.jpg",
-   "commons_file": "Timothée Chalamet 2017 Berlinale.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Maximilian Bühn, CC BY-SA 4.0"
-  },
-  {
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "probe",
-   "headline": "probe",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_search": "Timothée Chalamet Wonka premiere",
-   "out": "tools/probe/ch2-card.jpg",
-   "out_web": "tools/probe/ch2-web.jpg"
-  },
-  {
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "probe",
-   "headline": "probe",
-   "focus_y": 0.2,
-   "web_focus_y": 0.3,
-   "pages": [],
-   "commons_search": "Chalamet Cannes",
-   "out": "tools/probe/ch3-card.jpg",
-   "out_web": "tools/probe/ch3-web.jpg",
-   "commons_file": "Paul Atreides actors.png",
-   "web_done": true,
-   "done": true,
-   "credit": "Georges Biard; Burmaman74; Maximilian Bühn, CC BY-SA 4.0"
   }
  ]
 }
