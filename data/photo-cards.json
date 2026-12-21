@@ -1713,9 +1713,10 @@
    "web_focus_y": 0.3,
    "pages": [],
    "commons_file": "Juan Dixon at Coppin State.jpg",
-   "web_done": false,
-   "done": false,
-   "focus_x": 0.62
+   "web_done": true,
+   "done": true,
+   "focus_x": 0.62,
+   "credit": "SneakinDeacon, CC BY-SA 2.0"
   }
  ]
 }
