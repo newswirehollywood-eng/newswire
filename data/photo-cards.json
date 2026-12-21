@@ -1607,6 +1607,76 @@
    "web_done": true,
    "done": true,
    "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Lance Henriksen",
+   "out": "docs/img/lance-henriksen-dies-hna-photo-card.jpg",
+   "out_web": "docs/img/lance-henriksen-dies-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Movies · Legend",
+   "headline": "Lance Henriksen, the android Bishop in ‘Aliens,’ dies at 86",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Seattle snow street",
+   "out": "docs/img/wnp-seattle-snow-storm-photo-card.jpg",
+   "out_web": "docs/img/wnp-seattle-snow-storm-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "U.S. · Winter storm",
+   "headline": "Snow shuts Seattle’s runways and cuts power days before Christmas",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
+  },
+  {
+   "commons_search": "Mark Wahlberg 2022",
+   "out": "docs/img/mark-wahlberg-bible-revealed-gna-photo-card.jpg",
+   "out_web": "docs/img/mark-wahlberg-bible-revealed-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "TV · Bible",
+   "headline": "Mark Wahlberg’s Bible series hits History on Feb. 2",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Seattle Tacoma International Airport snow",
+   "out": "tools/probe/0-card.jpg",
+   "out_web": "tools/probe/0-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Mark Wahlberg Father Stu",
+   "out": "tools/probe/1-card.jpg",
+   "out_web": "tools/probe/1-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "probe",
+   "headline": "probe",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
