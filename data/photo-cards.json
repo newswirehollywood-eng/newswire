@@ -1662,66 +1662,6 @@
    "done": true,
    "focus_x": 0.85,
    "credit": "ColliderVideo, CC BY 3.0"
-  },
-  {
-   "commons_search": "Seattle snowstorm February 2019",
-   "out": "tools/probe/0-card.jpg",
-   "out_web": "tools/probe/0-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "U.S. · Winter storm",
-   "headline": "probe",
-   "focus_y": 0.5,
-   "web_focus_y": 0.5,
-   "pages": []
-  },
-  {
-   "commons_search": "Capitol Hill Seattle snow 2021",
-   "out": "tools/probe/1-card.jpg",
-   "out_web": "tools/probe/1-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "U.S. · Winter storm",
-   "headline": "probe",
-   "focus_y": 0.5,
-   "web_focus_y": 0.5,
-   "pages": []
-  },
-  {
-   "commons_search": "Alaska Airlines Seattle Tacoma airport snow deicing",
-   "out": "tools/probe/2-card.jpg",
-   "out_web": "tools/probe/2-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "U.S. · Winter storm",
-   "headline": "probe",
-   "focus_y": 0.5,
-   "web_focus_y": 0.5,
-   "pages": []
-  },
-  {
-   "commons_search": "Interstate 5 Seattle snow",
-   "out": "tools/probe/3-card.jpg",
-   "out_web": "tools/probe/3-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "U.S. · Winter storm",
-   "headline": "probe",
-   "focus_y": 0.5,
-   "web_focus_y": 0.5,
-   "pages": [],
-   "commons_file": "Temple and Honeymoon Trails - Flickr - brewbooks.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "brewbooks from near Seattle, USA, CC BY-SA 2.0"
   }
  ]
 }
