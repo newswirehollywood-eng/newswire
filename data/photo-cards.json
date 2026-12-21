@@ -1521,6 +1521,34 @@
    "web_done": true,
    "done": true,
    "credit": "Lorenzo Iorfino, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Timothée Chalamet 2024",
+   "out": "docs/img/chalamet-snl-ai-hna-photo-card.jpg",
+   "out_web": "docs/img/chalamet-snl-ai-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "SNL · Viral",
+   "headline": "Timothée Chalamet's F-bomb plea on AI: 'We don't all want to die'",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "GRU headquarters Moscow",
+   "out": "docs/img/wnp-serbia-gru-blasts-photo-card.jpg",
+   "out_web": "docs/img/wnp-serbia-gru-blasts-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Europe · Serbia",
+   "headline": "U.S. intel: Russia's GRU behind deadly Serbia factory blasts",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": []
   }
  ]
 }
