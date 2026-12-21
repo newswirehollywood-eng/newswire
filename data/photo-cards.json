@@ -1638,7 +1638,11 @@
    "headline": "Snow shuts Seattle’s runways and cuts power days before Christmas",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Seattle Center Space Needle Snowstorm Feb. 2021 (51520199757).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Seattle City Council from Seattle, CC BY 2.0"
   },
   {
    "commons_search": "Mark Wahlberg 2022",
@@ -1655,8 +1659,9 @@
    "pages": [],
    "commons_file": "Mark Wahlberg on Mile 22 and How He Learned the Film's Monologues 2-48 screenshot.png",
    "web_done": true,
-   "done": false,
-   "focus_x": 0.85
+   "done": true,
+   "focus_x": 0.85,
+   "credit": "ColliderVideo, CC BY 3.0"
   },
   {
    "commons_search": "Seattle snowstorm February 2019",
@@ -1712,7 +1717,11 @@
    "headline": "probe",
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "commons_file": "Temple and Honeymoon Trails - Flickr - brewbooks.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "brewbooks from near Seattle, USA, CC BY-SA 2.0"
   }
  ]
 }
