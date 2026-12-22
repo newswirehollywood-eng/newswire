@@ -1716,6 +1716,97 @@
    "web_done": true,
    "done": true,
    "credit": "Keith Allison from Baltimore, USA, CC BY-SA 2.0"
+  },
+  {
+   "commons_search": "Britney Spears 2013",
+   "out": "tools/probe/brit1-card.jpg",
+   "out_web": "tools/probe/brit1-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "Britney Spears Piece of Me Las Vegas",
+   "out": "tools/probe/brit2-card.jpg",
+   "out_web": "tools/probe/brit2-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "Britney Spears GLAAD Media Awards 2018",
+   "out": "tools/probe/brit3-card.jpg",
+   "out_web": "tools/probe/brit3-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "Patriot missile launcher Kuwait",
+   "out": "tools/probe/pat1-card.jpg",
+   "out_web": "tools/probe/pat1-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "Patriot missile battery Southwest Asia",
+   "out": "tools/probe/pat2-card.jpg",
+   "out_web": "tools/probe/pat2-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "North Carolina Central University campus",
+   "out": "tools/probe/nccu1-card.jpg",
+   "out_web": "tools/probe/nccu1-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "North Carolina Central University Durham building",
+   "out": "tools/probe/nccu2-card.jpg",
+   "out_web": "tools/probe/nccu2-web.jpg",
+   "accent": "#fff",
+   "bg": "#000",
+   "domain": "x",
+   "brand": "Probe",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.2,
+   "pages": []
   }
  ]
 }
