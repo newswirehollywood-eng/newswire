@@ -1729,7 +1729,10 @@
    "headline": "Iran says it fired on a U.S. Patriot battery in Kuwait",
    "focus_y": 0.0,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994, Public domain"
   },
   {
    "commons_file": "North Carolina Central University campus entranc.JPG",
@@ -1744,7 +1747,10 @@
    "focus_y": 0.3,
    "web_focus_y": 0.3,
    "pages": [],
-   "focus_x": 0.6
+   "focus_x": 0.6,
+   "web_done": true,
+   "done": true,
+   "credit": "RDUpedia, CC BY-SA 3.0"
   },
   {
    "commons_file": "Britney Spears 2013 (Straighten Crop).jpg",
@@ -1796,7 +1802,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Britney defends Justin Timberlake, regrets memoir",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "https://www.flickr.com/people/113555232@N04/, CC BY 2.0"
   },
   {
    "commons_file": "BritneyPieceofMe8.jpg",
@@ -1809,7 +1818,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Britney defends Justin Timberlake, regrets memoir",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "https://www.flickr.com/people/113555232@N04/, CC BY 2.0"
   },
   {
    "commons_file": "BritneyPiece of Me - Work Bitch - Las Vegas.jpg",
@@ -1822,7 +1834,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Britney defends Justin Timberlake, regrets memoir",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "RodrigoSanzL, CC BY-SA 3.0"
   }
  ]
 }
