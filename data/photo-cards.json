@@ -1800,7 +1800,10 @@
    "headline": "Wes Ball’s ‘Zelda’ movie drops its first trailer",
    "focus_y": 0.0,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   }
  ]
 }
