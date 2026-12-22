@@ -1965,7 +1965,11 @@
    "headline": "CeCe Winans is Nashville’s Entertainer of the Year",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Ryman Auditorium, 5th Avenue, Nashville, TN (54383413912).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Warren LeMay from Chicago, IL, United States, CC BY-SA 2.0"
   },
   {
    "commons_search": "Ryman Auditorium",
@@ -1980,7 +1984,10 @@
    "focus_y": 0.2,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_file": "Ryman Auditorium.jpg"
+   "commons_file": "Ryman Auditorium.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Daniel Schwen, CC BY-SA 4.0"
   }
  ]
 }
