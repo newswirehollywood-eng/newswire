@@ -1871,7 +1871,11 @@
    "headline": "SpaceX catches Starship and its booster for the first time",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Starship Booster Return on Final Approach (54063904149).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Steve Jurvetson, CC BY 2.0"
   },
   {
    "commons_search": "SpaceX Starship flight test launch Starbase",
@@ -1928,7 +1932,10 @@
    "focus_y": 0.2,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_file": "50 cent en concierto.jpg"
+   "commons_file": "50 cent en concierto.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "www.photosbyalyssa.com, CC BY 2.0"
   },
   {
    "commons_search": "Kathy Hochul 2024",
@@ -1970,7 +1977,11 @@
    "headline": "CeCe Winans is Nashville’s Entertainer of the Year",
    "focus_y": 0.2,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Bebe and Cece Winans.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "John Mathew Smith & www.celebrity-photos.com from Laurel  Maryland, USA, CC BY-SA 2.0"
   }
  ]
 }
