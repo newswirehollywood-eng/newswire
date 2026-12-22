@@ -1787,6 +1787,20 @@
    "web_done": true,
    "done": true,
    "credit": "Smh2536, Public domain"
+  },
+  {
+   "commons_file": "Wes Ball by Gage Skidmore.jpg",
+   "out": "docs/img/zelda-movie-trailer-hna-photo-card.jpg",
+   "out_web": "docs/img/zelda-movie-trailer-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Movies · First Trailer",
+   "headline": "Wes Ball’s ‘Zelda’ movie drops its first trailer",
+   "focus_y": 0.0,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
