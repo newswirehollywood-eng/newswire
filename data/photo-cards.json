@@ -1925,7 +1925,10 @@
    "headline": "Trump: ‘No immediate plan’ to strike Iran",
    "focus_y": 0.15,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
   },
   {
    "out": "docs/img/eastwood-obit-hna-photo-card.jpg",
@@ -1951,7 +1954,10 @@
     0.127,
     0.603,
     0.554
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Martin Kraft, CC BY-SA 3.0"
   },
   {
    "commons_file": "AlvinPlantinga.JPG",
