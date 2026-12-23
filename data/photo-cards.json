@@ -2035,7 +2035,10 @@
     1,
     0.8
    ],
-   "web_focus_y": 0.3
+   "web_focus_y": 0.3,
+   "web_done": true,
+   "done": true,
+   "credit": "Johnnybam, CC BY-SA 4.0"
   }
  ]
 }
