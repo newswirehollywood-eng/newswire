@@ -2105,6 +2105,84 @@
    "web_done": true,
    "done": true,
    "credit": "Pshegs, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "Taylor Swift at the 2023 MTV Video Music Awards (3).png",
+   "out": "tools/probe/swift-a-card.jpg",
+   "out_web": "tools/probe/swift-a-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Christmas",
+   "headline": "Taylor Swift hands $100 bills to stadium crew",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "Taylor Swift Eras Tour 2024",
+   "out": "tools/probe/swift-b-card.jpg",
+   "out_web": "tools/probe/swift-b-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Christmas",
+   "headline": "Taylor Swift hands $100 bills to stadium crew",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "Donald Trump Xi Jinping Busan 2025",
+   "out": "tools/probe/china-a-card.jpg",
+   "out_web": "tools/probe/china-a-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "World · Trade",
+   "headline": "U.S. and China extend trade truce to July 10",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "Scott Bessent official portrait 2025",
+   "out": "tools/probe/china-b-card.jpg",
+   "out_web": "tools/probe/china-b-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "World · Trade",
+   "headline": "U.S. and China extend trade truce to July 10",
+   "focus_y": 0.2,
+   "pages": []
+  },
+  {
+   "commons_search": "Martin Sheen 2024",
+   "out": "tools/probe/sheen-a-card.jpg",
+   "out_web": "tools/probe/sheen-a-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "Martin Sheen Janet Sheen",
+   "out": "tools/probe/sheen-b-card.jpg",
+   "out_web": "tools/probe/sheen-b-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
+   "focus_y": 0.1,
+   "pages": []
   }
  ]
 }
