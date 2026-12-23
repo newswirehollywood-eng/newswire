@@ -1912,6 +1912,76 @@
    "web_done": true,
    "done": true,
    "credit": "Daniel Schwen, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "Gadi Eisenkot official portrait 2026 (cropped).jpg",
+   "out": "docs/img/eisenkot-trump-wnp-photo-card.jpg",
+   "out_web": "docs/img/eisenkot-trump-wnp-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Diplomacy",
+   "headline": "Trump: ‘No immediate plan’ to strike Iran after meeting Israel’s new PM",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_file": "Clint Eastwood at 2010 New York Film Festival.jpg",
+   "out": "docs/img/eastwood-obit-hna-photo-card.jpg",
+   "out_web": "docs/img/eastwood-obit-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Hollywood · Legends",
+   "headline": "Clint Eastwood, Hollywood’s last gunslinger, dies at 96",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_file": "AlvinPlantinga.JPG",
+   "out": "docs/img/plantinga-obit-gna-photo-card.jpg",
+   "out_web": "docs/img/plantinga-obit-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · In Memoriam",
+   "headline": "Alvin Plantinga, who made faith respectable in philosophy, dies at 94",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Clint Eastwood 2010",
+   "out": "tools/probe/ce1-card.jpg",
+   "out_web": "tools/probe/ce1-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Hollywood · Legends",
+   "headline": "Clint Eastwood, Hollywood’s last gunslinger, dies at 96",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": []
+  },
+  {
+   "commons_search": "Clint Eastwood Cannes 2008",
+   "out": "tools/probe/ce2-card.jpg",
+   "out_web": "tools/probe/ce2-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Hollywood · Legends",
+   "headline": "Clint Eastwood, Hollywood’s last gunslinger, dies at 96",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
