@@ -1914,7 +1914,7 @@
    "credit": "Daniel Schwen, CC BY-SA 4.0"
   },
   {
-   "commons_file": "Gadi Eisenkot official portrait 2026 (cropped).jpg",
+   "commons_file": "Gadi Eisenkot official portrait 2026.jpg",
    "out": "docs/img/eisenkot-trump-wnp-photo-card.jpg",
    "out_web": "docs/img/eisenkot-trump-wnp-photo-web.jpg",
    "accent": "#D9A93B",
@@ -1993,6 +1993,34 @@
    "web_done": true,
    "done": true,
    "credit": "ZertS, CC BY 2.0"
+  },
+  {
+   "out": "tools/probe/ge1-card.jpg",
+   "out_web": "tools/probe/ge1-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Diplomacy",
+   "headline": "Trump: ‘No immediate plan’ to strike Iran after meeting Israel’s new PM",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Gadi Eisenkot"
+  },
+  {
+   "out": "tools/probe/ge2-card.jpg",
+   "out_web": "tools/probe/ge2-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Diplomacy",
+   "headline": "Trump: ‘No immediate plan’ to strike Iran after meeting Israel’s new PM",
+   "focus_y": 0.15,
+   "web_focus_y": 0.3,
+   "pages": [],
+   "commons_search": "Gadi Eisenkot chief of staff portrait"
   }
  ]
 }
