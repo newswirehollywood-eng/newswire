@@ -2041,9 +2041,9 @@
    "credit": "Johnnybam, CC BY-SA 4.0"
   },
   {
-   "commons_search": "Finnish Air Force F/A-18 Hornet in flight",
-   "out": "tools/probe/w1-card.jpg",
-   "out_web": "tools/probe/w1-web.jpg",
+   "commons_search": "Finnish Air Force McDonnell Douglas F-18C Hornet",
+   "out": "tools/probe/w3-card.jpg",
+   "out_web": "tools/probe/w3-web.jpg",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
@@ -2054,9 +2054,35 @@
    "pages": []
   },
   {
-   "commons_search": "Finnish Hornet HN-4 Kauhava airshow",
-   "out": "tools/probe/w2-card.jpg",
-   "out_web": "tools/probe/w2-web.jpg",
+   "commons_search": "Sinach Mosaiek Theatre Johannesburg 2016",
+   "out": "tools/probe/g3-card.jpg",
+   "out_web": "tools/probe/g3-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Gospel · Baby News",
+   "headline": "Sinach welcomes twin boys, Zac and Zar, at 54",
+   "focus_y": 0.25,
+   "pages": []
+  },
+  {
+   "commons_search": "Kanye West Yeezus Tour 2013",
+   "out": "tools/probe/h5-card.jpg",
+   "out_web": "tools/probe/h5-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love & Family · Kanye & Bianca",
+   "headline": "Kanye on Bianca ceremony: ‘It was our wedding’",
+   "focus_y": 0.25,
+   "pages": []
+  },
+  {
+   "commons_search": "Finnish Hornet HN-457",
+   "out": "tools/probe/w4-card.jpg",
+   "out_web": "tools/probe/w4-web.jpg",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
@@ -2067,9 +2093,9 @@
    "pages": []
   },
   {
-   "commons_search": "Sinach",
-   "out": "tools/probe/g1-card.jpg",
-   "out_web": "tools/probe/g1-web.jpg",
+   "commons_file": "Sinach.jpg",
+   "out": "tools/probe/g4-card.jpg",
+   "out_web": "tools/probe/g4-web.jpg",
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
@@ -2080,22 +2106,9 @@
    "pages": []
   },
   {
-   "commons_search": "Sinach gospel singer Nigeria concert",
-   "out": "tools/probe/g2-card.jpg",
-   "out_web": "tools/probe/g2-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Gospel · Baby News",
-   "headline": "Sinach welcomes twin boys, Zac and Zar, at 54",
-   "focus_y": 0.25,
-   "pages": []
-  },
-  {
-   "commons_search": "Kanye West Bianca Censori",
-   "out": "tools/probe/h1-card.jpg",
-   "out_web": "tools/probe/h1-web.jpg",
+   "commons_search": "Kanye West performing 2016 Saint Pablo Tour",
+   "out": "tools/probe/h6-card.jpg",
+   "out_web": "tools/probe/h6-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
@@ -2106,9 +2119,9 @@
    "pages": []
   },
   {
-   "commons_search": "Kanye West 2018 Oval Office",
-   "out": "tools/probe/h2-card.jpg",
-   "out_web": "tools/probe/h2-web.jpg",
+   "commons_search": "Kanye West Kim Kardashian Met Gala",
+   "out": "tools/probe/h7-card.jpg",
+   "out_web": "tools/probe/h7-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
@@ -2116,44 +2129,7 @@
    "kicker": "Love & Family · Kanye & Bianca",
    "headline": "Kanye on Bianca ceremony: ‘It was our wedding’",
    "focus_y": 0.25,
-   "pages": [],
-   "commons_file": "President Donald Trump and Kanye West 2018-10-11.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Official White House Photo, Public domain"
-  },
-  {
-   "commons_file": "Kanye West at the 2009 Tribeca Film Festival (cropped).jpg",
-   "out": "tools/probe/h3-card.jpg",
-   "out_web": "tools/probe/h3-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Kanye & Bianca",
-   "headline": "Kanye on Bianca ceremony: ‘It was our wedding’",
-   "focus_y": 0.25,
-   "pages": [],
-   "web_done": true,
-   "done": true,
-   "credit": "David Shankbone, Public domain"
-  },
-  {
-   "commons_search": "Kanye West portrait",
-   "out": "tools/probe/h4-card.jpg",
-   "out_web": "tools/probe/h4-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Kanye & Bianca",
-   "headline": "Kanye on Bianca ceremony: ‘It was our wedding’",
-   "focus_y": 0.25,
-   "pages": [],
-   "commons_file": "Portrait de Kanye West.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Mohamed ElAmine Ould Mamar, CC BY-SA 4.0"
+   "pages": []
   }
  ]
 }
