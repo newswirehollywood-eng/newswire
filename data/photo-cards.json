@@ -1995,8 +1995,8 @@
   },
   {
    "commons_search": "Jessica Biel Justin Timberlake",
-   "out": "tools/probe/h2-card.jpg",
-   "out_web": "tools/probe/h2-web.jpg",
+   "out": "docs/img/biel-timberlake-hna-photo-card.jpg",
+   "out_web": "docs/img/biel-timberlake-hna-photo-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
@@ -2011,61 +2011,9 @@
    "credit": "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
   },
   {
-   "commons_search": "Jessica Biel Cannes 2013",
-   "out": "tools/probe/h4-card.jpg",
-   "out_web": "tools/probe/h4-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Timberlake",
-   "headline": "Jessica Biel: ‘The issue for me was the drinking’",
-   "focus_y": 0.2,
-   "pages": []
-  },
-  {
-   "commons_search": "\"Jessica Biel\" -Timberlake -Navy",
-   "out": "tools/probe/h5-card.jpg",
-   "out_web": "tools/probe/h5-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Timberlake",
-   "headline": "Jessica Biel: ‘The issue for me was the drinking’",
-   "focus_y": 0.2,
-   "pages": []
-  },
-  {
-   "commons_search": "Nigeria cathedral church building exterior",
-   "out": "tools/probe/g4-card.jpg",
-   "out_web": "tools/probe/g4-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Persecuted Church · Nigeria",
-   "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
-   "focus_y": 0.4,
-   "pages": []
-  },
-  {
-   "commons_search": "Jos Nigeria city",
-   "out": "tools/probe/g5-card.jpg",
-   "out_web": "tools/probe/g5-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Persecuted Church · Nigeria",
-   "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
-   "focus_y": 0.4,
-   "pages": []
-  },
-  {
    "commons_search": "Church in Nigeria worship choir",
-   "out": "tools/probe/g6-card.jpg",
-   "out_web": "tools/probe/g6-web.jpg",
+   "out": "docs/img/nigeria-christmas-warning-gna-photo-card.jpg",
+   "out_web": "docs/img/nigeria-christmas-warning-gna-photo-web.jpg",
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
@@ -2075,22 +2023,19 @@
    "focus_y": 0.4,
    "pages": [],
    "commons_file": "Choir Singing in Church on Good Friday.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Johnnybam, CC BY-SA 4.0"
-  },
-  {
-   "commons_search": "ECWA church Nigeria",
-   "out": "tools/probe/g7-card.jpg",
-   "out_web": "tools/probe/g7-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Persecuted Church · Nigeria",
-   "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
-   "focus_y": 0.4,
-   "pages": []
+   "crop": [
+    0.17,
+    0.38,
+    0.83,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.38,
+    1,
+    0.8
+   ],
+   "web_focus_y": 0.3
   }
  ]
 }
