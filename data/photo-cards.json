@@ -2174,9 +2174,13 @@
    "credit": "Treasury Department, Public domain"
   },
   {
-   "commons_search": "Martin Sheen 2024",
-   "out": "tools/probe/sheen-a-card.jpg",
-   "out_web": "tools/probe/sheen-a-web.jpg",
+   "commons_file": "Martin Sheen 2008.jpg",
+   "out": "tools/probe/sheen-c-card.jpg",
+   "out_web": "tools/probe/sheen-c-web.jpg",
+   "min_size": [
+    500,
+    400
+   ],
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
@@ -2184,16 +2188,84 @@
    "kicker": "Faith · Marriage",
    "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
    "focus_y": 0.1,
-   "pages": [],
-   "commons_file": "East Sheen Cemetery, grave of Philip Down (F Martin) 5 March 1935.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "AndyScott, CC0"
+   "pages": []
   },
   {
-   "commons_search": "Martin Sheen Janet Sheen",
-   "out": "tools/probe/sheen-b-card.jpg",
-   "out_web": "tools/probe/sheen-b-web.jpg",
+   "commons_file": "Martin Sheen.jpg",
+   "out": "tools/probe/sheen-d-card.jpg",
+   "out_web": "tools/probe/sheen-d-web.jpg",
+   "min_size": [
+    500,
+    400
+   ],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "Martin Sheen actor The Way premiere",
+   "out": "tools/probe/sheen-e-card.jpg",
+   "out_web": "tools/probe/sheen-e-web.jpg",
+   "min_size": [
+    500,
+    400
+   ],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "actor Martin Sheen West Wing speaking",
+   "out": "tools/probe/sheen-f-card.jpg",
+   "out_web": "tools/probe/sheen-f-web.jpg",
+   "min_size": [
+    500,
+    400
+   ],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "Martin Sheen Emilio Estevez",
+   "out": "tools/probe/sheen-g-card.jpg",
+   "out_web": "tools/probe/sheen-g-web.jpg",
+   "min_size": [
+    500,
+    400
+   ],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
+   "focus_y": 0.1,
+   "pages": []
+  },
+  {
+   "commons_search": "Pope Leo XIV portrait 2026",
+   "out": "tools/probe/sheen-h-card.jpg",
+   "out_web": "tools/probe/sheen-h-web.jpg",
+   "min_size": [
+    500,
+    400
+   ],
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
