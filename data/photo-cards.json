@@ -2005,7 +2005,11 @@
    "focus_y": 0.15,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Gadi Eisenkot"
+   "commons_search": "Gadi Eisenkot",
+   "commons_file": "Gadi Eisenkot 2 (cropped2).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏), CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/ge2-card.jpg",
