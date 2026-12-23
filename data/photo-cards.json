@@ -2150,9 +2150,18 @@
    "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
    "focus_y": 0.2,
    "pages": [],
-   "web_done": true,
-   "done": true,
-   "credit": "INFOWeather1, CC BY-SA 4.0"
+   "crop": [
+    0.36,
+    0.47,
+    0.63,
+    0.92
+   ],
+   "web_crop": [
+    0.28,
+    0.45,
+    0.72,
+    0.78
+   ]
   }
  ]
 }
