@@ -1955,7 +1955,8 @@
    "web_focus_y": 0.3,
    "pages": [],
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Jonathunder, CC BY-SA 3.0"
   },
   {
    "commons_search": "Clint Eastwood 2010",
@@ -2023,7 +2024,11 @@
    "focus_y": 0.15,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Gadi Eisenkot chief of staff portrait"
+   "commons_search": "Gadi Eisenkot chief of staff portrait",
+   "commons_file": "CJCS Visit to Israel, May 2017 PB383 (34559907025).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Chairman of the Joint Chiefs of Staff from Washington D.C, United States, CC BY 2.0"
   },
   {
    "out": "tools/probe/cx0-card.jpg",
@@ -2037,7 +2042,11 @@
    "focus_y": 0.15,
    "web_focus_y": 0.3,
    "pages": [],
-   "commons_search": "Clint Eastwood Berlinale 2007"
+   "commons_search": "Clint Eastwood Berlinale 2007",
+   "commons_file": "Letters from Iwo Jima Berlinale 2007.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Martin Kraft, CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/cx1-card.jpg",
