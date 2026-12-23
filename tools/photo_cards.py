@@ -50,7 +50,14 @@ for j in jobs:
         ii = c; j["commons_file"] = name; break
     if not ii:
         print("NO FREE PHOTO for job:", j.get("out")); continue
-    src = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii.get("thumburl") or ii["url"])))).convert("RGB")
+    # Optional "crop" (card) and "web_crop" (website photo): [left, top, right, bottom] as
+    # fractions of the picture, to lift one person out of a wide shot. Uses the full-size file.
+    cropping = j.get("crop") or j.get("web_crop")
+    full = ImageOps.exif_transpose(Image.open(io.BytesIO(get(ii["url"] if cropping else ii.get("thumburl") or ii["url"])))).convert("RGB")
+    def cut(box):
+        if not box: return full
+        return full.crop((int(box[0] * full.width), int(box[1] * full.height), int(box[2] * full.width), int(box[3] * full.height)))
+    src = cut(j.get("web_crop"))
     if need_web:
         # Clean photo for the website: no text on it, face kept in frame (16:9).
         # A wide photo is cropped to 16:9. A portrait or tight head shot is never
@@ -68,7 +75,7 @@ for j in jobs:
         print("WEB ", j["out_web"])
     if not need_card:
         continue
-    img = src
+    img = cut(j.get("crop"))
     W, H = 1080, 1350
     img = ImageOps.fit(img, (W, H), centering=(j.get("focus_x", 0.5), j.get("focus_y", 0.3)))
     # dark fade on the lower half only, so faces stay clean
