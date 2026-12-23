@@ -1953,7 +1953,10 @@
    "headline": "Alvin Plantinga, who made faith respectable in philosophy, dies at 94",
    "focus_y": 0.15,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Jonathunder, CC BY-SA 3.0"
   },
   {
    "commons_search": "Clint Eastwood 2010",
@@ -1967,7 +1970,11 @@
    "headline": "Clint Eastwood, Hollywood’s last gunslinger, dies at 96",
    "focus_y": 0.15,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Clint Eastwood Karikatur.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Daniel Stieglitz, CC BY-SA 3.0"
   },
   {
    "commons_search": "Clint Eastwood Cannes 2008",
@@ -1981,7 +1988,11 @@
    "headline": "Clint Eastwood, Hollywood’s last gunslinger, dies at 96",
    "focus_y": 0.15,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "commons_file": "Angelina Jolie and Clint Eastwood on the red carper.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "ZertS, CC BY 2.0"
   }
  ]
 }
