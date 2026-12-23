@@ -2117,7 +2117,10 @@
    "kicker": "Celebrity · Christmas",
    "headline": "Taylor Swift gives stadium crew $800 for Christmas",
    "focus_y": 0.1,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "iHeartRadioCA, CC BY 3.0"
   },
   {
    "out": "docs/img/wnp-us-china-truce-photo-card.jpg",
@@ -2146,7 +2149,10 @@
    "kicker": "Faith · Marriage",
    "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "INFOWeather1, CC BY-SA 4.0"
   }
  ]
 }
