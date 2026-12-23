@@ -1977,26 +1977,9 @@
    "credit": "Jonathunder, CC BY-SA 3.0"
   },
   {
-   "commons_search": "Zaporizhzhia after Russian attack residential building 2026",
-   "out": "tools/probe/w1-card.jpg",
-   "out_web": "tools/probe/w1-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "Ukraine · War",
-   "headline": "Russia kills at least 10 in Ukraine on eve of truce",
-   "focus_y": 0.4,
-   "pages": [],
-   "commons_file": "Destructions in Zaporizhzhia after Russian attack, 2026-10-10 (90).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "National Police of Ukraine, CC BY 4.0"
-  },
-  {
    "commons_search": "Kyiv after Russian missile attack apartment building State Emergency Service 2025",
-   "out": "tools/probe/w2-card.jpg",
-   "out_web": "tools/probe/w2-web.jpg",
+   "out": "docs/img/ukraine-truce-eve-wnp-photo-card.jpg",
+   "out_web": "docs/img/ukraine-truce-eve-wnp-photo-web.jpg",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
@@ -2009,19 +1992,6 @@
    "web_done": true,
    "done": true,
    "credit": "State Emergency Service of Ukraine, CC BY 4.0"
-  },
-  {
-   "commons_search": "Jessica Biel 2017",
-   "out": "tools/probe/h1-card.jpg",
-   "out_web": "tools/probe/h1-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Timberlake",
-   "headline": "Jessica Biel: ‘The issue for me was the drinking’",
-   "focus_y": 0.2,
-   "pages": []
   },
   {
    "commons_search": "Jessica Biel Justin Timberlake",
@@ -2041,9 +2011,9 @@
    "credit": "Gage Skidmore from Peoria, AZ, United States of America, CC BY-SA 2.0"
   },
   {
-   "commons_search": "Jessica Biel actress premiere",
-   "out": "tools/probe/h3-card.jpg",
-   "out_web": "tools/probe/h3-web.jpg",
+   "commons_search": "Jessica Biel Cannes 2013",
+   "out": "tools/probe/h4-card.jpg",
+   "out_web": "tools/probe/h4-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
@@ -2051,33 +2021,25 @@
    "kicker": "Love & Family · Timberlake",
    "headline": "Jessica Biel: ‘The issue for me was the drinking’",
    "focus_y": 0.2,
-   "pages": [],
-   "commons_file": "Foxx Biel Lucas.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "US Navy, Public domain"
+   "pages": []
   },
   {
-   "commons_search": "church Jos Plateau State Nigeria",
-   "out": "tools/probe/g1-card.jpg",
-   "out_web": "tools/probe/g1-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Persecuted Church · Nigeria",
-   "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
-   "focus_y": 0.4,
-   "pages": [],
-   "commons_file": "Panshin Post Office, Plateau State.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Teshaisha, CC BY-SA 4.0"
+   "commons_search": "\"Jessica Biel\" -Timberlake -Navy",
+   "out": "tools/probe/h5-card.jpg",
+   "out_web": "tools/probe/h5-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love & Family · Timberlake",
+   "headline": "Jessica Biel: ‘The issue for me was the drinking’",
+   "focus_y": 0.2,
+   "pages": []
   },
   {
-   "commons_search": "Church of Christ in Nations COCIN Jos",
-   "out": "tools/probe/g2-card.jpg",
-   "out_web": "tools/probe/g2-web.jpg",
+   "commons_search": "Nigeria cathedral church building exterior",
+   "out": "tools/probe/g4-card.jpg",
+   "out_web": "tools/probe/g4-web.jpg",
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
@@ -2088,9 +2050,9 @@
    "pages": []
   },
   {
-   "commons_search": "Nigeria church service congregation Christians",
-   "out": "tools/probe/g3-card.jpg",
-   "out_web": "tools/probe/g3-web.jpg",
+   "commons_search": "Jos Nigeria city",
+   "out": "tools/probe/g5-card.jpg",
+   "out_web": "tools/probe/g5-web.jpg",
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
@@ -2098,11 +2060,33 @@
    "kicker": "Persecuted Church · Nigeria",
    "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
    "focus_y": 0.4,
-   "pages": [],
-   "commons_file": "MuslimWorldDemographics2022.png",
-   "web_done": true,
-   "done": true,
-   "credit": "Cjohnst88, CC BY-SA 4.0"
+   "pages": []
+  },
+  {
+   "commons_search": "Church in Nigeria worship choir",
+   "out": "tools/probe/g6-card.jpg",
+   "out_web": "tools/probe/g6-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Persecuted Church · Nigeria",
+   "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
+   "focus_y": 0.4,
+   "pages": []
+  },
+  {
+   "commons_search": "ECWA church Nigeria",
+   "out": "tools/probe/g7-card.jpg",
+   "out_web": "tools/probe/g7-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Persecuted Church · Nigeria",
+   "headline": "U.S. panel warns of Christmas attacks on Nigeria’s Christians",
+   "focus_y": 0.4,
+   "pages": []
   }
  ]
 }
