@@ -2108,41 +2108,20 @@
   },
   {
    "commons_file": "Taylor Swift at the 2023 MTV Video Music Awards (3).png",
-   "out": "tools/probe/swift-a-card.jpg",
-   "out_web": "tools/probe/swift-a-web.jpg",
+   "out": "docs/img/swift-stadium-cash-hna-photo-card.jpg",
+   "out_web": "docs/img/swift-stadium-cash-hna-photo-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
    "brand": "Hollywood News Access",
    "kicker": "Celebrity · Christmas",
-   "headline": "Taylor Swift hands $100 bills to stadium crew",
+   "headline": "Taylor Swift gives stadium crew $800 for Christmas",
    "focus_y": 0.1,
-   "pages": [],
-   "web_done": true,
-   "done": true,
-   "credit": "iHeartRadioCA, CC BY 3.0"
+   "pages": []
   },
   {
-   "commons_search": "Taylor Swift Eras Tour 2024",
-   "out": "tools/probe/swift-b-card.jpg",
-   "out_web": "tools/probe/swift-b-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Christmas",
-   "headline": "Taylor Swift hands $100 bills to stadium crew",
-   "focus_y": 0.1,
-   "pages": [],
-   "commons_file": "Taylor Swift The Eras Tour at BC Place.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "JazzHandsIncarnate, CC BY-SA 4.0"
-  },
-  {
-   "commons_search": "Donald Trump Xi Jinping Busan 2025",
-   "out": "tools/probe/china-a-card.jpg",
-   "out_web": "tools/probe/china-a-web.jpg",
+   "out": "docs/img/wnp-us-china-truce-photo-card.jpg",
+   "out_web": "docs/img/wnp-us-china-truce-photo-web.jpg",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
@@ -2152,130 +2131,21 @@
    "focus_y": 0.2,
    "pages": [],
    "commons_file": "President Donald Trump greets Chinese President Xi Jinping before a bilateral meeting at the Gimhae International Airport terminal (54890669668).jpg",
-   "web_done": true,
    "done": true,
+   "web_done": true,
    "credit": "The White House, Public domain"
   },
   {
-   "commons_search": "Scott Bessent official portrait 2025",
-   "out": "tools/probe/china-b-card.jpg",
-   "out_web": "tools/probe/china-b-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "World · Trade",
-   "headline": "U.S. and China extend trade truce to July 10",
+   "commons_file": "Pope Leo XIV Waving.jpg",
+   "out": "docs/img/sheen-pope-blessing-gna-photo-card.jpg",
+   "out_web": "docs/img/sheen-pope-blessing-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Marriage",
+   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
    "focus_y": 0.2,
-   "pages": [],
-   "commons_file": "Scott Bessent 2025 Official Portrait (cropped).png",
-   "web_done": true,
-   "done": true,
-   "credit": "Treasury Department, Public domain"
-  },
-  {
-   "commons_file": "Martin Sheen 2008.jpg",
-   "out": "tools/probe/sheen-c-card.jpg",
-   "out_web": "tools/probe/sheen-c-web.jpg",
-   "min_size": [
-    500,
-    400
-   ],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Faith · Marriage",
-   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
-   "focus_y": 0.1,
-   "pages": []
-  },
-  {
-   "commons_file": "Martin Sheen.jpg",
-   "out": "tools/probe/sheen-d-card.jpg",
-   "out_web": "tools/probe/sheen-d-web.jpg",
-   "min_size": [
-    500,
-    400
-   ],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Faith · Marriage",
-   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
-   "focus_y": 0.1,
-   "pages": [],
-   "web_done": true,
-   "done": true,
-   "credit": "U.S. Navy photo by Chief Journalist Daniel Ross., Public domain"
-  },
-  {
-   "commons_search": "Martin Sheen actor The Way premiere",
-   "out": "tools/probe/sheen-e-card.jpg",
-   "out_web": "tools/probe/sheen-e-web.jpg",
-   "min_size": [
-    500,
-    400
-   ],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Faith · Marriage",
-   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
-   "focus_y": 0.1,
-   "pages": []
-  },
-  {
-   "commons_search": "actor Martin Sheen West Wing speaking",
-   "out": "tools/probe/sheen-f-card.jpg",
-   "out_web": "tools/probe/sheen-f-web.jpg",
-   "min_size": [
-    500,
-    400
-   ],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Faith · Marriage",
-   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
-   "focus_y": 0.1,
-   "pages": []
-  },
-  {
-   "commons_search": "Martin Sheen Emilio Estevez",
-   "out": "tools/probe/sheen-g-card.jpg",
-   "out_web": "tools/probe/sheen-g-web.jpg",
-   "min_size": [
-    500,
-    400
-   ],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Faith · Marriage",
-   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
-   "focus_y": 0.1,
-   "pages": []
-  },
-  {
-   "commons_search": "Pope Leo XIV portrait 2026",
-   "out": "tools/probe/sheen-h-card.jpg",
-   "out_web": "tools/probe/sheen-h-web.jpg",
-   "min_size": [
-    500,
-    400
-   ],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Faith · Marriage",
-   "headline": "Pope Leo blesses Martin Sheen’s 65-year marriage",
-   "focus_y": 0.1,
    "pages": []
   }
  ]
