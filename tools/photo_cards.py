@@ -45,8 +45,11 @@ for j in jobs:
         author = strip(ex.get("Artist", {}).get("value")) or strip(ex.get("Credit", {}).get("value"))
         if not lic or not author or re.search(r"fair use|non-?free|copyright", lic, re.I):
             print("SKIP not clearly free:", name, lic); continue
-        if c.get("width", 0) < 900 or c.get("height", 0) < 600 or not re.search(r"\.(jpe?g|png)$", name, re.I):
-            print("SKIP too small or not a photo:", name); continue
+        # Optional "min_size": [width, height] lets one job accept a smaller file when it is
+        # the only free photo of that person. Always proof the result for sharpness.
+        min_w, min_h = j.get("min_size", [900, 600])
+        if c.get("width", 0) < min_w or c.get("height", 0) < min_h or not re.search(r"\.(jpe?g|png)$", name, re.I):
+            print("SKIP too small or not a photo:", name, c.get("width"), c.get("height")); continue
         ii = c; j["commons_file"] = name; break
     if not ii:
         print("NO FREE PHOTO for job:", j.get("out")); continue
