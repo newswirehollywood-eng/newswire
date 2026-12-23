@@ -2101,7 +2101,10 @@
    "kicker": "Gospel · Baby News",
    "headline": "Sinach welcomes twin boys, Zac and Zar, at 54",
    "focus_y": 0.25,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Pshegs, CC BY-SA 4.0"
   },
   {
    "commons_search": "Christ Embassy church Lagos",
@@ -2153,7 +2156,11 @@
    "kicker": "Gospel · Baby News",
    "headline": "Sinach welcomes twin boys, Zac and Zar, at 54",
    "focus_y": 0.25,
-   "pages": []
+   "pages": [],
+   "commons_file": "Christ Embassy Loveworld Bolton, Nelson Square, Bolton (September 2026).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "User:Hassocks5489, CC0"
   },
   {
    "commons_search": "newborn twin babies",
@@ -2166,7 +2173,11 @@
    "kicker": "Gospel · Baby News",
    "headline": "Sinach welcomes twin boys, Zac and Zar, at 54",
    "focus_y": 0.25,
-   "pages": []
+   "pages": [],
+   "commons_file": "Twins babies in an incubator Laquintinie Douala.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Happi Raphael, CC BY-SA 4.0"
   }
  ]
 }
