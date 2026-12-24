@@ -2226,7 +2226,10 @@
    "headline": "Bruce Willis can no longer say ‘yippee-ki-yay’",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "Bruce Willis by Gage Skidmore 3.jpg"
+   "commons_file": "Bruce Willis by Gage Skidmore 3.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/w2-card.jpg",
@@ -2239,7 +2242,11 @@
    "headline": "Bruce Willis can no longer say ‘yippee-ki-yay’",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Bruce Willis Comic Con 2018 Gage Skidmore"
+   "commons_search": "Bruce Willis Comic Con 2018 Gage Skidmore",
+   "commons_file": "Bruce Willis by Gage Skidmore 3.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/b1-card.jpg",
@@ -2252,7 +2259,11 @@
    "headline": "Thousands fill Bethlehem for a hopeful Christmas Eve",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Manger Square Bethlehem Christmas tree Church of the Nativity"
+   "commons_search": "Manger Square Bethlehem Christmas tree Church of the Nativity",
+   "commons_file": "Manger square on Christmas.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Fjmustak, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/b2-card.jpg",
