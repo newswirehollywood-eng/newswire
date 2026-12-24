@@ -2316,7 +2316,11 @@
    "min_size": [
     600,
     500
-   ]
+   ],
+   "commons_file": "Yolanda Adams.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Chairman of the Joint Chiefs of Staff, CC BY 2.0"
   },
   {
    "commons_search": "Yolanda Adams",
@@ -2333,7 +2337,11 @@
    "min_size": [
     600,
     500
-   ]
+   ],
+   "commons_file": "Yolanda Adams.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Chairman of the Joint Chiefs of Staff, CC BY 2.0"
   },
   {
    "commons_search": "Yolanda Adams performs",
@@ -2363,7 +2371,11 @@
    "kicker": "Gospel · Yolanda Adams",
    "headline": "Yolanda Adams will lead her HBCU’s 100th birthday",
    "focus_y": 0.15,
-   "pages": []
+   "pages": [],
+   "commons_file": "Texas Southern University Entrance.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "2C2K Photography, CC BY 2.0"
   }
  ]
 }
