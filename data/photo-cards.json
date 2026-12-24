@@ -2232,7 +2232,10 @@
     0,
     1,
     1
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/bethlehem-christmas-eve-gna-photo-card.jpg",
@@ -2245,7 +2248,10 @@
    "headline": "Thousands fill Bethlehem with hope on Christmas Eve",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "Manger square on Christmas.jpg"
+   "commons_file": "Manger square on Christmas.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Fjmustak, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/h0-card.jpg",
@@ -2297,7 +2303,11 @@
    "headline": "Iran blames mines as four more tankers burn",
    "focus_y": 0.4,
    "pages": [],
-   "commons_search": "Sohar port Oman"
+   "commons_search": "Sohar port Oman",
+   "commons_file": "Artwork of sultan Haitham bin Tariq al said in Harmul, Oman.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "the artwork is made by a local artist whom gave him permission to upload it and the owner of the account allowed me to post it., CC0"
   },
   {
    "out": "tools/probe/h4-card.jpg",
@@ -2310,7 +2320,11 @@
    "headline": "Iran blames mines as four more tankers burn",
    "focus_y": 0.4,
    "pages": [],
-   "commons_search": "tanker ship Khor Fakkan"
+   "commons_search": "tanker ship Khor Fakkan",
+   "commons_file": "Iranian naval forces board MT Wila, August 12, 2020 (2).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "U.S. Navy, Public domain"
   },
   {
    "out": "tools/probe/h5-card.jpg",
