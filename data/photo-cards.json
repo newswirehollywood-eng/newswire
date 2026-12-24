@@ -2177,7 +2177,10 @@
    "headline": "Travis Scott teams up with GTA VI’s Lucia in new video",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "Travis Scott - Openair Frauenfeld 2019 17.jpg"
+   "commons_file": "Travis Scott - Openair Frauenfeld 2019 17.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Frank Schwichtenberg, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/somali-refugees-ruling-gna-photo-card.jpg",
@@ -2190,7 +2193,10 @@
    "headline": "Faith group sues, judge pauses Somali refugee removals",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "John Joseph Moakley United States Courthouse September 2024.jpg"
+   "commons_file": "John Joseph Moakley United States Courthouse September 2024.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "4300streetcar, CC BY 4.0"
   },
   {
    "commons_search": "airplane deicing snow",
@@ -2255,7 +2261,11 @@
    "kicker": "U.S. · Weather",
    "headline": "Deadly Christmas storm delays 7,000 U.S. flights",
    "focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "commons_file": "Passengers Boarding a Scoot Airbus A320 at Langkawi Airport - September 2023.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Jun Jie Yam, CC BY 4.0"
   },
   {
    "commons_search": "blizzard interstate highway trucks snow",
@@ -2268,7 +2278,11 @@
    "kicker": "U.S. · Weather",
    "headline": "Deadly Christmas storm delays 7,000 U.S. flights",
    "focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "commons_file": "Blizzard Closes Interstate 44 in Missouri DVIDS362876.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Sgt. 1st Class Craig Collins, Public domain"
   }
  ]
 }
