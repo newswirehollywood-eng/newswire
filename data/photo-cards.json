@@ -2302,80 +2302,21 @@
    "credit": "Colleen Sturtevant, CC BY-SA 4.0"
   },
   {
-   "commons_search": "Yolanda Adams gospel singer",
-   "out": "tools/probe/y0-card.jpg",
-   "out_web": "tools/probe/y0-web.jpg",
+   "out": "docs/img/yolanda-adams-tsu-gna-photo-card.jpg",
+   "out_web": "docs/img/yolanda-adams-tsu-gna-photo-web.jpg",
    "accent": "#E3B341",
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
    "brand": "Gospel News Access",
    "kicker": "Gospel · Yolanda Adams",
-   "headline": "Yolanda Adams will lead her HBCU’s 100th birthday",
-   "focus_y": 0.15,
+   "headline": "Yolanda Adams is the face of her HBCU’s 100th birthday",
+   "focus_y": 0.0,
    "pages": [],
-   "min_size": [
-    600,
-    500
-   ],
    "commons_file": "Yolanda Adams.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Chairman of the Joint Chiefs of Staff, CC BY 2.0"
-  },
-  {
-   "commons_search": "Yolanda Adams",
-   "out": "tools/probe/y1-card.jpg",
-   "out_web": "tools/probe/y1-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Gospel · Yolanda Adams",
-   "headline": "Yolanda Adams will lead her HBCU’s 100th birthday",
-   "focus_y": 0.15,
-   "pages": [],
-   "min_size": [
-    600,
-    500
-   ],
-   "commons_file": "Yolanda Adams.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Chairman of the Joint Chiefs of Staff, CC BY 2.0"
-  },
-  {
-   "commons_search": "Yolanda Adams performs",
-   "out": "tools/probe/y2-card.jpg",
-   "out_web": "tools/probe/y2-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Gospel · Yolanda Adams",
-   "headline": "Yolanda Adams will lead her HBCU’s 100th birthday",
-   "focus_y": 0.15,
-   "pages": [],
    "min_size": [
     600,
     500
    ]
-  },
-  {
-   "commons_search": "Texas Southern University campus Houston",
-   "out": "tools/probe/y3-card.jpg",
-   "out_web": "tools/probe/y3-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Gospel · Yolanda Adams",
-   "headline": "Yolanda Adams will lead her HBCU’s 100th birthday",
-   "focus_y": 0.15,
-   "pages": [],
-   "commons_file": "Texas Southern University Entrance.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "2C2K Photography, CC BY 2.0"
   }
  ]
 }
