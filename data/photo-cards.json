@@ -2320,6 +2320,84 @@
    "web_done": true,
    "done": true,
    "credit": "Chairman of the Joint Chiefs of Staff, CC BY 2.0"
+  },
+  {
+   "out": "docs/img/kinshasa-floods-wnp-photo-card.jpg",
+   "out_web": "docs/img/kinshasa-floods-wnp-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Africa · File photo",
+   "headline": "Kinshasa floods kill at least 115 as rivers burst their banks",
+   "focus_y": 0.5,
+   "pages": [],
+   "commons_search": "Kinshasa vue aérienne ville"
+  },
+  {
+   "out": "docs/img/rauw-alejandro-son-hna-photo-card.jpg",
+   "out_web": "docs/img/rauw-alejandro-son-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Family · Rauw Alejandro",
+   "headline": "Rauw Alejandro on his baby reveal: ‘I’m not an influencer’",
+   "focus_y": 0.1,
+   "pages": [],
+   "commons_search": "Rauw Alejandro concert"
+  },
+  {
+   "out": "docs/img/pope-leo-christmas-eve-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-christmas-eve-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Christmas · Pope Leo XIV",
+   "headline": "Pope Leo on Christmas Eve: ‘We are no longer alone’",
+   "focus_y": 0.1,
+   "pages": [],
+   "commons_search": "Pope Leo XIV Mass altar 2025"
+  },
+  {
+   "out": "tools/probe/p1-photo-card.jpg",
+   "out_web": "tools/probe/p1-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.5,
+   "pages": [],
+   "commons_search": "Rivière Ndjili Kinshasa"
+  },
+  {
+   "out": "tools/probe/p2-photo-card.jpg",
+   "out_web": "tools/probe/p2-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.1,
+   "pages": [],
+   "commons_search": "Rauw Alejandro 2023"
+  },
+  {
+   "out": "tools/probe/p3-photo-card.jpg",
+   "out_web": "tools/probe/p3-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "x",
+   "headline": "x",
+   "focus_y": 0.3,
+   "pages": [],
+   "commons_search": "St. Peter's Basilica interior Mass"
   }
  ]
 }
