@@ -2214,6 +2214,84 @@
    "web_done": true,
    "done": true,
    "credit": "Sgt. 1st Class Craig Collins, Public domain"
+  },
+  {
+   "out": "tools/probe/w1-card.jpg",
+   "out_web": "tools/probe/w1-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Bruce Willis",
+   "headline": "Bruce Willis can no longer say ‘yippee-ki-yay’",
+   "focus_y": 0.2,
+   "pages": [],
+   "commons_file": "Bruce Willis by Gage Skidmore 3.jpg"
+  },
+  {
+   "out": "tools/probe/w2-card.jpg",
+   "out_web": "tools/probe/w2-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Bruce Willis",
+   "headline": "Bruce Willis can no longer say ‘yippee-ki-yay’",
+   "focus_y": 0.2,
+   "pages": [],
+   "commons_search": "Bruce Willis Comic Con 2018 Gage Skidmore"
+  },
+  {
+   "out": "tools/probe/b1-card.jpg",
+   "out_web": "tools/probe/b1-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Bethlehem",
+   "headline": "Thousands fill Bethlehem for a hopeful Christmas Eve",
+   "focus_y": 0.2,
+   "pages": [],
+   "commons_search": "Manger Square Bethlehem Christmas tree Church of the Nativity"
+  },
+  {
+   "out": "tools/probe/b2-card.jpg",
+   "out_web": "tools/probe/b2-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Bethlehem",
+   "headline": "Thousands fill Bethlehem for a hopeful Christmas Eve",
+   "focus_y": 0.2,
+   "pages": [],
+   "commons_search": "Bethlehem Christmas Eve scouts parade Manger Square"
+  },
+  {
+   "out": "tools/probe/h1-card.jpg",
+   "out_web": "tools/probe/h1-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "World · Hormuz",
+   "headline": "Iran blames mines as four more tankers burn",
+   "focus_y": 0.4,
+   "pages": [],
+   "commons_search": "oil tanker Gulf of Oman Fujairah anchorage"
+  },
+  {
+   "out": "tools/probe/h2-card.jpg",
+   "out_web": "tools/probe/h2-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "World · Hormuz",
+   "headline": "Iran blames mines as four more tankers burn",
+   "focus_y": 0.4,
+   "pages": [],
+   "commons_search": "crude oil tanker Strait of Hormuz 2025"
   }
  ]
 }
