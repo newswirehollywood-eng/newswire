@@ -2332,11 +2332,7 @@
    "headline": "Kinshasa floods kill at least 115 as rivers burst their banks",
    "focus_y": 0.5,
    "pages": [],
-   "commons_search": "Kinshasa vue aérienne ville",
-   "commons_file": "Uvira, Sud Kivu, RD Congo - Vue aérienne de la ville d'Uvira depuis un hélicoptère Puma de la MONUSCO. (24887739354).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "MONUSCO Photos, CC BY-SA 2.0"
+   "commons_file": "Rivière de Ndjili Kinshasa RDC.jpg"
   },
   {
    "out": "docs/img/rauw-alejandro-son-hna-photo-card.jpg",
@@ -2364,60 +2360,9 @@
    "brand": "Gospel News Access",
    "kicker": "Christmas · Pope Leo XIV",
    "headline": "Pope Leo on Christmas Eve: ‘We are no longer alone’",
-   "focus_y": 0.1,
+   "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Pope Leo XIV Mass altar 2025"
-  },
-  {
-   "out": "tools/probe/p1-photo-card.jpg",
-   "out_web": "tools/probe/p1-photo-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "x",
-   "headline": "x",
-   "focus_y": 0.5,
-   "pages": [],
-   "commons_search": "Rivière Ndjili Kinshasa",
-   "commons_file": "Rivière de Ndjili Kinshasa RDC.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Nicaciel, CC0"
-  },
-  {
-   "out": "tools/probe/p2-photo-card.jpg",
-   "out_web": "tools/probe/p2-photo-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "x",
-   "headline": "x",
-   "focus_y": 0.1,
-   "pages": [],
-   "commons_search": "Rauw Alejandro 2023",
-   "commons_file": "2023-11-16 Gala de los Latin Grammy, 13 (cropped) (2).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Junta de Andalucía, CC BY-SA 2.0"
-  },
-  {
-   "out": "tools/probe/p3-photo-card.jpg",
-   "out_web": "tools/probe/p3-photo-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "x",
-   "headline": "x",
-   "focus_y": 0.3,
-   "pages": [],
-   "commons_search": "St. Peter's Basilica interior Mass",
-   "commons_file": "Interior of St Peter's Cathedral, 1922.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Unknown authorUnknown author, Public domain"
+   "commons_file": "Pope Leo XIV 2.jpg"
   }
  ]
 }
