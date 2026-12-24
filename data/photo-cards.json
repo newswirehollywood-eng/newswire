@@ -2293,7 +2293,11 @@
    "kicker": "p",
    "headline": "probe",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "commons_file": "NASA astronaut Anil Menon conducts a spacewalk (iss075e0011109).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "NASA Johnson Space Center, Public domain"
   },
   {
    "commons_search": "Joshua Kutryk",
@@ -2306,7 +2310,11 @@
    "kicker": "p",
    "headline": "probe",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "commons_file": "Josh Kutryk official portrait.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Bill Stafford, Public domain"
   },
   {
    "commons_search": "ISS spacewalk pump module replacement December 2013",
@@ -2319,7 +2327,11 @@
    "kicker": "p",
    "headline": "probe",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "commons_file": "ISS-38 EVA-1 (f) Mike Hopkins.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "NASA, Public domain"
   },
   {
    "commons_search": "Lily Collins 2023",
@@ -2332,7 +2344,11 @@
    "kicker": "p",
    "headline": "probe",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "commons_file": "The crown logo2.png",
+   "web_done": true,
+   "done": true,
+   "credit": "Geom, Public domain"
   },
   {
    "commons_search": "Lily Collins",
@@ -2345,7 +2361,11 @@
    "kicker": "p",
    "headline": "probe",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "commons_file": "Lily Collins 2026.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Colleen Sturtevant, CC BY-SA 4.0"
   },
   {
    "commons_search": "Brandon Lake singer",
@@ -2375,7 +2395,11 @@
    "kicker": "p",
    "headline": "probe",
    "focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "commons_file": "Chiefs-Raiders 2021 at Arrowhead Stadium.png",
+   "web_done": true,
+   "done": true,
+   "credit": "Conman33, CC BY-SA 4.0"
   }
  ]
 }
