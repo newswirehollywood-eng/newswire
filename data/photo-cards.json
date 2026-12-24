@@ -2280,7 +2280,10 @@
    "headline": "Christmas Eve spacewalk: stuck clamp slows urgent station repair",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "NASA astronaut Anil Menon conducts a spacewalk (iss075e0011109).jpg"
+   "commons_file": "NASA astronaut Anil Menon conducts a spacewalk (iss075e0011109).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "NASA Johnson Space Center, Public domain"
   },
   {
    "out": "docs/img/emily-in-paris-finale-hna-photo-card.jpg",
@@ -2293,7 +2296,10 @@
    "headline": "‘Emily in Paris’ is over: who did she finally pick?",
    "focus_y": 0.0,
    "pages": [],
-   "commons_file": "Lily Collins 2026.jpg"
+   "commons_file": "Lily Collins 2026.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Colleen Sturtevant, CC BY-SA 4.0"
   }
  ]
 }
