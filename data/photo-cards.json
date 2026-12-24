@@ -2332,7 +2332,11 @@
    "headline": "Kinshasa floods kill at least 115 as rivers burst their banks",
    "focus_y": 0.5,
    "pages": [],
-   "commons_search": "Kinshasa vue aérienne ville"
+   "commons_search": "Kinshasa vue aérienne ville",
+   "commons_file": "Uvira, Sud Kivu, RD Congo - Vue aérienne de la ville d'Uvira depuis un hélicoptère Puma de la MONUSCO. (24887739354).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "MONUSCO Photos, CC BY-SA 2.0"
   },
   {
    "out": "docs/img/rauw-alejandro-son-hna-photo-card.jpg",
@@ -2345,7 +2349,11 @@
    "headline": "Rauw Alejandro on his baby reveal: ‘I’m not an influencer’",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Rauw Alejandro concert"
+   "commons_search": "Rauw Alejandro concert",
+   "commons_file": "Rauw Alejandro Vice Versa Tour.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Eric Alvarez, CC BY-SA 2.0"
   },
   {
    "out": "docs/img/pope-leo-christmas-eve-gna-photo-card.jpg",
@@ -2371,7 +2379,11 @@
    "headline": "x",
    "focus_y": 0.5,
    "pages": [],
-   "commons_search": "Rivière Ndjili Kinshasa"
+   "commons_search": "Rivière Ndjili Kinshasa",
+   "commons_file": "Rivière de Ndjili Kinshasa RDC.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Nicaciel, CC0"
   },
   {
    "out": "tools/probe/p2-photo-card.jpg",
@@ -2384,7 +2396,11 @@
    "headline": "x",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Rauw Alejandro 2023"
+   "commons_search": "Rauw Alejandro 2023",
+   "commons_file": "2023-11-16 Gala de los Latin Grammy, 13 (cropped) (2).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Junta de Andalucía, CC BY-SA 2.0"
   },
   {
    "out": "tools/probe/p3-photo-card.jpg",
@@ -2397,7 +2413,11 @@
    "headline": "x",
    "focus_y": 0.3,
    "pages": [],
-   "commons_search": "St. Peter's Basilica interior Mass"
+   "commons_search": "St. Peter's Basilica interior Mass",
+   "commons_file": "Interior of St Peter's Cathedral, 1922.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Unknown authorUnknown author, Public domain"
   }
  ]
 }
