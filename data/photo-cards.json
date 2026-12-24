@@ -2210,7 +2210,10 @@
    "focus_y": 0.4,
    "pages": [],
    "commons_file": "Blizzard Closes Interstate 44 in Missouri DVIDS362876.jpg",
-   "focus_x": 0.85
+   "focus_x": 0.85,
+   "web_done": true,
+   "done": true,
+   "credit": "Sgt. 1st Class Craig Collins, Public domain"
   }
  ]
 }
