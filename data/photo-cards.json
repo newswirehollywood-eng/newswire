@@ -2441,7 +2441,10 @@
    "headline": "Trump on Serbia blasts: ‘Why would it be Russia?’",
    "focus_y": 0.05,
    "pages": [],
-   "commons_file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg"
+   "commons_file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Daniel Torok, Public domain"
   },
   {
    "out": "docs/img/king-charles-christmas-walk-hna-photo-card.jpg",
@@ -2467,7 +2470,10 @@
    "headline": "Pope Leo’s Christmas Day call: ‘Let us wake up’",
    "focus_y": 0.1,
    "pages": [],
-   "commons_file": "Pope Leo XIV Waving.jpg"
+   "commons_file": "Pope Leo XIV Waving.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "INFOWeather1, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/p1-card.jpg",
@@ -2506,7 +2512,11 @@
    "headline": "Pope Leo’s Christmas Day call: ‘Let us wake up’",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Pope Leo XIV 2026"
+   "commons_search": "Pope Leo XIV 2026",
+   "commons_file": "Crowds welcoming Pope Leo XIV in Barcelona during his visit to Catalonia, June 2026.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Frodlekis, CC BY 4.0"
   }
  ]
 }
