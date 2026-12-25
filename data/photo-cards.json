@@ -2381,7 +2381,11 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Sarah Mullally Archbishop of Canterbury"
+   "commons_search": "Sarah Mullally Archbishop of Canterbury",
+   "commons_file": "Official portrait of The Lord Bishop of London crop 2.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Roger Harris, CC BY 3.0"
   },
   {
    "out": "tools/probe/q2-card.jpg",
@@ -2394,7 +2398,10 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "Official portrait of The Lord Bishop of London crop 2.jpg"
+   "commons_file": "Official portrait of The Lord Bishop of London crop 2.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Roger Harris, CC BY 3.0"
   },
   {
    "out": "tools/probe/q3-card.jpg",
@@ -2407,7 +2414,11 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Catherine Princess of Wales 2025"
+   "commons_search": "Catherine Princess of Wales 2025",
+   "commons_file": "Melania Trump and Catherine, Princess of Wales on the grounds of Frogmore, 2025.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "The White House, Public domain"
   },
   {
    "out": "tools/probe/q4-card.jpg",
@@ -2420,7 +2431,11 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Princess of Wales Kate 2024"
+   "commons_search": "Princess of Wales Kate 2024",
+   "commons_file": "2023 Princess of Wales (cropped)02.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Ian Jones, CC BY 2.0"
   },
   {
    "out": "tools/probe/q5-card.jpg",
@@ -2433,7 +2448,11 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "USS Hershel \"Woody\" Williams"
+   "commons_search": "USS Hershel \"Woody\" Williams",
+   "commons_file": "Uss hershel woody williams operates with the Kedougou (1).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "SGT. Megan Roses, Public domain"
   },
   {
    "out": "tools/probe/q6-card.jpg",
@@ -2446,7 +2465,10 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_file": "El Capitolio Havana Cuba.jpg"
+   "commons_file": "El Capitolio Havana Cuba.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Nigel Pacquette, CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/q7-card.jpg",
@@ -2459,7 +2481,11 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "Capitolio Havana Cuba street"
+   "commons_search": "Capitolio Havana Cuba street",
+   "commons_file": "El Capitolio Havana Cuba.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Nigel Pacquette, CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/q8-card.jpg",
@@ -2472,7 +2498,11 @@
    "headline": "probe",
    "focus_y": 0.2,
    "pages": [],
-   "commons_search": "President Donald Trump speaks to reporters 2026"
+   "commons_search": "President Donald Trump speaks to reporters 2026",
+   "commons_file": "President Donald J Trump speaks to members of the media before boarding Air Force One at Donald J Trump International Airport, November 8, 2026 (P20261108PW-6829).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "The White House, Public domain"
   }
  ]
 }
