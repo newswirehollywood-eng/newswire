@@ -2562,7 +2562,10 @@
    "focus_y": 0.05,
    "pages": [],
    "commons_file": "Destructions in Kyiv after Russian attack, 2025-05-07 (26).jpg",
-   "focus_x": 0.36
+   "focus_x": 0.36,
+   "web_done": true,
+   "done": true,
+   "credit": "Kyiv City State Administration, CC BY 4.0"
   },
   {
    "out": "docs/img/hilary-swank-third-baby-hna-photo-card.jpg",
@@ -2575,7 +2578,10 @@
    "headline": "Hilary Swank, 52, welcomes baby No. 3",
    "focus_y": 0.05,
    "pages": [],
-   "commons_file": "Hilary Swank at 28th Tokyo International Film Festival.jpg"
+   "commons_file": "Hilary Swank at 28th Tokyo International Film Festival.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
   },
   {
    "out": "docs/img/king-charles-christmas-message-gna-photo-card.jpg",
@@ -2600,7 +2606,10 @@
     0.2,
     0.46,
     0.8
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "The Trump White House, Public domain"
   }
  ]
 }
