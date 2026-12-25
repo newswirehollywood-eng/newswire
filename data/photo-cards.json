@@ -2381,7 +2381,10 @@
    "headline": "Trump: Cuba military decision in ‘the next couple of weeks’",
    "focus_y": 0.4,
    "pages": [],
-   "commons_file": "El Capitolio Havana Cuba.jpg"
+   "commons_file": "El Capitolio Havana Cuba.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Nigel Pacquette, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/princess-kate-christmas-hna-photo-card.jpg",
@@ -2394,7 +2397,10 @@
    "headline": "Kate’s Christmas message: ‘Simply to be there’",
    "focus_y": 0.1,
    "pages": [],
-   "commons_file": "2023 Princess of Wales (cropped)02.JPG"
+   "commons_file": "2023 Princess of Wales (cropped)02.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Ian Jones, CC BY 2.0"
   },
   {
    "out": "docs/img/mullally-first-christmas-gna-photo-card.jpg",
@@ -2407,7 +2413,10 @@
    "headline": "Archbishop’s first Christmas: look for the kindness",
    "focus_y": 0.05,
    "pages": [],
-   "commons_file": "Official portrait of The Lord Bishop of London crop 2.jpg"
+   "commons_file": "Official portrait of The Lord Bishop of London crop 2.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Roger Harris, CC BY 3.0"
   }
  ]
 }
