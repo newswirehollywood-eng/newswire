@@ -2437,14 +2437,13 @@
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
-   "kicker": "Europe · Serbia",
-   "headline": "Trump on Serbia blasts: ‘Why would it be Russia?’",
+   "kicker": "Serbia factory blasts",
+   "headline": "Trump: ‘Why would it be Russia?’",
    "focus_y": 0.05,
    "pages": [],
    "commons_file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
    "web_done": true,
-   "done": true,
-   "credit": "Daniel Torok, Public domain"
+   "done": false
   },
   {
    "out": "docs/img/pope-leo-urbi-et-orbi-gna-photo-card.jpg",
@@ -2458,9 +2457,20 @@
    "focus_y": 0.1,
    "pages": [],
    "commons_file": "Pope Leo XIV Waving.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "INFOWeather1, CC BY-SA 4.0"
+   "web_done": false,
+   "done": false,
+   "crop": [
+    0.345,
+    0.46,
+    0.622,
+    0.92
+   ],
+   "web_crop": [
+    0.19,
+    0.42,
+    0.77,
+    0.86
+   ]
   },
   {
    "out": "tools/probe/k1-card.jpg",
