@@ -2507,7 +2507,10 @@
     0,
     0.78,
     0.73
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "President Of Ukraine from Україна, CC0"
   },
   {
    "out": "docs/img/dallas-church-toys-gna-photo-card.jpg",
@@ -2526,7 +2529,10 @@
     0.12,
     0.77,
     1
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "U.S. Navy FRCE by Samantha Morse, Public domain"
   },
   {
    "out": "docs/img/bridgerton-season-5-hna-photo-card.jpg",
@@ -2539,7 +2545,10 @@
    "headline": "‘Bridgerton’ Season 5 lands May 13, 2027",
    "focus_y": 0.05,
    "pages": [],
-   "commons_file": "Hannah Dodd in 2024.png"
+   "commons_file": "Hannah Dodd in 2024.png",
+   "web_done": true,
+   "done": true,
+   "credit": "US Luxury, CC BY 3.0"
   }
  ]
 }
