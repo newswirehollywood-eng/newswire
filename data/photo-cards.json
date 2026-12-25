@@ -2574,7 +2574,11 @@
    "headline": "sw2",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Hilary Swank"
+   "commons_search": "Hilary Swank",
+   "commons_file": "Hilary Swank at 28th Tokyo International Film Festival.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0"
   },
   {
    "out": "tools/probe/sw3-card.jpg",
@@ -2613,7 +2617,11 @@
    "headline": "ky2",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Vitali Klitschko 2025"
+   "commons_search": "Vitali Klitschko 2025",
+   "commons_file": "Destructions in Kyiv after Russian attack, 2025-05-07 (26).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Kyiv City State Administration, CC BY 4.0"
   },
   {
    "out": "tools/probe/ky3-card.jpg",
@@ -2626,7 +2634,11 @@
    "headline": "ky3",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Kyiv after Russian attack December 2025 rescuers"
+   "commons_search": "Kyiv after Russian attack December 2025 rescuers",
+   "commons_file": "While Defending Ukraine, Our Army Has Evolved to the Point That It Now Serves in Many Ways as a Model for Other Armies – The President Congratulated Warriors on the Day of the Armed Forces of Ukraine. - 54975542483.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "President Of Ukraine, CC0"
   },
   {
    "out": "tools/probe/kc1-card.jpg",
@@ -2639,7 +2651,11 @@
    "headline": "kc1",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "King Charles III 2025"
+   "commons_search": "King Charles III 2025",
+   "commons_file": "Donald Trump & Charles III 2025-09-17 (full).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "The Trump White House, Public domain"
   },
   {
    "out": "tools/probe/kc2-card.jpg",
@@ -2652,7 +2668,11 @@
    "headline": "kc2",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "Highgrove House Gloucestershire"
+   "commons_search": "Highgrove House Gloucestershire",
+   "commons_file": "Spring plants for sale at Highgrove - geograph.org.uk - 2334634.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Steve Daniels, CC BY-SA 2.0"
   },
   {
    "out": "tools/probe/kc3-card.jpg",
@@ -2665,7 +2685,11 @@
    "headline": "kc3",
    "focus_y": 0.1,
    "pages": [],
-   "commons_search": "King Charles III portrait 2024"
+   "commons_search": "King Charles III portrait 2024",
+   "commons_file": "Emmanuel Macron and Charles III portrait Normandy 2024.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Simon Dawson / No 10 Downing Street, OGL 3"
   }
  ]
 }
