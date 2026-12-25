@@ -2397,10 +2397,19 @@
    "headline": "Kate’s Christmas message: ‘Simply to be there’",
    "focus_y": 0.1,
    "pages": [],
-   "commons_file": "2023 Princess of Wales (cropped)02.JPG",
-   "web_done": true,
-   "done": true,
-   "credit": "Ian Jones, CC BY 2.0"
+   "commons_file": "Melania Trump and Catherine, Princess of Wales on the grounds of Frogmore, 2025.jpg",
+   "crop": [
+    0.2175,
+    0,
+    0.474,
+    0.48
+   ],
+   "web_crop": [
+    0,
+    0.02,
+    0.474,
+    0.42
+   ]
   },
   {
    "out": "docs/img/mullally-first-christmas-gna-photo-card.jpg",
