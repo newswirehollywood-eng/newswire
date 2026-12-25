@@ -2447,19 +2447,6 @@
    "credit": "Daniel Torok, Public domain"
   },
   {
-   "out": "docs/img/king-charles-christmas-walk-hna-photo-card.jpg",
-   "out_web": "docs/img/king-charles-christmas-walk-hna-photo-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Royals · Christmas Day",
-   "headline": "King leads Christmas walk without Queen Camilla",
-   "focus_y": 0.05,
-   "pages": [],
-   "commons_file": "King Charles III (July 2023).jpg"
-  },
-  {
    "out": "docs/img/pope-leo-urbi-et-orbi-gna-photo-card.jpg",
    "out_web": "docs/img/pope-leo-urbi-et-orbi-gna-photo-web.jpg",
    "accent": "#E3B341",
@@ -2476,21 +2463,8 @@
    "credit": "INFOWeather1, CC BY-SA 4.0"
   },
   {
-   "out": "tools/probe/p1-card.jpg",
-   "out_web": "tools/probe/p1-web.jpg",
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "Europe · Serbia",
-   "headline": "Trump on Serbia blasts: ‘Why would it be Russia?’",
-   "focus_y": 0.05,
-   "pages": [],
-   "commons_search": "President Donald Trump speaks to reporters Mar-a-Lago 2025"
-  },
-  {
-   "out": "tools/probe/p2-card.jpg",
-   "out_web": "tools/probe/p2-web.jpg",
+   "out": "tools/probe/k1-card.jpg",
+   "out_web": "tools/probe/k1-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
@@ -2499,24 +2473,46 @@
    "headline": "King leads Christmas walk without Queen Camilla",
    "focus_y": 0.05,
    "pages": [],
-   "commons_search": "King Charles III 2025 smiling"
+   "commons_file": "Charles, Prince of Wales in 2021 (cropped) (3).jpg"
   },
   {
-   "out": "tools/probe/p3-card.jpg",
-   "out_web": "tools/probe/p3-web.jpg",
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Christmas · Pope Leo XIV",
-   "headline": "Pope Leo’s Christmas Day call: ‘Let us wake up’",
-   "focus_y": 0.1,
+   "out": "tools/probe/k2-card.jpg",
+   "out_web": "tools/probe/k2-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Royals · Christmas Day",
+   "headline": "King leads Christmas walk without Queen Camilla",
+   "focus_y": 0.05,
    "pages": [],
-   "commons_search": "Pope Leo XIV 2026",
-   "commons_file": "Crowds welcoming Pope Leo XIV in Barcelona during his visit to Catalonia, June 2026.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Frodlekis, CC BY 4.0"
+   "commons_search": "King Charles III Windsor Castle state visit 2025"
+  },
+  {
+   "out": "tools/probe/k3-card.jpg",
+   "out_web": "tools/probe/k3-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Royals · Christmas Day",
+   "headline": "King leads Christmas walk without Queen Camilla",
+   "focus_y": 0.05,
+   "pages": [],
+   "commons_search": "St Mary Magdalene Church Sandringham"
+  },
+  {
+   "out": "tools/probe/k4-card.jpg",
+   "out_web": "tools/probe/k4-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Royals · Christmas Day",
+   "headline": "King leads Christmas walk without Queen Camilla",
+   "focus_y": 0.05,
+   "pages": [],
+   "commons_search": "King Charles III 2024"
   }
  ]
 }
