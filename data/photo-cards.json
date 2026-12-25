@@ -2443,7 +2443,8 @@
    "pages": [],
    "commons_file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Daniel Torok, Public domain"
   },
   {
    "out": "docs/img/pope-leo-urbi-et-orbi-gna-photo-card.jpg",
@@ -2457,8 +2458,8 @@
    "focus_y": 0.1,
    "pages": [],
    "commons_file": "Pope Leo XIV Waving.jpg",
-   "web_done": false,
-   "done": false,
+   "web_done": true,
+   "done": true,
    "crop": [
     0.345,
     0.46,
@@ -2470,7 +2471,8 @@
     0.42,
     0.77,
     0.86
-   ]
+   ],
+   "credit": "INFOWeather1, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/k1-card.jpg",
