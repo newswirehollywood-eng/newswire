@@ -2475,8 +2475,8 @@
    "credit": "INFOWeather1, CC BY-SA 4.0"
   },
   {
-   "out": "tools/probe/k1-card.jpg",
-   "out_web": "tools/probe/k1-web.jpg",
+   "out": "docs/img/king-charles-christmas-walk-hna-photo-card.jpg",
+   "out_web": "docs/img/king-charles-christmas-walk-hna-photo-web.jpg",
    "accent": "#FF2E88",
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
@@ -2489,57 +2489,6 @@
    "web_done": true,
    "done": true,
    "credit": "The White House, Public domain"
-  },
-  {
-   "out": "tools/probe/k2-card.jpg",
-   "out_web": "tools/probe/k2-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Royals · Christmas Day",
-   "headline": "King leads Christmas walk without Queen Camilla",
-   "focus_y": 0.05,
-   "pages": [],
-   "commons_search": "King Charles III Windsor Castle state visit 2025",
-   "commons_file": "Windsor Castle Welcome Ceremony 2025-09-17-11-18-16.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "The White House, Public domain"
-  },
-  {
-   "out": "tools/probe/k3-card.jpg",
-   "out_web": "tools/probe/k3-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Royals · Christmas Day",
-   "headline": "King leads Christmas walk without Queen Camilla",
-   "focus_y": 0.05,
-   "pages": [],
-   "commons_search": "St Mary Magdalene Church Sandringham",
-   "commons_file": "St Mary Magdalene Church, Sandringham.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "DeFacto, CC BY-SA 4.0"
-  },
-  {
-   "out": "tools/probe/k4-card.jpg",
-   "out_web": "tools/probe/k4-web.jpg",
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Royals · Christmas Day",
-   "headline": "King leads Christmas walk without Queen Camilla",
-   "focus_y": 0.05,
-   "pages": [],
-   "commons_search": "King Charles III 2024",
-   "commons_file": "King Charles III delivered a speech to the Parliament (2024).png",
-   "web_done": true,
-   "done": true,
-   "credit": "Prime Minister's Office of the United Kingdom, OGL 3"
   }
  ]
 }
