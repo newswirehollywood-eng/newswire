@@ -2429,6 +2429,84 @@
    "web_done": true,
    "done": true,
    "credit": "Roger Harris, CC BY 3.0"
+  },
+  {
+   "out": "docs/img/trump-serbia-russia-wnp-photo-card.jpg",
+   "out_web": "docs/img/trump-serbia-russia-wnp-photo-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Europe · Serbia",
+   "headline": "Trump on Serbia blasts: ‘Why would it be Russia?’",
+   "focus_y": 0.05,
+   "pages": [],
+   "commons_file": "Official Presidential Portrait of President Donald J. Trump (2025).jpg"
+  },
+  {
+   "out": "docs/img/king-charles-christmas-walk-hna-photo-card.jpg",
+   "out_web": "docs/img/king-charles-christmas-walk-hna-photo-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Royals · Christmas Day",
+   "headline": "King leads Christmas walk without Queen Camilla",
+   "focus_y": 0.05,
+   "pages": [],
+   "commons_file": "King Charles III (July 2023).jpg"
+  },
+  {
+   "out": "docs/img/pope-leo-urbi-et-orbi-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-urbi-et-orbi-gna-photo-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Christmas · Pope Leo XIV",
+   "headline": "Pope Leo’s Christmas Day call: ‘Let us wake up’",
+   "focus_y": 0.1,
+   "pages": [],
+   "commons_file": "Pope Leo XIV Waving.jpg"
+  },
+  {
+   "out": "tools/probe/p1-card.jpg",
+   "out_web": "tools/probe/p1-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Europe · Serbia",
+   "headline": "Trump on Serbia blasts: ‘Why would it be Russia?’",
+   "focus_y": 0.05,
+   "pages": [],
+   "commons_search": "President Donald Trump speaks to reporters Mar-a-Lago 2025"
+  },
+  {
+   "out": "tools/probe/p2-card.jpg",
+   "out_web": "tools/probe/p2-web.jpg",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Royals · Christmas Day",
+   "headline": "King leads Christmas walk without Queen Camilla",
+   "focus_y": 0.05,
+   "pages": [],
+   "commons_search": "King Charles III 2025 smiling"
+  },
+  {
+   "out": "tools/probe/p3-card.jpg",
+   "out_web": "tools/probe/p3-web.jpg",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Christmas · Pope Leo XIV",
+   "headline": "Pope Leo’s Christmas Day call: ‘Let us wake up’",
+   "focus_y": 0.1,
+   "pages": [],
+   "commons_search": "Pope Leo XIV 2026"
   }
  ]
 }
