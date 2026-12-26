@@ -2704,7 +2704,10 @@
    "kicker": "Faith · Persecuted church",
    "headline": "Christians report Christmas attacks in West Bengal",
    "focus_y": 0.3,
-   "commons_file": "St. Paul's Cathedral, Kolkata 01.jpg"
+   "commons_file": "St. Paul's Cathedral, Kolkata 01.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Bernard Gagnon, CC BY-SA 3.0"
   },
   {
    "out": "tools/probe/r1-card.jpg",
@@ -2743,7 +2746,11 @@
    "kicker": "Faith · Persecuted church",
    "headline": "Christians report Christmas attacks in West Bengal",
    "focus_y": 0.3,
-   "commons_search": "Bandel Basilica church"
+   "commons_search": "Bandel Basilica church",
+   "commons_file": "Bandel Basilica, Hooghly (West-Bengal).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Grentidez, Public domain"
   },
   {
    "out": "tools/probe/r4-card.jpg",
@@ -2756,7 +2763,11 @@
    "kicker": "Faith · Persecuted church",
    "headline": "Christians report Christmas attacks in West Bengal",
    "focus_y": 0.3,
-   "commons_search": "St. Paul's Cathedral, Kolkata Bernard Gagnon"
+   "commons_search": "St. Paul's Cathedral, Kolkata Bernard Gagnon",
+   "commons_file": "St. Paul's Cathedral, Kolkata 02.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Bernard Gagnon, CC BY-SA 3.0"
   }
  ]
 }
