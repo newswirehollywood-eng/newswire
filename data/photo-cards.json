@@ -2752,7 +2752,10 @@
    "kicker": "Middle East · Lebanon",
    "headline": "Israel strikes Hezbollah’s military chief near Beirut",
    "commons_file": "Beirut skyline, Beirut, Lebanon.jpg",
-   "focus_y": 0.4
+   "focus_y": 0.4,
+   "web_done": true,
+   "done": true,
+   "credit": "Vyacheslav Argenberg, CC BY 4.0"
   },
   {
    "out": "tools/probe/p-beirut2-card.jpg",
@@ -2765,7 +2768,10 @@
    "kicker": "Middle East · Lebanon",
    "headline": "Israel strikes Hezbollah’s military chief near Beirut",
    "commons_file": "Central Beirut, Lebanon.jpg",
-   "focus_y": 0.4
+   "focus_y": 0.4,
+   "web_done": true,
+   "done": true,
+   "credit": "Vyacheslav Argenberg, CC BY 4.0"
   },
   {
    "out": "tools/probe/p-beirut3-card.jpg",
@@ -2778,7 +2784,10 @@
    "kicker": "Middle East · Lebanon",
    "headline": "Israel strikes Hezbollah’s military chief near Beirut",
    "commons_file": "Beirut skylines 2019.jpg",
-   "focus_y": 0.4
+   "focus_y": 0.4,
+   "web_done": true,
+   "done": true,
+   "credit": "Laura C Ellis, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/doja-cat-girljunk-hna-photo-card.jpg",
@@ -2791,7 +2800,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Doja Cat drops a surprise 20-track mixtape",
    "commons_file": "Doja Cat at Rock in Rio in Lisboa Portugal.jpg",
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Camillia Kazem, CC BY 3.0"
   },
   {
    "out": "tools/probe/p-doja2-card.jpg",
@@ -2804,7 +2816,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Doja Cat drops a surprise 20-track mixtape",
    "commons_file": "Doja Cat Lollapalooza Argentina 2022.jpg",
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Santi Miramon, CC BY 3.0"
   },
   {
    "out": "tools/probe/p-doja3-card.jpg",
@@ -2817,7 +2832,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Doja Cat drops a surprise 20-track mixtape",
    "commons_file": "Doja Cat Hot Pink Party2.png",
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "LavishRuby, CC BY 3.0"
   },
   {
    "out": "docs/img/darrell-mansfield-gna-photo-card.jpg",
@@ -2830,7 +2848,10 @@
    "kicker": "Music · In memoriam",
    "headline": "Jesus Music pioneer Darrell Mansfield dies at 75",
    "commons_file": "Blues Harp, MS-Series, Hohner.jpg",
-   "focus_y": 0.5
+   "focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "CatalpaSpirit, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/p-harp2-card.jpg",
@@ -2843,7 +2864,10 @@
    "kicker": "Music · In memoriam",
    "headline": "Jesus Music pioneer Darrell Mansfield dies at 75",
    "commons_file": "2015-365-318 On the Harp Rack (22637110699).jpg",
-   "focus_y": 0.5
+   "focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "cogdogblog, CC BY 2.0"
   }
  ]
 }
