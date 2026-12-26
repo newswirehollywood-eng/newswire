@@ -2720,7 +2720,10 @@
    "kicker": "Love & Family · Millie Bobby Brown",
    "headline": "Millie Bobby Brown: first Christmas as mom of two",
    "focus_y": 0.05,
-   "commons_file": "Millie Bobby Brown 2025 (1).png"
+   "commons_file": "Millie Bobby Brown 2025 (1).png",
+   "web_done": true,
+   "done": true,
+   "credit": "TheWrap, CC BY 3.0"
   },
   {
    "out": "docs/img/cardinal-rigali-gna-photo-card.jpg",
@@ -2733,7 +2736,10 @@
    "kicker": "Faith · In memoriam",
    "headline": "Cardinal Rigali dies on Christmas Day at 91",
    "commons_file": "Interior Cathedral Basilica of Saints Peter and Paul crop.JPG",
-   "focus_y": 0.2
+   "focus_y": 0.2,
+   "web_done": true,
+   "done": true,
+   "credit": "Interstate295r, cropped by Beyond My Ken (talk) 02:29, 26 May 2013 (UTC), CC BY-SA 3.0"
   }
  ]
 }
