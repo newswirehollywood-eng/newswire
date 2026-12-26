@@ -2622,7 +2622,10 @@
    "headline": "J.K. Rowling: “You will love the new Snape”",
    "pages": [],
    "commons_file": "Paapa Essiedu (The Outrun, Berlinale 2024) (cropped).jpg",
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Martin Kraft, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/maldives-christmas-order-gna-photo-card.jpg",
@@ -2636,7 +2639,10 @@
    "pages": [],
    "commons_file": "Diamonds Thudufushi Beach and Water Villas, May 2017 -04.jpg",
    "focus_x": 0.38,
-   "focus_y": 0.5
+   "focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Martin Falbisoner, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/finland-russian-cruise-missile-wnp-photo-card.jpg",
@@ -2649,7 +2655,10 @@
    "headline": "Finland: we likely shot down an armed Russian missile",
    "pages": [],
    "commons_file": "2025 NATO Secretary General Mark Rutte in 2025 (cropped).jpg",
-   "focus_y": 0.0
+   "focus_y": 0.0,
+   "web_done": true,
+   "done": true,
+   "credit": "U.S. Secretary of Defense, Public domain"
   },
   {
    "commons_search": "Alexander Stubb",
@@ -2662,7 +2671,11 @@
    "kicker": "Finland · Russia · NATO",
    "headline": "Finland: we likely shot down an armed Russian missile",
    "focus_y": 0.05,
-   "pages": []
+   "pages": [],
+   "commons_file": "Alexander Stubb in 2024 (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Kynnap, CC BY 4.0"
   },
   {
    "commons_search": "President Stubb White House 2025",
@@ -2675,7 +2688,11 @@
    "kicker": "Finland · Russia · NATO",
    "headline": "Finland: we likely shot down an armed Russian missile",
    "focus_y": 0.05,
-   "pages": []
+   "pages": [],
+   "commons_file": "Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump (54732037329) (cropped 1).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "The White House, Public domain"
   },
   {
    "commons_search": "Stubb Zelenskyy 2025",
@@ -2688,7 +2705,11 @@
    "kicker": "Finland · Russia · NATO",
    "headline": "Finland: we likely shot down an armed Russian missile",
    "focus_y": 0.05,
-   "pages": []
+   "pages": [],
+   "commons_file": "Alexander Stubb and Volodymyr Zelenskyy at the 61st Munich Security Conference (1).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Vinnytsia Oblast State Administration, CC BY 4.0"
   },
   {
    "commons_search": "Kh-101 missile",
@@ -2701,7 +2722,11 @@
    "kicker": "Finland · Russia · NATO",
    "headline": "Finland: we likely shot down an armed Russian missile",
    "focus_y": 0.05,
-   "pages": []
+   "pages": [],
+   "commons_file": "Part of Russian missile Kh-101.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Security Service of Ukraine, CC BY 4.0"
   }
  ]
 }
