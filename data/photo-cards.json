@@ -2781,7 +2781,10 @@
     1,
     0.424
    ],
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Raph_PH, CC BY 2.0"
   },
   {
    "out": "docs/img/darrell-mansfield-gna-photo-card.jpg",
