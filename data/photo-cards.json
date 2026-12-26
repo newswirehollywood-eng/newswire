@@ -2694,54 +2694,6 @@
    "credit": "AirB-AV, CC BY-SA 4.0"
   },
   {
-   "out": "tools/probe/m4-card.jpg",
-   "out_web": "tools/probe/m4-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Millie Bobby Brown",
-   "headline": "Millie Bobby Brown's first Christmas as a mom of two",
-   "focus_y": 0.1,
-   "commons_file": "Millie Bobby Brown 2025 (1).png",
-   "web_done": true,
-   "done": true,
-   "credit": "TheWrap, CC BY 3.0"
-  },
-  {
-   "out": "tools/probe/m5-card.jpg",
-   "out_web": "tools/probe/m5-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Millie Bobby Brown",
-   "headline": "Millie Bobby Brown's first Christmas as a mom of two",
-   "focus_y": 0.1,
-   "commons_file": "Millie Bobby Brown - MBB - Portrait 1 - SFM5 - July 10, 2022 at Stranger Fan Meet 5 People Convention.jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Laviru Koruwakankanamge, CC BY-SA 4.0"
-  },
-  {
-   "out": "tools/probe/m6-card.jpg",
-   "out_web": "tools/probe/m6-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Love & Family · Millie Bobby Brown",
-   "headline": "Millie Bobby Brown's first Christmas as a mom of two",
-   "focus_y": 0.1,
-   "commons_file": "Millie Bobby Brown July 10, 2022 at Stranger Fan Meet (cropped).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Laviru Koruwakankanamge, CC BY-SA 4.0"
-  },
-  {
    "out": "docs/img/riyadh-missile-debris-wnp-photo-card.jpg",
    "out_web": "docs/img/riyadh-missile-debris-wnp-photo-web.jpg",
    "pages": [],
@@ -2756,6 +2708,32 @@
    "web_done": true,
    "done": true,
    "credit": "B.alotaby, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/millie-bobby-brown-christmas-hna-photo-card.jpg",
+   "out_web": "docs/img/millie-bobby-brown-christmas-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love & Family · Millie Bobby Brown",
+   "headline": "Millie Bobby Brown: first Christmas as mom of two",
+   "focus_y": 0.05,
+   "commons_file": "Millie Bobby Brown 2025 (1).png"
+  },
+  {
+   "out": "docs/img/cardinal-rigali-gna-photo-card.jpg",
+   "out_web": "docs/img/cardinal-rigali-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · In memoriam",
+   "headline": "Cardinal Rigali dies on Christmas Day at 91",
+   "commons_file": "Interior Cathedral Basilica of Saints Peter and Paul crop.JPG",
+   "focus_y": 0.2
   }
  ]
 }
