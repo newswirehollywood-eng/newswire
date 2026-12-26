@@ -2704,7 +2704,11 @@
    "kicker": "Saudi Arabia · Yemen",
    "headline": "Missile debris kills two women in Saudi capital",
    "focus_y": 0.2,
-   "commons_search": "Riyadh skyline King Abdullah Financial District"
+   "commons_search": "Riyadh skyline King Abdullah Financial District",
+   "commons_file": "Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "B.alotaby, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/r2-card.jpg",
@@ -2808,7 +2812,11 @@
    "kicker": "Faith · In memoriam",
    "headline": "Cardinal Justin Rigali dies on Christmas Day at 91",
    "focus_y": 0.2,
-   "commons_search": "Cathedral Basilica of Saints Peter and Paul Philadelphia"
+   "commons_search": "Cathedral Basilica of Saints Peter and Paul Philadelphia",
+   "commons_file": "Interior Cathedral Basilica of Saints Peter and Paul crop.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Interstate295r, cropped by Beyond My Ken (talk) 02:29, 26 May 2013 (UTC), CC BY-SA 3.0"
   }
  ]
 }
