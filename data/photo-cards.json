@@ -2672,7 +2672,10 @@
    "headline": "Sheikh Hasina vows to return despite death sentence",
    "commons_file": "Sheikh Hasina 2023.jpg",
    "focus_x": 0.5,
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "DelwarHossain, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/pink-carey-hart-christmas-hna-photo-card.jpg",
@@ -2685,7 +2688,10 @@
    "kicker": "Love & Family · Pink",
    "headline": "Pink and Carey Hart: Christmas together after split",
    "commons_file": "Pink beautiful trauma live 2018.jpg",
-   "focus_y": 0.0
+   "focus_y": 0.0,
+   "web_done": true,
+   "done": true,
+   "credit": "AirB-AV, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/q0-card.jpg",
@@ -2698,7 +2704,11 @@
    "kicker": "Faith · Persecuted church",
    "headline": "Christians report Christmas attacks in West Bengal",
    "focus_y": 0.4,
-   "commons_search": "Bandel Church Hooghly"
+   "commons_search": "Bandel Church Hooghly",
+   "commons_file": "Clock tower of the Bandel Church in Hooghly.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Billjones94, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/q1-card.jpg",
@@ -2724,7 +2734,11 @@
    "kicker": "Faith · Persecuted church",
    "headline": "Christians report Christmas attacks in West Bengal",
    "focus_y": 0.4,
-   "commons_search": "Saint Paul's Cathedral Kolkata"
+   "commons_search": "Saint Paul's Cathedral Kolkata",
+   "commons_file": "Victoria Memorial Kolkata at night.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "DeepanjanGhosh, CC BY-SA 4.0"
   },
   {
    "out": "tools/probe/q3-card.jpg",
@@ -2737,7 +2751,11 @@
    "kicker": "Faith · Persecuted church",
    "headline": "Christians report Christmas attacks in West Bengal",
    "focus_y": 0.4,
-   "commons_search": "St Paul Cathedral Calcutta front view"
+   "commons_search": "St Paul Cathedral Calcutta front view",
+   "commons_file": "St. Paul's Cathedral, Kolkata 02.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Bernard Gagnon, CC BY-SA 3.0"
   }
  ]
 }
