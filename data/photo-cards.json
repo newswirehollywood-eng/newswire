@@ -2880,7 +2880,10 @@
    "kicker": "Celebrity · Music",
    "headline": "Doja Cat drops a surprise 20-track mixtape",
    "focus_y": 0.1,
-   "commons_file": "Doja Cat Scarlet Tour Austin 2024 (53333035306).jpg"
+   "commons_file": "Doja Cat Scarlet Tour Austin 2024 (53333035306).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Clay Junell from austin, texas, CC BY-SA 2.0"
   },
   {
    "out": "tools/probe/p-doja5-card.jpg",
@@ -2893,7 +2896,11 @@
    "kicker": "Celebrity · Music",
    "headline": "Doja Cat drops a surprise 20-track mixtape",
    "focus_y": 0.1,
-   "commons_search": "Doja Cat The O2 14 June 2024"
+   "commons_search": "Doja Cat The O2 14 June 2024",
+   "commons_file": "DojaCatO2140624 (78 of 105) (53791714892) (cropped).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Raph_PH, CC BY 2.0"
   }
  ]
 }
