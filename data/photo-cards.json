@@ -2868,6 +2868,32 @@
    "web_done": true,
    "done": true,
    "credit": "cogdogblog, CC BY 2.0"
+  },
+  {
+   "out": "tools/probe/p-doja4-card.jpg",
+   "out_web": "tools/probe/p-doja4-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Music",
+   "headline": "Doja Cat drops a surprise 20-track mixtape",
+   "focus_y": 0.1,
+   "commons_file": "Doja Cat Scarlet Tour Austin 2024 (53333035306).jpg"
+  },
+  {
+   "out": "tools/probe/p-doja5-card.jpg",
+   "out_web": "tools/probe/p-doja5-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Music",
+   "headline": "Doja Cat drops a surprise 20-track mixtape",
+   "focus_y": 0.1,
+   "commons_search": "Doja Cat The O2 14 June 2024"
   }
  ]
 }
