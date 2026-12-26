@@ -2659,6 +2659,114 @@
    "web_done": true,
    "done": true,
    "credit": "The White House, Public domain"
+  },
+  {
+   "out": "tools/probe/p0-card.jpg",
+   "out_web": "tools/probe/p0-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Sheikh Hasina Prime Minister Bangladesh 2024",
+   "pages": [],
+   "commons_search": "Sheikh Hasina Prime Minister Bangladesh 2024"
+  },
+  {
+   "out": "tools/probe/p1-card.jpg",
+   "out_web": "tools/probe/p1-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Sheikh Hasina 2023",
+   "pages": [],
+   "commons_search": "Sheikh Hasina 2023"
+  },
+  {
+   "out": "tools/probe/p2-card.jpg",
+   "out_web": "tools/probe/p2-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Sheikh Hasina Narendra Modi June 2024",
+   "pages": [],
+   "commons_search": "Sheikh Hasina Narendra Modi June 2024"
+  },
+  {
+   "out": "tools/probe/p3-card.jpg",
+   "out_web": "tools/probe/p3-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Pink Summer Carnival tour 2023 singer",
+   "pages": [],
+   "commons_search": "Pink Summer Carnival tour 2023 singer"
+  },
+  {
+   "out": "tools/probe/p4-card.jpg",
+   "out_web": "tools/probe/p4-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "P!nk singer 2024",
+   "pages": [],
+   "commons_search": "P!nk singer 2024"
+  },
+  {
+   "out": "tools/probe/p5-card.jpg",
+   "out_web": "tools/probe/p5-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Pink singer Beautiful Trauma World Tour",
+   "pages": [],
+   "commons_search": "Pink singer Beautiful Trauma World Tour"
+  },
+  {
+   "out": "tools/probe/p6-card.jpg",
+   "out_web": "tools/probe/p6-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "St. Paul's Cathedral Kolkata exterior",
+   "pages": [],
+   "commons_search": "St. Paul's Cathedral Kolkata exterior"
+  },
+  {
+   "out": "tools/probe/p7-card.jpg",
+   "out_web": "tools/probe/p7-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Kolkata cathedral Christmas",
+   "pages": [],
+   "commons_search": "Kolkata cathedral Christmas"
+  },
+  {
+   "out": "tools/probe/p8-card.jpg",
+   "out_web": "tools/probe/p8-web.jpg",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "x",
+   "brand": "probe",
+   "kicker": "probe",
+   "headline": "Petrapole Benapole border",
+   "pages": [],
+   "commons_search": "Petrapole Benapole border"
   }
  ]
 }
