@@ -2740,6 +2740,32 @@
    "web_done": true,
    "done": true,
    "credit": "Interstate295r, cropped by Beyond My Ken (talk) 02:29, 26 May 2013 (UTC), CC BY-SA 3.0"
+  },
+  {
+   "out": "tools/probe/c4-card.jpg",
+   "out_web": "tools/probe/c4-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · In memoriam",
+   "headline": "Cardinal Rigali dies on Christmas Day at 91",
+   "commons_search": "Cardinal Rigali",
+   "focus_y": 0.1
+  },
+  {
+   "out": "tools/probe/c5-card.jpg",
+   "out_web": "tools/probe/c5-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · In memoriam",
+   "headline": "Cardinal Rigali dies on Christmas Day at 91",
+   "commons_search": "Justin Rigali",
+   "focus_y": 0.1
   }
  ]
 }
