@@ -2758,38 +2758,6 @@
    "credit": "Vyacheslav Argenberg, CC BY 4.0"
   },
   {
-   "out": "tools/probe/p-beirut2-card.jpg",
-   "out_web": "tools/probe/p-beirut2-web.jpg",
-   "pages": [],
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "Middle East · Lebanon",
-   "headline": "Israel strikes Hezbollah’s military chief near Beirut",
-   "commons_file": "Central Beirut, Lebanon.jpg",
-   "focus_y": 0.4,
-   "web_done": true,
-   "done": true,
-   "credit": "Vyacheslav Argenberg, CC BY 4.0"
-  },
-  {
-   "out": "tools/probe/p-beirut3-card.jpg",
-   "out_web": "tools/probe/p-beirut3-web.jpg",
-   "pages": [],
-   "accent": "#D9A93B",
-   "bg": "#0A1F3D",
-   "domain": "worldnewswirepress.com",
-   "brand": "World Newswire Press",
-   "kicker": "Middle East · Lebanon",
-   "headline": "Israel strikes Hezbollah’s military chief near Beirut",
-   "commons_file": "Beirut skylines 2019.jpg",
-   "focus_y": 0.4,
-   "web_done": true,
-   "done": true,
-   "credit": "Laura C Ellis, CC BY-SA 4.0"
-  },
-  {
    "out": "docs/img/doja-cat-girljunk-hna-photo-card.jpg",
    "out_web": "docs/img/doja-cat-girljunk-hna-photo-web.jpg",
    "pages": [],
@@ -2799,43 +2767,21 @@
    "brand": "Hollywood News Access",
    "kicker": "Celebrity · Music",
    "headline": "Doja Cat drops a surprise 20-track mixtape",
-   "commons_file": "Doja Cat at Rock in Rio in Lisboa Portugal.jpg",
-   "focus_y": 0.1,
-   "web_done": true,
-   "done": true,
-   "credit": "Camillia Kazem, CC BY 3.0"
-  },
-  {
-   "out": "tools/probe/p-doja2-card.jpg",
-   "out_web": "tools/probe/p-doja2-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Music",
-   "headline": "Doja Cat drops a surprise 20-track mixtape",
-   "commons_file": "Doja Cat Lollapalooza Argentina 2022.jpg",
-   "focus_y": 0.1,
-   "web_done": true,
-   "done": true,
-   "credit": "Santi Miramon, CC BY 3.0"
-  },
-  {
-   "out": "tools/probe/p-doja3-card.jpg",
-   "out_web": "tools/probe/p-doja3-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Music",
-   "headline": "Doja Cat drops a surprise 20-track mixtape",
-   "commons_file": "Doja Cat Hot Pink Party2.png",
-   "focus_y": 0.1,
-   "web_done": true,
-   "done": true,
-   "credit": "LavishRuby, CC BY 3.0"
+   "commons_file": "DojaCatO2140624 (78 of 105) (53791714892) (cropped).jpg",
+   "focus_y": 0,
+   "crop": [
+    0,
+    0,
+    0.65,
+    0.612
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.424
+   ],
+   "web_focus_y": 0
   },
   {
    "out": "docs/img/darrell-mansfield-gna-photo-card.jpg",
@@ -2852,55 +2798,6 @@
    "web_done": true,
    "done": true,
    "credit": "CatalpaSpirit, CC BY-SA 4.0"
-  },
-  {
-   "out": "tools/probe/p-harp2-card.jpg",
-   "out_web": "tools/probe/p-harp2-web.jpg",
-   "pages": [],
-   "accent": "#E3B341",
-   "bg": "#0E1A3A",
-   "domain": "gospelnewsaccess.com",
-   "brand": "Gospel News Access",
-   "kicker": "Music · In memoriam",
-   "headline": "Jesus Music pioneer Darrell Mansfield dies at 75",
-   "commons_file": "2015-365-318 On the Harp Rack (22637110699).jpg",
-   "focus_y": 0.5,
-   "web_done": true,
-   "done": true,
-   "credit": "cogdogblog, CC BY 2.0"
-  },
-  {
-   "out": "tools/probe/p-doja4-card.jpg",
-   "out_web": "tools/probe/p-doja4-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Music",
-   "headline": "Doja Cat drops a surprise 20-track mixtape",
-   "focus_y": 0.1,
-   "commons_file": "Doja Cat Scarlet Tour Austin 2024 (53333035306).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Clay Junell from austin, texas, CC BY-SA 2.0"
-  },
-  {
-   "out": "tools/probe/p-doja5-card.jpg",
-   "out_web": "tools/probe/p-doja5-web.jpg",
-   "pages": [],
-   "accent": "#FF2E88",
-   "bg": "#14101A",
-   "domain": "hollywoodnewsaccess.com",
-   "brand": "Hollywood News Access",
-   "kicker": "Celebrity · Music",
-   "headline": "Doja Cat drops a surprise 20-track mixtape",
-   "focus_y": 0.1,
-   "commons_search": "Doja Cat The O2 14 June 2024",
-   "commons_file": "DojaCatO2140624 (78 of 105) (53791714892) (cropped).jpg",
-   "web_done": true,
-   "done": true,
-   "credit": "Raph_PH, CC BY 2.0"
   }
  ]
 }
