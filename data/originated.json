@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-27",
+   "image": "img/jumanji-christmas-record-nw-photo-web.jpg",
+   "photo_author": "Photo: Harald Krichel, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, CC BY-SA 4.0",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘Jumanji: Open World’ Grabs a $25.8 Million Christmas Day Record, but ‘Avengers: Doomsday’ Still Owns the Weekend",
+   "dek": "Doomsday is falling about 66% and still heading for roughly $122 million. Jumanji beat a record that stood since 2009. Which one did you see?",
+   "url": "jumanji-open-world-christmas-day-record-avengers-doomsday-box-office-weekend.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/jumanji-christmas-record-nw-photo-card.jpg",
+   "revenue_angle": "Holiday box office; sponsor slot for theaters and ticketing"
+  },
+  {
    "section": "music",
    "date": "2026-12-17",
    "image": "img/goldsmith-live-aid-nw-photo-web.jpg",
