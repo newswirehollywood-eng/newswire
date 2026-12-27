@@ -2874,6 +2874,77 @@
    "web_done": true,
    "done": true,
    "credit": "Will Fisher from Richmond, VA, United States, CC BY-SA 2.0"
+  },
+  {
+   "out": "docs/img/jumanji-christmas-record-nw-photo-card.jpg",
+   "out_web": "docs/img/jumanji-christmas-record-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Film · Box office",
+   "headline": "‘Jumanji’ sets a Christmas Day record",
+   "commons_file": "Dwayne Johnson-1809.jpg",
+   "focus_y": 0.1
+  },
+  {
+   "out": "docs/img/jessica-simpson-christmas-hna-photo-card.jpg",
+   "out_web": "docs/img/jessica-simpson-christmas-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love & Family",
+   "headline": "Jessica Simpson and her ex reunite for Christmas",
+   "commons_file": "Cozy Christmas Fireplace with stockings.jpg",
+   "web_crop": [
+    0,
+    0.08,
+    1,
+    0.45
+   ],
+   "focus_y": 0.1
+  },
+  {
+   "out": "docs/img/pope-leo-holy-family-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-holy-family-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Family",
+   "headline": "Pope Leo: God is present in our homes",
+   "commons_file": "Pope Leo XIV Waving.jpg",
+   "crop": [
+    0.345,
+    0.46,
+    0.622,
+    0.92
+   ],
+   "web_crop": [
+    0.19,
+    0.42,
+    0.77,
+    0.86
+   ]
+  },
+  {
+   "out": "docs/img/yaounde-concert-crush-wnp-photo-card.jpg",
+   "out_web": "docs/img/yaounde-concert-crush-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Africa · Cameroon",
+   "headline": "Deadly crush at a concert in Cameroon",
+   "commons_file": "Poste Centrale Yaoundé - 9 janvier 2026.jpg",
+   "focus_x": 0.55,
+   "focus_y": 0.5,
+   "web_focus_y": 0.6
   }
  ]
 }
