@@ -2957,6 +2957,64 @@
    "web_done": true,
    "done": true,
    "credit": "Tchoumegni, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/disney-6-billion-nw-photo-card.jpg",
+   "out_web": "docs/img/disney-6-billion-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Film · Box office",
+   "headline": "Disney is first to $6 billion in 2026",
+   "commons_file": "Walt Disney Studios Alameda Entrance.jpg",
+   "focus_x": 0.6,
+   "focus_y": 0.5,
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/frank-ocean-song-hna-photo-card.jpg",
+   "out_web": "docs/img/frank-ocean-song-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · New song",
+   "headline": "Frank Ocean’s surprise Christmas song",
+   "commons_file": "Frank Ocean 2022 Blonded.jpg",
+   "focus_y": 0
+  },
+  {
+   "out": "docs/img/bauchi-christmas-gna-photo-card.jpg",
+   "out_web": "docs/img/bauchi-christmas-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Faith · Nigeria",
+   "headline": "21 women die at a Christmas gathering in Nigeria",
+   "commons_file": "Candles in church.jpg",
+   "focus_x": 0.55,
+   "focus_y": 0.4,
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/serbia-president-wnp-photo-card.jpg",
+   "out_web": "docs/img/serbia-president-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Europe · Serbia",
+   "headline": "Serbia votes for a president after Vucic",
+   "commons_file": "Beograd - Palata Srbija (45267245181).jpg",
+   "focus_x": 0.17,
+   "focus_y": 0.3,
+   "web_focus_y": 0.35
   }
  ]
 }
