@@ -3078,7 +3078,10 @@
    "min_size": [
     540,
     900
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Georges Biard, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/taize-lodz-gna-photo-card.jpg",
@@ -3125,13 +3128,14 @@
    ],
    "web_focus_y": 0.7,
    "web_done": true,
-   "done": false,
+   "done": true,
    "crop": [
     0.38,
     0.36,
     1,
     1
-   ]
+   ],
+   "credit": "Ad Meskens, CC BY-SA 3.0"
   }
  ]
 }
