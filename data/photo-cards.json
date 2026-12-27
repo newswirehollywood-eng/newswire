@@ -2801,6 +2801,70 @@
    "web_done": true,
    "done": true,
    "credit": "CatalpaSpirit, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/tel-aviv-clashes-wnp-photo-card.jpg",
+   "out_web": "docs/img/tel-aviv-clashes-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Middle East · Israel",
+   "headline": "123 treated after protest against Israel’s new leader",
+   "commons_file": "Gadi Eisenkot, December 2026.jpg",
+   "crop": [
+    0.08,
+    0.035,
+    0.92,
+    0.88
+   ],
+   "web_crop": [
+    0.08,
+    0.035,
+    0.92,
+    0.62
+   ],
+   "focus_y": 0.1
+  },
+  {
+   "out": "docs/img/zakk-wylde-anthem-hna-photo-card.jpg",
+   "out_web": "docs/img/zakk-wylde-anthem-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · Viral moment",
+   "headline": "Zakk Wylde answers anthem uproar with a thank-you",
+   "commons_file": "Zakk Sabbath (Zakk Wylde) - Markthalle Hamburg 2025 02.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    0.93
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.44
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/sheena-taylor-ai-gna-photo-card.jpg",
+   "out_web": "docs/img/sheena-taylor-ai-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Gospel music · AI",
+   "headline": "Sheena Taylor: God told me to use AI in gospel",
+   "commons_file": "Neumann U87 Condenser Microphone - Studio A, In Your Ear Studios.jpg",
+   "focus_y": 0.5
   }
  ]
 }
