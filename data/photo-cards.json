@@ -3052,7 +3052,10 @@
     1,
     0.395
    ],
-   "web_focus_y": 0.3
+   "web_focus_y": 0.3,
+   "web_done": true,
+   "done": true,
+   "credit": "Colleen Sturtevant, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/emma-watson-oxford-hna-photo-card.jpg",
@@ -3092,7 +3095,10 @@
     1,
     0.95
    ],
-   "web_focus_y": 0.6
+   "web_focus_y": 0.6,
+   "web_done": true,
+   "done": true,
+   "credit": "Damir Jelic, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/noreaster-dec28-wnp-photo-card.jpg",
@@ -3113,7 +3119,10 @@
     1,
     1
    ],
-   "web_focus_y": 0.7
+   "web_focus_y": 0.7,
+   "web_done": true,
+   "done": true,
+   "credit": "Ad Meskens, CC BY-SA 3.0"
   }
  ]
 }
