@@ -2971,7 +2971,10 @@
    "commons_file": "Walt Disney Studios Alameda Entrance.jpg",
    "focus_x": 0.6,
    "focus_y": 0.5,
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Coolcaesar, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/frank-ocean-song-hna-photo-card.jpg",
@@ -2984,7 +2987,10 @@
    "kicker": "Music · New song",
    "headline": "Frank Ocean’s surprise Christmas song",
    "commons_file": "Frank Ocean 2022 Blonded.jpg",
-   "focus_y": 0
+   "focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Andras Ladocsi, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/bauchi-christmas-gna-photo-card.jpg",
@@ -2999,7 +3005,10 @@
    "commons_file": "Candles in church.jpg",
    "focus_x": 0.55,
    "focus_y": 0.4,
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Maksym Kozlenko, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/serbia-president-wnp-photo-card.jpg",
@@ -3014,7 +3023,10 @@
    "commons_file": "Beograd - Palata Srbija (45267245181).jpg",
    "focus_x": 0.17,
    "focus_y": 0.3,
-   "web_focus_y": 0.35
+   "web_focus_y": 0.35,
+   "web_done": true,
+   "done": true,
+   "credit": "Fred Romero from Paris, France, CC BY 2.0"
   }
  ]
 }
