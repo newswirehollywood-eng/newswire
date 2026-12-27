@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://newswirehollywood.com/artificial-openai-movie-box-office-91166-per-theater-neon-amazon-dropped-andrew-garfield-sam-altman.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Amazon Let ‘Artificial’ Go. Now the OpenAI Movie Is Selling Out, With $91,166 a Theater for Neon</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://newswirehollywood.com/disney-first-studio-6-billion-global-box-office-2026-avengers-doomsday-toy-story-5.html</loc>
     <news:news>
       <news:publication>
