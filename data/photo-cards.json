@@ -2886,7 +2886,10 @@
    "kicker": "Film · Box office",
    "headline": "‘Jumanji’ sets a Christmas Day record",
    "commons_file": "Dwayne Johnson-1809.jpg",
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Harald Krichel, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/jessica-simpson-christmas-hna-photo-card.jpg",
@@ -2905,7 +2908,10 @@
     1,
     0.45
    ],
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Lindsey Turner, CC BY 2.0"
   },
   {
    "out": "docs/img/pope-leo-holy-family-gna-photo-card.jpg",
@@ -2929,7 +2935,10 @@
     0.42,
     0.77,
     0.86
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "INFOWeather1, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/yaounde-concert-crush-wnp-photo-card.jpg",
@@ -2944,7 +2953,10 @@
    "commons_file": "Poste Centrale Yaoundé - 9 janvier 2026.jpg",
    "focus_x": 0.55,
    "focus_y": 0.5,
-   "web_focus_y": 0.6
+   "web_focus_y": 0.6,
+   "web_done": true,
+   "done": true,
+   "credit": "Tchoumegni, CC BY-SA 4.0"
   }
  ]
 }
