@@ -2825,7 +2825,10 @@
     0.92,
     0.62
    ],
-   "focus_y": 0.1
+   "focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Government Press Office of Israel, Public domain"
   },
   {
    "out": "docs/img/zakk-wylde-anthem-hna-photo-card.jpg",
@@ -2851,7 +2854,10 @@
     0.44
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Frank Schwichtenberg, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/sheena-taylor-ai-gna-photo-card.jpg",
@@ -2864,7 +2870,10 @@
    "kicker": "Gospel music · AI",
    "headline": "Sheena Taylor: God told me to use AI in gospel",
    "commons_file": "Neumann U87 Condenser Microphone - Studio A, In Your Ear Studios.jpg",
-   "focus_y": 0.5
+   "focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Will Fisher from Richmond, VA, United States, CC BY-SA 2.0"
   }
  ]
 }
