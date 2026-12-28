@@ -3249,7 +3249,10 @@
    "kicker": "Music · Charts",
    "headline": "Bing Crosby is No. 1 for the first time since 1958",
    "commons_file": "Bing Crosby 1951.jpg",
-   "focus_y": 0
+   "focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "CBS Radio, Public domain"
   },
   {
    "out": "docs/img/livvy-dunne-engaged-hna-photo-card.jpg",
@@ -3269,7 +3272,9 @@
     0.85
    ],
    "focus_y": 0,
-   "web_done": true
+   "web_done": true,
+   "done": true,
+   "credit": "U.S. Navy photo by James Kimber, Public domain"
   },
   {
    "out": "docs/img/livvy-dunne-engaged-hna-photo-card.jpg",
@@ -3289,7 +3294,8 @@
     0.75
    ],
    "web_focus_y": 0,
-   "done": true
+   "done": true,
+   "web_done": true
   },
   {
    "out": "docs/img/vietnam-pope-invite-gna-photo-card.jpg",
@@ -3308,7 +3314,10 @@
     0.11,
     1,
     0.535
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Greenknight dv, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/hasina-turned-back-wnp-photo-card.jpg",
@@ -3328,7 +3337,10 @@
     1
    ],
    "focus_y": 0,
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "web_done": true,
+   "done": true,
+   "credit": "DelwarHossain, CC BY-SA 4.0"
   }
  ]
 }
