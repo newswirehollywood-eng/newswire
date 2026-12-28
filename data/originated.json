@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-28",
+   "image": "img/amc-christmas-record-nw-photo-web.jpg",
+   "photo_author": "Photo: Paul Sableman, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "AMC Just Had Its Richest Christmas Ever: Three Record Days, 6.2 Million Moviegoers and ‘a Lot of Popcorn’",
+   "dek": "Christmas Eve, Christmas Day and the day after all broke company revenue records. The one thing that is not a record may surprise you. Did your family go?",
+   "url": "amc-theatres-record-christmas-2026-6-million-moviegoers-doomsday-dune-jumanji-adam-aron.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/amc-christmas-record-nw-photo-card.jpg",
+   "revenue_angle": "Moviegoers in New Year's week; sponsor slot for theaters, snacks and family outings"
+  },
+  {
    "section": "music",
    "date": "2026-12-28",
    "image": "img/bing-crosby-no1-nw-photo-web.jpg",
