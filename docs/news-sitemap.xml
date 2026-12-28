@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://newswirehollywood.com/amc-theatres-record-christmas-2026-6-million-moviegoers-doomsday-dune-jumanji-adam-aron.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>AMC Just Had Its Richest Christmas Ever: Three Record Days, 6.2 Million Moviegoers and ‘a Lot of Popcorn’</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://newswirehollywood.com/artificial-openai-movie-box-office-91166-per-theater-neon-amazon-dropped-andrew-garfield-sam-altman.html</loc>
     <news:news>
       <news:publication>
