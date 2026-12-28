@@ -3136,6 +3136,95 @@
     1
    ],
    "credit": "Ad Meskens, CC BY-SA 3.0"
+  },
+  {
+   "out": "docs/img/kennedy-honors-nw-photo-card.jpg",
+   "out_web": "docs/img/kennedy-honors-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Music · TV",
+   "headline": "David Foster gets his Kennedy Center Honor",
+   "commons_file": "David Foster by Gage Skidmore 2.jpg",
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.62
+   ],
+   "web_focus_y": 0.2
+  },
+  {
+   "out": "docs/img/kit-harington-hna-photo-card.jpg",
+   "out_web": "docs/img/kit-harington-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "TV · Harry Potter",
+   "headline": "Kit Harington on the Rowling question",
+   "commons_file": "Kit harrington by sachyn mital.jpg",
+   "focus_x": 0.55,
+   "focus_y": 0,
+   "crop": [
+    0.3,
+    0,
+    0.83,
+    1
+   ],
+   "web_crop": [
+    0.12,
+    0,
+    0.95,
+    0.72
+   ],
+   "web_focus_y": 0.1
+  },
+  {
+   "out": "docs/img/mary-statue-france-gna-photo-card.jpg",
+   "out_web": "docs/img/mary-statue-france-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "France · File photo",
+   "headline": "Mary and Jesus statue defaced in France",
+   "commons_file": "France-000027N - Church of Saint-Séverint Statue (14710487285).jpg",
+   "focus_x": 0.6,
+   "focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.85
+   ],
+   "web_crop": [
+    0,
+    0.03,
+    1,
+    0.5
+   ],
+   "web_focus_y": 0.2
+  },
+  {
+   "out": "docs/img/hasina-border-wnp-photo-card.jpg",
+   "out_web": "docs/img/hasina-border-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Bangladesh · India",
+   "headline": "Hasina heads for the Bangladesh border",
+   "commons_file": "বেনাপোল সীমান্ত.jpg",
+   "focus_x": 0.45,
+   "focus_y": 0.5,
+   "web_focus_y": 0.6
   }
  ]
 }
