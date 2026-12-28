@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "music",
+   "date": "2026-12-27",
+   "image": "img/kennedy-honors-nw-photo-web.jpg",
+   "photo_author": "Photo: Gage Skidmore, CC BY-SA 3.0, via Wikimedia Commons",
+   "photo_licence": "Wikimedia Commons, CC BY-SA 3.0",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Kennedy Center Honors Leave Home for the First Time as David Foster, Barbara Mandrell and Paul Anka Get Their Night on CBS",
+   "dek": "Garth and Trisha sang Barbara Mandrell’s 1981 No. 1 back to her, 29 years after she walked away. Whose tribute got you?",
+   "url": "kennedy-center-honors-2026-cbs-david-foster-barbara-mandrell-paul-anka-capital-one-arena.html",
+   "tag": "Music",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/kennedy-honors-nw-photo-card.jpg",
+   "revenue_angle": "Classic pop and country fans; sponsor slot for streaming, vinyl and live music"
+  },
+  {
    "section": "film",
    "date": "2026-12-27",
    "image": "img/artificial-openai-nw-photo-web.jpg",
