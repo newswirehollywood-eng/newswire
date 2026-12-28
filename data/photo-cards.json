@@ -3341,6 +3341,67 @@
    "web_done": true,
    "done": true,
    "credit": "DelwarHossain, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/amc-christmas-record-nw-photo-card.jpg",
+   "out_web": "docs/img/amc-christmas-record-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Film · Theaters",
+   "headline": "AMC has its richest Christmas ever",
+   "commons_file": "AMC Theaters (12686355595).jpg",
+   "focus_x": 0.42
+  },
+  {
+   "out": "docs/img/mariah-carey-49-hna-photo-card.jpg",
+   "out_web": "docs/img/mariah-carey-49-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · Record",
+   "headline": "Mariah is No. 1 as holiday songs take the top 49",
+   "commons_file": "Mariah Carey at the Library of Congress in 2023.jpg",
+   "focus_x": 0,
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/cuba-bishops-peace-gna-photo-card.jpg",
+   "out_web": "docs/img/cuba-bishops-peace-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Cuba · Church",
+   "headline": "Cuba’s bishops: ‘No more bloodshed’",
+   "commons_file": "El cobre nov2016 18.jpg",
+   "focus_x": 0.47,
+   "web_crop": [
+    0,
+    0.12,
+    1,
+    0.87
+   ]
+  },
+  {
+   "out": "docs/img/us-strikes-cuba-wnp-photo-card.jpg",
+   "out_web": "docs/img/us-strikes-cuba-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Cuba · United States",
+   "headline": "U.S. bombs Havana shipyard; Cuba cuts all ties",
+   "commons_file": "Cranes in Havana Bay (42205125872).jpg",
+   "focus_x": 0.6,
+   "web_focus_y": 0.6
   }
  ]
 }
