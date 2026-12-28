@@ -3237,6 +3237,98 @@
    "web_done": true,
    "done": true,
    "credit": "Prince ovy, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/bing-crosby-no1-nw-photo-card.jpg",
+   "out_web": "docs/img/bing-crosby-no1-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Music · Charts",
+   "headline": "Bing Crosby is No. 1 for the first time since 1958",
+   "commons_file": "Bing Crosby 1951.jpg",
+   "focus_y": 0
+  },
+  {
+   "out": "docs/img/livvy-dunne-engaged-hna-photo-card.jpg",
+   "out_web": "docs/img/livvy-dunne-engaged-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love · Engaged",
+   "headline": "Livvy Dunne and Paul Skenes are engaged",
+   "commons_file": "USO Brings Paul Skenes, Olivia Dunne to CFAY (10048500).jpg",
+   "crop": [
+    0.27,
+    0,
+    0.79,
+    0.85
+   ],
+   "focus_y": 0,
+   "web_done": true
+  },
+  {
+   "out": "docs/img/livvy-dunne-engaged-hna-photo-card.jpg",
+   "out_web": "docs/img/livvy-dunne-engaged-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "",
+   "headline": "",
+   "commons_file": "USO Brings Paul Skenes, Olivia Dunne to CFAY (10048510).jpg",
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.75
+   ],
+   "web_focus_y": 0,
+   "done": true
+  },
+  {
+   "out": "docs/img/vietnam-pope-invite-gna-photo-card.jpg",
+   "out_web": "docs/img/vietnam-pope-invite-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Vietnam · Church",
+   "headline": "Vietnam invites Pope Leo as online worship rules tighten",
+   "commons_file": "St Joseph Cathedral, Hanoi 2023.jpg",
+   "focus_y": 0.2,
+   "web_crop": [
+    0,
+    0.11,
+    1,
+    0.535
+   ]
+  },
+  {
+   "out": "docs/img/hasina-turned-back-wnp-photo-card.jpg",
+   "out_web": "docs/img/hasina-turned-back-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Bangladesh · India",
+   "headline": "Hasina turned back at the Bangladesh border",
+   "commons_file": "Sheikh Hasina Gopalganj in 2023.jpg",
+   "crop": [
+    0.22,
+    0,
+    0.76,
+    1
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0.2
   }
  ]
 }
