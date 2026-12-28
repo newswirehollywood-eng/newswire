@@ -3353,7 +3353,10 @@
    "kicker": "Film · Theaters",
    "headline": "AMC has its richest Christmas ever",
    "commons_file": "AMC Theaters (12686355595).jpg",
-   "focus_x": 0.42
+   "focus_x": 0.42,
+   "web_done": true,
+   "done": true,
+   "credit": "Paul Sableman, CC BY 2.0"
   },
   {
    "out": "docs/img/mariah-carey-49-hna-photo-card.jpg",
@@ -3368,7 +3371,10 @@
    "commons_file": "Mariah Carey at the Library of Congress in 2023.jpg",
    "focus_x": 0,
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Shawn Miller, Public domain"
   },
   {
    "out": "docs/img/cuba-bishops-peace-gna-photo-card.jpg",
@@ -3387,7 +3393,10 @@
     0.12,
     1,
     0.87
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Z thomas, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/us-strikes-cuba-wnp-photo-card.jpg",
@@ -3401,7 +3410,10 @@
    "headline": "U.S. bombs Havana shipyard; Cuba cuts all ties",
    "commons_file": "Cranes in Havana Bay (42205125872).jpg",
    "focus_x": 0.6,
-   "web_focus_y": 0.6
+   "web_focus_y": 0.6,
+   "web_done": true,
+   "done": true,
+   "credit": "kuhnmi, CC BY 2.0"
   }
  ]
 }
