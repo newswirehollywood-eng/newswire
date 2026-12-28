@@ -3155,7 +3155,10 @@
     1,
     0.62
    ],
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "web_done": true,
+   "done": true,
+   "credit": "Gage Skidmore, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/kit-harington-hna-photo-card.jpg",
@@ -3182,7 +3185,10 @@
     0.95,
     0.72
    ],
-   "web_focus_y": 0.1
+   "web_focus_y": 0.1,
+   "web_done": true,
+   "done": true,
+   "credit": "Sachyn, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/mary-statue-france-gna-photo-card.jpg",
@@ -3209,7 +3215,10 @@
     1,
     0.5
    ],
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "web_done": true,
+   "done": true,
+   "credit": "Dennis G. Jarvis, CC BY-SA 2.0"
   },
   {
    "out": "docs/img/hasina-border-wnp-photo-card.jpg",
@@ -3224,7 +3233,10 @@
    "commons_file": "বেনাপোল সীমান্ত.jpg",
    "focus_x": 0.45,
    "focus_y": 0.5,
-   "web_focus_y": 0.6
+   "web_focus_y": 0.6,
+   "web_done": true,
+   "done": true,
+   "credit": "Prince ovy, CC BY-SA 4.0"
   }
  ]
 }
