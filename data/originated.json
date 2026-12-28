@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2026-12-28",
+   "image": "img/harry-potter-hbo-record-nw-photo-web.jpg",
+   "photo_author": "Photo: Rob Young, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘Harry Potter’ Pulls 46.8 Million Viewers in Three Days, Smashing HBO’s Premiere Record by 18 Million",
+   "dek": "The old champ was ‘House of the Dragon,’ and it was not close. But the critics are less spellbound than the crowd. Are you in for the whole season?",
+   "url": "harry-potter-hbo-series-premiere-record-46-8-million-viewers-three-days-house-of-the-dragon.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/harry-potter-hbo-record-nw-photo-card.jpg",
+   "revenue_angle": "Harry Potter fans; affiliate slot for the books and box sets, sponsor slot for TV and streaming brands"
+  },
+  {
    "section": "film",
    "date": "2026-12-28",
    "image": "img/amc-christmas-record-nw-photo-web.jpg",
