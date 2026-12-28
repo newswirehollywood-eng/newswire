@@ -3427,7 +3427,10 @@
    "headline": "‘Harry Potter’ breaks HBO’s record: 46.8 million",
    "commons_file": "Hogwarts Castle (7119191451).jpg",
    "focus_x": 0.5,
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Rob Young from United Kingdom, CC BY 2.0"
   },
   {
    "out": "docs/img/zac-brown-split-hna-photo-card.jpg",
@@ -3454,7 +3457,10 @@
     1,
     0.79
    ],
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Sgt. 1st Class Brittany Primavera, Public domain"
   },
   {
    "out": "docs/img/sikh-temple-prayer-gna-photo-card.jpg",
@@ -3468,7 +3474,10 @@
    "headline": "One dead, five hurt at a Sikh temple",
    "commons_file": "Candles Prague.jpg",
    "focus_x": 0.5,
-   "web_focus_y": 0.6
+   "web_focus_y": 0.6,
+   "web_done": true,
+   "done": true,
+   "credit": "David Sedlecký, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/noreaster-deaths-wnp-photo-card.jpg",
@@ -3488,7 +3497,10 @@
     1,
     0.84
    ],
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "web_done": true,
+   "done": true,
+   "credit": "Master Sgt. Sean Brennan, Public domain"
   }
  ]
 }
