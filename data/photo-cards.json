@@ -3619,7 +3619,10 @@
     1,
     0.96
    ],
-   "web_focus_y": 0.4
+   "web_focus_y": 0.4,
+   "web_done": true,
+   "done": true,
+   "credit": "Tyvic, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/the-wire-reunion-hna-photo-card.jpg",
@@ -3645,7 +3648,10 @@
     1,
     0.845
    ],
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Everwest, CC BY 4.0"
   },
   {
    "out": "docs/img/mozambique-chapel-gna-photo-card.jpg",
@@ -3665,7 +3671,10 @@
     1,
     0.71
    ],
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Themisterpaps, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/uk-un-cuba-wnp-photo-card.jpg",
@@ -3685,7 +3694,10 @@
     1,
     0.7
    ],
-   "web_focus_y": 0.3
+   "web_focus_y": 0.3,
+   "web_done": true,
+   "done": true,
+   "credit": "Jdforrester, CC BY 4.0"
   }
  ]
 }
