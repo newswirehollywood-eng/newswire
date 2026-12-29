@@ -3597,7 +3597,8 @@
    "focus_x": 0.5,
    "web_focus_y": 0,
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Kremlin.ru, CC BY 4.0"
   }
  ]
 }
