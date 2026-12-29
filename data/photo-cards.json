@@ -3698,6 +3698,104 @@
    "web_done": true,
    "done": true,
    "credit": "Jdforrester, CC BY 4.0"
+  },
+  {
+   "out": "docs/img/ye-hurricane-nw-photo-card.jpg",
+   "out_web": "docs/img/ye-hurricane-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Music · Court",
+   "headline": "Ye must pay $438,558 over a sample he cut",
+   "commons_file": "Kim Kardashian and Kanye West at the Met Gala in 2019.png",
+   "crop": [
+    0.43,
+    0,
+    0.88,
+    1
+   ],
+   "web_crop": [
+    0.42,
+    0,
+    0.88,
+    1
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/francesca-eastwood-hna-photo-card.jpg",
+   "out_web": "docs/img/francesca-eastwood-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Clint Eastwood · Family",
+   "headline": "Daughter shares her last photo of Clint",
+   "commons_file": "Clint Eastwood visits MCB Camp Pendleton (1).jpg",
+   "crop": [
+    0.44,
+    0.17,
+    0.72,
+    0.72
+   ],
+   "web_crop": [
+    0.38,
+    0.17,
+    0.74,
+    0.7
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/pope-puppy-max-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-puppy-max-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "File photo: a chow chow",
+   "headline": "Pope Leo’s household has a puppy named Max",
+   "commons_file": "Puppy Chow Chow (차우차우).jpg",
+   "crop": [
+    0,
+    0,
+    0.66,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.94
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/us-alone-un-wnp-photo-card.jpg",
+   "out_web": "docs/img/us-alone-un-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Cuba · United Nations",
+   "headline": "Top allies break with U.S. at U.N. over Cuba",
+   "commons_file": "Official Portrait of UN Ambassador Mike Waltz.jpg",
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.75
+   ],
+   "web_focus_y": 0
   }
  ]
 }
