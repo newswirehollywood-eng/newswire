@@ -3501,6 +3501,92 @@
    "web_done": true,
    "done": true,
    "credit": "Master Sgt. Sean Brennan, Public domain"
+  },
+  {
+   "out": "docs/img/neon-deutchman-exit-nw-photo-card.jpg",
+   "out_web": "docs/img/neon-deutchman-exit-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Film · Executive exit",
+   "headline": "Neon’s ‘Parasite’ and ‘Anora’ dealmaker is out",
+   "commons_file": "2026 Cannes Film Festival 01.jpg",
+   "focus_x": 0.92,
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.8
+   ],
+   "web_focus_y": 0.3
+  },
+  {
+   "out": "docs/img/hadid-cooper-hats-hna-photo-card.jpg",
+   "out_web": "docs/img/hadid-cooper-hats-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love · Cashmere",
+   "headline": "Gigi Hadid makes hats for Bradley’s cheesesteaks",
+   "commons_file": "Bradley Cooper Is This Thing On-38.jpg",
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0.015,
+    1,
+    0.44
+   ],
+   "web_focus_y": 0.3
+  },
+  {
+   "out": "docs/img/soho-baby-jesus-gna-photo-card.jpg",
+   "out_web": "docs/img/soho-baby-jesus-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "New York · Church",
+   "headline": "Baby Jesus stolen from a manger on Christmas",
+   "commons_file": "Anthony of Padua RCC cloudy jeh.jpg",
+   "crop": [
+    0.42,
+    0,
+    1,
+    1
+   ],
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.62
+   ],
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/putin-finland-apology-wnp-photo-card.jpg",
+   "out_web": "docs/img/putin-finland-apology-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Russia · Finland",
+   "headline": "Putin says sorry to Finland for stray missile",
+   "commons_file": "Vladimir Putin (2025-12-02).jpg",
+   "crop": [
+    0.2,
+    0,
+    0.75,
+    1
+   ],
+   "focus_x": 0.5,
+   "web_focus_y": 0
   }
  ]
 }
