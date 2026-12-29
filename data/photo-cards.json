@@ -3599,6 +3599,93 @@
    "web_done": true,
    "done": true,
    "credit": "Kremlin.ru, CC BY 4.0"
+  },
+  {
+   "out": "docs/img/demon-slayer-ai-nw-photo-card.jpg",
+   "out_web": "docs/img/demon-slayer-ai-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "AI · Copyright",
+   "headline": "Sony pulls AI ‘Demon Slayer’ film seen 17M times",
+   "commons_file": "Sony-hq-2019.jpg",
+   "focus_x": 0.62,
+   "focus_y": 0.3,
+   "web_crop": [
+    0,
+    0.04,
+    1,
+    0.96
+   ],
+   "web_focus_y": 0.4
+  },
+  {
+   "out": "docs/img/the-wire-reunion-hna-photo-card.jpg",
+   "out_web": "docs/img/the-wire-reunion-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "TV · The Wire",
+   "headline": "Police called on ‘The Wire’ stars’ reunion shoot",
+   "commons_file": "2025 01 24 Sundance Film Festival-19 Full.jpg",
+   "crop": [
+    0.475,
+    0.03,
+    0.835,
+    0.705
+   ],
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.845
+   ],
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/mozambique-chapel-gna-photo-card.jpg",
+   "out_web": "docs/img/mozambique-chapel-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Mozambique · Pray",
+   "headline": "At least 34 killed after attack on a chapel",
+   "commons_file": "Cathedral of Our Lady of Fátima.jpg",
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0.15,
+    1,
+    0.71
+   ],
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/uk-un-cuba-wnp-photo-card.jpg",
+   "out_web": "docs/img/uk-un-cuba-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Cuba · United Nations",
+   "headline": "Britain ‘can’t support’ U.S. strike on Cuba",
+   "commons_file": "United Nations Headquarters - Security Council chamber, straight-on view.jpg",
+   "focus_y": 0,
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.7
+   ],
+   "web_focus_y": 0.3
   }
  ]
 }
