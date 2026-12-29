@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2026-12-29",
+   "image": "img/emily-france-nw-photo-web.jpg",
+   "photo_author": "Photo: Colleen Sturtevant, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "France Just Sent ‘Emily in Paris’ a Thank-You Note, and It Came With a Number: €36 Million",
+   "dek": "That covers only two of the show’s six seasons. Now the finale is No. 1 on Netflix, even as its opening numbers keep shrinking. Did Paris get the better deal?",
+   "url": "emily-in-paris-france-36-million-euros-production-spending-final-season-netflix-number-one-12-7-million-views.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/emily-france-nw-photo-card.jpg",
+   "revenue_angle": "Film-friendly cities, film commissions and Paris travel sellers; sponsor slot on the Television section"
+  },
+  {
    "section": "music",
    "date": "2026-12-29",
    "image": "img/ye-hurricane-nw-photo-web.jpg",
