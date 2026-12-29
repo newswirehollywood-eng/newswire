@@ -3586,7 +3586,7 @@
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
    "kicker": "Russia · Finland",
-   "headline": "Putin says sorry to Finland for stray missile",
+   "headline": "Finland: Putin apologized for stray missile",
    "commons_file": "Vladimir Putin (2025-12-02).jpg",
    "crop": [
     0.2,
@@ -3597,8 +3597,7 @@
    "focus_x": 0.5,
    "web_focus_y": 0,
    "web_done": true,
-   "done": true,
-   "credit": "Kremlin.ru, CC BY 4.0"
+   "done": false
   }
  ]
 }
