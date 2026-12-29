@@ -3520,7 +3520,10 @@
     1,
     0.8
    ],
-   "web_focus_y": 0.3
+   "web_focus_y": 0.3,
+   "web_done": true,
+   "done": true,
+   "credit": "Abxbay, CC0"
   },
   {
    "out": "docs/img/hadid-cooper-hats-hna-photo-card.jpg",
@@ -3540,7 +3543,10 @@
     1,
     0.44
    ],
-   "web_focus_y": 0.3
+   "web_focus_y": 0.3,
+   "web_done": true,
+   "done": true,
+   "credit": "Bryan Berlin, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/soho-baby-jesus-gna-photo-card.jpg",
@@ -3566,7 +3572,10 @@
     1,
     0.62
    ],
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Jim.henderson, CC0"
   },
   {
    "out": "docs/img/putin-finland-apology-wnp-photo-card.jpg",
@@ -3586,7 +3595,10 @@
     1
    ],
    "focus_x": 0.5,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Kremlin.ru, CC BY 4.0"
   }
  ]
 }
