@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-28",
+   "image": "img/neon-deutchman-exit-nw-photo-web.jpg",
+   "photo_author": "Photo: Abxbay, CC0, via Wikimedia Commons",
+   "photo_licence": "CC0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "The Dealmaker Behind Neon’s ‘Parasite’ and ‘Anora’ Is Walking Away After Nearly 10 Years",
+   "dek": "Jeff Deutchman helped turn a tiny startup into a two-time Best Picture winner. He leaves in days, with new owners’ money in the building. Can Neon keep its touch?",
+   "url": "jeff-deutchman-leaving-neon-president-parasite-anora-after-nearly-ten-years.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/neon-deutchman-exit-nw-photo-card.jpg",
+   "revenue_angle": "Indie filmmakers and producers heading to Sundance; sponsor slot for film-services brands"
+  },
+  {
    "section": "television",
    "date": "2026-12-28",
    "image": "img/harry-potter-hbo-record-nw-photo-web.jpg",
