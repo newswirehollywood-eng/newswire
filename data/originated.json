@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "music",
+   "date": "2026-12-29",
+   "image": "img/ye-hurricane-nw-photo-web.jpg",
+   "photo_author": "Photo: Cosmopolitan UK, CC BY 3.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 3.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Ye Cut the Sample From ‘Hurricane.’ He Still Has to Pay $438,558 for Playing It Once at a Stadium",
+   "dek": "The clip never made the ‘Donda’ album, but fans heard it at a 2021 listening party. Now a judge has made the bill official. Fair, or too much?",
+   "url": "ye-kanye-west-hurricane-sample-final-judgment-438558-donda-listening-party-artist-revenue-advocates.html",
+   "tag": "Music",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/ye-hurricane-nw-photo-card.jpg",
+   "revenue_angle": "Music producers and beat makers; sponsor slot for sample-clearance and royalty services"
+  },
+  {
    "section": "ai-tech",
    "date": "2026-12-29",
    "image": "img/demon-slayer-ai-nw-photo-web.jpg",
