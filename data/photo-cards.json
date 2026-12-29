@@ -3808,6 +3808,110 @@
    "web_done": true,
    "done": true,
    "credit": "Unknown authorUnknown author, Public domain"
+  },
+  {
+   "out": "docs/img/emily-france-nw-photo-card.jpg",
+   "out_web": "docs/img/emily-france-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Television · Money",
+   "headline": "France thanks ‘Emily in Paris’ for €36 million",
+   "commons_file": "Lily Collins Emily in Paris-2.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    0.94
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.5
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/keuning-heart-hna-photo-card.jpg",
+   "out_web": "docs/img/keuning-heart-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Dave Keuning · Health",
+   "headline": "Killers guitarist needs heart surgery after stroke",
+   "commons_file": "Dave Keuning @ Park Live.JPG",
+   "crop": [
+    0.12,
+    0.06,
+    0.68,
+    0.585
+   ],
+   "web_crop": [
+    0,
+    0.07,
+    1,
+    0.55
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/journey-peace-gna-photo-card.jpg",
+   "out_web": "docs/img/journey-peace-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Jonathan Cain · Journey",
+   "headline": "Journey’s feuding stars say they’ve made peace",
+   "commons_file": "Jonathan Cain (10728).jpg",
+   "crop": [
+    0.08,
+    0,
+    0.9,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.72
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/truth-social-ruling-wnp-photo-card.jpg",
+   "out_web": "docs/img/truth-social-ruling-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "Trump · Truth Social",
+   "headline": "Judge: selling early Trump posts is likely unconstitutional",
+   "commons_file": "President Donald J. Trump delivers remarks at the Reagan National Defense Forum (55697853263).jpg",
+   "crop": [
+    0.06,
+    0,
+    0.6,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
   }
  ]
 }
