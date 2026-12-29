@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "ai-tech",
+   "date": "2026-12-29",
+   "image": "img/demon-slayer-ai-nw-photo-web.jpg",
+   "photo_author": "Photo: Tyvic, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "A Fan Made a 103-Minute ‘Demon Slayer’ Movie With AI in Five Days. After About 17 Million Views, Sony Pulled It Down",
+   "dek": "One person, 1,519 AI clips and no studio. The creator says the characters “aren’t mine” and calls it an “expensive lesson.” Fan art, or theft?",
+   "url": "demon-slayer-ai-fan-movie-sony-takedown-103-minutes-17-million-views-ezjie.html",
+   "tag": "AI & Big Tech",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/demon-slayer-ai-nw-photo-card.jpg",
+   "revenue_angle": "AI video creators and entertainment lawyers; sponsor slot for copyright and creator-tool brands"
+  },
+  {
    "section": "film",
    "date": "2026-12-28",
    "image": "img/neon-deutchman-exit-nw-photo-web.jpg",
