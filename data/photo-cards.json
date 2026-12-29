@@ -3723,7 +3723,10 @@
     1
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Cosmopolitan UK, CC BY 3.0"
   },
   {
    "out": "docs/img/francesca-eastwood-hna-photo-card.jpg",
@@ -3749,7 +3752,10 @@
     0.7
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Lance Cpl. Melissa I. Ugalde, Public domain"
   },
   {
    "out": "docs/img/pope-puppy-max-gna-photo-card.jpg",
@@ -3775,7 +3781,10 @@
     0.94
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Seongbin Im, CC BY-SA 2.0"
   },
   {
    "out": "docs/img/us-alone-un-wnp-photo-card.jpg",
@@ -3795,7 +3804,10 @@
     1,
     0.75
    ],
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Unknown authorUnknown author, Public domain"
   }
  ]
 }
