@@ -4051,15 +4051,9 @@
     1,
     0.875
    ],
-   "web_crop": [
-    0,
-    0.06,
-    1,
-    0.505
-   ],
    "focus_y": 0,
    "web_focus_y": 0,
-   "web_done": true,
+   "web_done": false,
    "done": true,
    "credit": "Elyot Boudart, CC BY-SA 4.0"
   },
@@ -4096,18 +4090,21 @@
    "brand": "Gospel News Access",
    "kicker": "Pope Leo · Cuba",
    "headline": "Pope: Cuba’s people must come first",
-   "commons_file": "Papa LEONE XIV CANNETI.jpg",
+   "commons_file": "Paavst Leo XIV audients 25.03.2026 (cropped).jpg",
    "crop": [
     0,
     0.03,
     1,
-    0.94
+    0.965
    ],
    "focus_y": 0,
    "web_focus_y": 0,
-   "web_done": true,
-   "done": true,
-   "credit": "Beno49, CC0"
+   "web_done": false,
+   "done": false,
+   "min_size": [
+    500,
+    650
+   ]
   },
   {
    "out": "docs/img/pow-swap-new-year-wnp-photo-card.jpg",
