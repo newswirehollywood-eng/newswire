@@ -4264,7 +4264,10 @@
    "headline": "Margot Robbie leads ‘Pirates 6.’ Depp is still in talks",
    "commons_file": "Margot Robbie at the Paris premiere of \"Wuthering Heights\".jpg",
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Ondine Goat, CC0"
   },
   {
    "out": "docs/img/lisa-rinna-amelia-engaged-hna-photo-card.jpg",
@@ -4278,7 +4281,10 @@
    "headline": "Lisa Rinna’s daughter Amelia Gray is engaged",
    "commons_file": "Lisa Rinna at WWD Style Awards 2026.jpg",
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Kevin Paul, CC BY 4.0"
   },
   {
    "out": "docs/img/lyon-church-fire-gna-photo-card.jpg",
@@ -4304,7 +4310,10 @@
     0,
     1,
     0.75
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Romainbehar, CC0"
   },
   {
    "out": "docs/img/rose-parade-postponed-wnp-photo-card.jpg",
@@ -4330,7 +4339,10 @@
     0.31,
     1,
     0.8725
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Murphpics, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/snap-settlement-wnp-photo-card.jpg",
@@ -4356,7 +4368,10 @@
     0.17,
     1,
     0.923
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Santeri Viinamäki, CC BY-SA 4.0"
   }
  ]
 }
