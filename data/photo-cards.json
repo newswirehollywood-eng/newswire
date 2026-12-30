@@ -3937,9 +3937,9 @@
    "headline": "Thief steals code for two Gemini AI models",
    "commons_file": "Google Headquarters Google Logo (52640780843).jpg",
    "crop": [
-    0.14,
+    0.18,
     0,
-    1,
+    0.66,
     1
    ],
    "web_crop": [
@@ -3951,8 +3951,7 @@
    "focus_y": 0,
    "web_focus_y": 0,
    "web_done": true,
-   "done": true,
-   "credit": "Anthony Quintano from Mount Laurel, United States, CC BY 2.0"
+   "done": false
   },
   {
    "out": "docs/img/chevy-chase-hna-photo-card.jpg",
@@ -3971,15 +3970,8 @@
     1,
     0.97
    ],
-   "web_crop": [
-    0,
-    0,
-    1,
-    0.46
-   ],
    "focus_y": 0,
-   "web_focus_y": 0,
-   "web_done": true,
+   "web_done": false,
    "done": true,
    "credit": "David Shankbone, CC BY 3.0"
   },
@@ -3992,7 +3984,7 @@
    "domain": "gospelnewsaccess.com",
    "brand": "Gospel News Access",
    "kicker": "Philomena Lee · 1933–2026",
-   "headline": "She searched 50 years for her son. She was 93",
+   "headline": "Mother who searched 50 years for her son dies at 93",
    "commons_file": "Votive candles in Lourdes at night.jpg",
    "crop": [
     0.2,
@@ -4009,8 +4001,7 @@
    "focus_y": 0,
    "web_focus_y": 0,
    "web_done": true,
-   "done": true,
-   "credit": "Padro Pablo, CC BY-SA 2.0"
+   "done": false
   },
   {
    "out": "docs/img/kyiv-new-year-wnp-photo-card.jpg",
