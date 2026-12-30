@@ -4251,6 +4251,112 @@
    "web_done": true,
    "done": true,
    "credit": "1-184 Infantry Regiment, California National Guard, Public domain"
+  },
+  {
+   "out": "docs/img/margot-robbie-pirates-nw-photo-card.jpg",
+   "out_web": "docs/img/margot-robbie-pirates-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Margot Robbie · File photo",
+   "headline": "Margot Robbie leads ‘Pirates 6.’ Depp is still in talks",
+   "commons_file": "Margot Robbie at the Paris premiere of \"Wuthering Heights\".jpg",
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/lisa-rinna-amelia-engaged-hna-photo-card.jpg",
+   "out_web": "docs/img/lisa-rinna-amelia-engaged-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Proud mom Lisa Rinna",
+   "headline": "Lisa Rinna’s daughter Amelia Gray is engaged",
+   "commons_file": "Lisa Rinna at WWD Style Awards 2026.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/lyon-church-fire-gna-photo-card.jpg",
+   "out_web": "docs/img/lyon-church-fire-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "File photo · Lyon, France",
+   "headline": "Two men sought after fire damages Lyon church",
+   "commons_file": "Église Notre-Dame de Bellecombe - Façade côté nord-ouest.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.2,
+    0,
+    0.8,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.75
+   ]
+  },
+  {
+   "out": "docs/img/rose-parade-postponed-wnp-photo-card.jpg",
+   "out_web": "docs/img/rose-parade-postponed-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · 2023 Rose Parade",
+   "headline": "Storm pushes Rose Parade to Saturday, a first",
+   "commons_file": "2023 Rose Parade Wizard of Oz.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.12,
+    0,
+    0.92,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.31,
+    1,
+    0.8725
+   ]
+  },
+  {
+   "out": "docs/img/snap-settlement-wnp-photo-card.jpg",
+   "out_web": "docs/img/snap-settlement-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · Snapchat on a phone",
+   "headline": "Snap to pay $350 million over teen safety",
+   "commons_file": "Snap on smartphone 201804010.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.15,
+    0.0,
+    0.75,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.17,
+    1,
+    0.923
+   ]
   }
  ]
 }
