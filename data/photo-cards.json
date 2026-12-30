@@ -3924,6 +3924,110 @@
    "web_done": true,
    "done": true,
    "credit": "The White House, Public domain"
+  },
+  {
+   "out": "docs/img/google-gemini-theft-nw-photo-card.jpg",
+   "out_web": "docs/img/google-gemini-theft-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Google · AI Security",
+   "headline": "Thief steals code for two Gemini AI models",
+   "commons_file": "Google Headquarters Google Logo (52640780843).jpg",
+   "crop": [
+    0.14,
+    0,
+    1,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.94
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/chevy-chase-hna-photo-card.jpg",
+   "out_web": "docs/img/chevy-chase-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Chevy Chase · Health",
+   "headline": "‘On the mend still’: Chevy Chase skips big show",
+   "commons_file": "Chevy Chase at the 2008 Tribeca Film Festival.JPG",
+   "crop": [
+    0,
+    0,
+    1,
+    0.97
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.46
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/philomena-lee-gna-photo-card.jpg",
+   "out_web": "docs/img/philomena-lee-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Philomena Lee · 1933–2026",
+   "headline": "She searched 50 years for her son. She was 93",
+   "commons_file": "Votive candles in Lourdes at night.jpg",
+   "crop": [
+    0.2,
+    0,
+    0.72,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.85
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/kyiv-new-year-wnp-photo-card.jpg",
+   "out_web": "docs/img/kyiv-new-year-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · Kyiv, 2025",
+   "headline": "Missiles hit Kyiv hours before New Year truce",
+   "commons_file": "Government Building in Kyiv after Russian attack, 2025-09-07 (20).jpg",
+   "crop": [
+    0.12,
+    0,
+    0.65,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.86
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
   }
  ]
 }
