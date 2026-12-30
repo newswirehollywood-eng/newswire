@@ -3949,7 +3949,10 @@
     0.94
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Anthony Quintano from Mount Laurel, United States, CC BY 2.0"
   },
   {
    "out": "docs/img/chevy-chase-hna-photo-card.jpg",
@@ -3975,7 +3978,10 @@
     0.46
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "David Shankbone, CC BY 3.0"
   },
   {
    "out": "docs/img/philomena-lee-gna-photo-card.jpg",
@@ -4001,7 +4007,10 @@
     0.85
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Padro Pablo, CC BY-SA 2.0"
   },
   {
    "out": "docs/img/kyiv-new-year-wnp-photo-card.jpg",
@@ -4027,7 +4036,10 @@
     0.86
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Government of Ukraine, CC BY 4.0"
   }
  ]
 }
