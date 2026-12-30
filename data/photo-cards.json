@@ -4058,7 +4058,10 @@
     0.505
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Elyot Boudart, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/janet-mcteer-hna-photo-card.jpg",
@@ -4078,7 +4081,10 @@
     0.86
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Siebbi, CC BY-SA 3.0"
   },
   {
    "out": "docs/img/pope-leo-cuba-talks-gna-photo-card.jpg",
@@ -4098,7 +4104,10 @@
     0.94
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Beno49, CC0"
   },
   {
    "out": "docs/img/pow-swap-new-year-wnp-photo-card.jpg",
@@ -4124,7 +4133,10 @@
     0.93
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "President Of Ukraine from Україна, CC0"
   }
  ]
 }
