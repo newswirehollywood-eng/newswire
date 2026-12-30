@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "ai-tech",
+   "date": "2026-12-30",
+   "image": "img/google-gemini-theft-nw-photo-web.jpg",
+   "photo_author": "Photo: Anthony Quintano, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Someone Broke Into Google Over Christmas and Stole the Code for Two Gemini AI Models",
+   "dek": "The thief got in with help from an employee credential, and Google still hasn’t said exactly what walked out the door. How safe is the AI you use every day?",
+   "url": "google-gemini-4-hydrogen-carbon-code-stolen-christmas-hack-employee-credential-december-2026.html",
+   "tag": "AI & Big Tech",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/google-gemini-theft-nw-photo-card.jpg",
+   "revenue_angle": "Cybersecurity and password-manager brands; sponsor slot for the AI & Big Tech section"
+  },
+  {
    "section": "television",
    "date": "2026-12-29",
    "image": "img/emily-france-nw-photo-web.jpg",
