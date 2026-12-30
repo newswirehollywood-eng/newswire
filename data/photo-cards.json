@@ -4033,6 +4033,98 @@
    "web_done": true,
    "done": true,
    "credit": "Government of Ukraine, CC BY 4.0"
+  },
+  {
+   "out": "docs/img/dune-three-china-nw-photo-card.jpg",
+   "out_web": "docs/img/dune-three-china-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Dune: Part Three · China",
+   "headline": "‘Dune 3’ cleared for China after Dalai Lama row",
+   "commons_file": "Timothée Chalamet at the Dune Part Three fan event in Paris-02.jpg",
+   "crop": [
+    0,
+    0.04,
+    1,
+    0.875
+   ],
+   "web_crop": [
+    0,
+    0.06,
+    1,
+    0.505
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/janet-mcteer-hna-photo-card.jpg",
+   "out_web": "docs/img/janet-mcteer-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Harry Potter · HBO",
+   "headline": "New McGonagall: ‘I can’t out-Maggie Maggie’",
+   "commons_file": "Janet McTeer Berlin 2015.jpg",
+   "crop": [
+    0,
+    0,
+    1,
+    0.86
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/pope-leo-cuba-talks-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-cuba-talks-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Pope Leo · Cuba",
+   "headline": "Pope: Cuba’s people must come first",
+   "commons_file": "Papa LEONE XIV CANNETI.jpg",
+   "crop": [
+    0,
+    0.03,
+    1,
+    0.94
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/pow-swap-new-year-wnp-photo-card.jpg",
+   "out_web": "docs/img/pow-swap-new-year-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · Ukraine, 2024",
+   "headline": "350 for 350: prisoners freed before New Year truce",
+   "commons_file": "Ukraine brings 103 soldiers home in latest prisoner exchange with russia. (53994786436).jpg",
+   "crop": [
+    0.3,
+    0,
+    0.833,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.93
+   ],
+   "focus_y": 0,
+   "web_focus_y": 0
   }
  ]
 }
