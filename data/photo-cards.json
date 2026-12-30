@@ -4053,7 +4053,7 @@
    ],
    "focus_y": 0,
    "web_focus_y": 0,
-   "web_done": false,
+   "web_done": true,
    "done": true,
    "credit": "Elyot Boudart, CC BY-SA 4.0"
   },
@@ -4099,12 +4099,13 @@
    ],
    "focus_y": 0,
    "web_focus_y": 0,
-   "web_done": false,
-   "done": false,
+   "web_done": true,
+   "done": true,
    "min_size": [
     500,
     650
-   ]
+   ],
+   "credit": "Estonian Foreign Ministry, CC BY 4.0"
   },
   {
    "out": "docs/img/pow-swap-new-year-wnp-photo-card.jpg",
