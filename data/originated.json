@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2026-12-30",
+   "image": "img/dune-three-china-nw-photo-web.jpg",
+   "photo_author": "Photo: Elyot Boudart, CC BY-SA 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY-SA 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "China Clears ‘Dune: Part Three’ for New Year’s Eve, Days After a Dalai Lama Row and a Canceled Beijing Premiere",
+   "dek": "The red carpet was canceled, previews were pulled and director Denis Villeneuve stayed home. Now the movie opens Thursday, right on schedule. What changed?",
+   "url": "dune-part-three-china-release-december-31-dalai-lama-robe-jacqueline-west-legendary.html",
+   "tag": "Film",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/dune-three-china-nw-photo-card.jpg",
+   "revenue_angle": "“Dune” books and box sets (affiliate); sponsor slot for the Film section"
+  },
+  {
    "section": "ai-tech",
    "date": "2026-12-30",
    "image": "img/google-gemini-theft-nw-photo-web.jpg",
