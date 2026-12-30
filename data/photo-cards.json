@@ -4160,7 +4160,10 @@
     0.8
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "ajay_suresh, CC BY 2.0"
   },
   {
    "out": "docs/img/zach-bryan-baby-hna-photo-card.jpg",
@@ -4186,7 +4189,10 @@
     0.9225
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Katrina Paisano, Attribution"
   },
   {
    "out": "docs/img/goa-priest-shot-gna-photo-card.jpg",
@@ -4212,7 +4218,10 @@
     0.58
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Dudva, CC0"
   },
   {
    "out": "docs/img/california-storm-wnp-photo-card.jpg",
@@ -4238,7 +4247,10 @@
     0.84
    ],
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "1-184 Infantry Regiment, California National Guard, Public domain"
   }
  ]
 }
