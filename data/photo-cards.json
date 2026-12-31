@@ -4615,6 +4615,150 @@
     1
    ],
    "credit": "User3204, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/caroline-thompson-nw-photo-card.jpg",
+   "out_web": "docs/img/caroline-thompson-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "In memoriam · Film",
+   "headline": "‘Edward Scissorhands’ writer Caroline Thompson dies at 70",
+   "commons_file": "Edward Scissorhands (8229090895).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.2,
+    0,
+    0.8,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.12,
+    1,
+    0.87
+   ]
+  },
+  {
+   "out": "docs/img/andy-cohen-engaged-hna-photo-card.jpg",
+   "out_web": "docs/img/andy-cohen-engaged-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Love · Engaged",
+   "headline": "‘We’re engaged!’ Andy Cohen pops the question",
+   "commons_file": "Andy Cohen After The Hunt-54 (cropped).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.938
+   ]
+  },
+  {
+   "out": "docs/img/lana-del-rey-two-albums-hna-photo-card.jpg",
+   "out_web": "docs/img/lana-del-rey-two-albums-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Music · New albums",
+   "headline": "Lana Del Rey sets two albums for one day",
+   "commons_file": "Lana Del Rey (2024).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.3,
+    0,
+    0.779,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.94
+   ]
+  },
+  {
+   "out": "docs/img/pope-leo-new-years-eve-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-new-years-eve-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Pope Leo · New Year’s Eve",
+   "headline": "Pope Leo’s last ask of 2026: invest in the young",
+   "commons_file": "Paavst Leo XIV audients 25.03.2026 (cropped).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.934
+   ]
+  },
+  {
+   "out": "docs/img/nsa-ai-encryption-wnp-photo-card.jpg",
+   "out_web": "docs/img/nsa-ai-encryption-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · NSA",
+   "headline": "NSA names the secret codes AI has weakened",
+   "commons_file": "National Security Agency, 2013.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.1,
+    0,
+    0.633,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.1,
+    1,
+    0.943
+   ]
+  },
+  {
+   "out": "docs/img/la-new-years-storm-wnp-photo-card.jpg",
+   "out_web": "docs/img/la-new-years-storm-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · L.A. River",
+   "headline": "L.A. faces its worst flood day on New Year’s",
+   "commons_file": "L.A. River all swollen up - panoramio.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.25,
+    0,
+    0.85,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.1,
+    1,
+    0.85
+   ]
   }
  ]
 }
