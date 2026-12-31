@@ -3034,6 +3034,20 @@
         "facebook_url": "https://www.facebook.com/104087625253740/posts/1672385451763681",
         "instagram_url": "https://www.instagram.com/p/DhnYstHCbhA/"
       }
+    },
+    "DJ Matari": {
+      "https://djmatari.com/story-make-the-night-move-out-now.html": {
+        "title": "DJ Matari's “Make the Night Move” Is Out Now Worldwide",
+        "status": "existing before poster started"
+      },
+      "https://djmatari.com/story-greatness-to-make-the-night-move.html": {
+        "title": "From “Greatness” to “Make the Night Move”: 13 Years of DJ Matari in Three Songs",
+        "status": "existing before poster started"
+      },
+      "https://djmatari.com/story-terry-bryant-hollywood-now-books.html": {
+        "title": "The Name Behind DJ Matari Has Six Books Out on Hollywood, AI and Money",
+        "status": "existing before poster started"
+      }
     }
   },
   "queue": {
