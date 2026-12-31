@@ -4512,7 +4512,10 @@
     0,
     1,
     0.834
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "LucaFazPhoto, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/ashley-judd-sober-hna-photo-card.jpg",
@@ -4532,7 +4535,10 @@
     0,
     1,
     0.923
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "European Union/Corey SIPKIN, CC BY 4.0"
   },
   {
    "out": "docs/img/poland-parish-handbook-gna-photo-card.jpg",
@@ -4553,7 +4559,10 @@
     0.1,
     1,
     0.95
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Adrian Grycuk, CC BY-SA 3.0 pl"
   },
   {
    "out": "docs/img/gurez-avalanche-wnp-photo-card.jpg",
@@ -4579,7 +4588,10 @@
     0.1,
     1,
     0.94
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Journo Mohsin, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/chinese-car-ban-wnp-photo-card.jpg",
@@ -4594,7 +4606,10 @@
    "commons_file": "2023 BYD Seagull (front).jpg",
    "focus_y": 0,
    "web_focus_y": 0,
-   "focus_x": 0.5
+   "focus_x": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "User3204, CC BY-SA 4.0"
   }
  ]
 }
