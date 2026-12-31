@@ -4607,13 +4607,14 @@
    "focus_y": 0,
    "web_focus_y": 0,
    "web_done": true,
-   "done": false,
+   "done": true,
    "crop": [
     0.03,
     0,
     0.532,
     1
-   ]
+   ],
+   "credit": "User3204, CC BY-SA 4.0"
   }
  ]
 }
