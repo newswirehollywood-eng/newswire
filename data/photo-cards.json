@@ -4777,6 +4777,124 @@
    "web_done": true,
    "done": true,
    "credit": "Pintsmasher, CC BY 3.0"
+  },
+  {
+   "out": "docs/img/bob-iger-farewell-nw-photo-card.jpg",
+   "out_web": "docs/img/bob-iger-farewell-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Deals · Disney",
+   "headline": "Bob Iger leaves Disney after 52 years",
+   "commons_file": "Bob Iger (52548097278).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.83
+   ],
+   "web_crop": [
+    0,
+    0.08,
+    1,
+    0.455
+   ]
+  },
+  {
+   "out": "docs/img/kiefer-sutherland-charged-hna-photo-card.jpg",
+   "out_web": "docs/img/kiefer-sutherland-charged-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Court",
+   "headline": "Kiefer Sutherland faces three charges",
+   "commons_file": "Kiefer Sutherland-3581.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.937
+   ],
+   "web_crop": [
+    0,
+    0.05,
+    1,
+    0.472
+   ]
+  },
+  {
+   "out": "docs/img/sterling-glass-blind-boys-gna-photo-card.jpg",
+   "out_web": "docs/img/sterling-glass-blind-boys-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "File photo · Blind Boys, 2018",
+   "headline": "Blind Boys of Alabama singer survives crash",
+   "commons_file": "The Blind Boys of Alabama Cosmopolite 2018 (201419).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.32,
+    0,
+    0.853,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.06,
+    1,
+    0.904
+   ]
+  },
+  {
+   "out": "docs/img/canada-auto-tariffs-wnp-photo-card.jpg",
+   "out_web": "docs/img/canada-auto-tariffs-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · May 2025",
+   "headline": "Trump raises tariffs on Canadian cars to 35%",
+   "commons_file": "President Donald Trump meets with Canadian Prime Minister Mark Carney in the Oval Office (54502028696).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "web_crop": [
+    0,
+    0.17,
+    1,
+    0.62
+   ]
+  },
+  {
+   "out": "docs/img/lee-zeldin-un-wnp-photo-card.jpg",
+   "out_web": "docs/img/lee-zeldin-un-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "World · United Nations",
+   "headline": "Trump’s EPA chief gets the U.N. job too",
+   "commons_file": "Lee-Zeldin-EPA-Official-Portrait.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "web_crop": [
+    0,
+    0.05,
+    1,
+    0.5
+   ]
   }
  ]
 }
