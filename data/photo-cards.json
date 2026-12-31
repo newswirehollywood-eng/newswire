@@ -4399,13 +4399,12 @@
    "domain": "hollywoodnewsaccess.com",
    "brand": "Hollywood News Access",
    "kicker": "Travis Kelce · File photo",
-   "headline": "Taylor Swift’s dad won Christmas, Travis says",
+   "headline": "Travis Kelce shares his gift from Taylor’s dad",
    "commons_file": "Travis Kelce (53790185007) (cropped).jpg",
    "focus_y": 0,
    "web_focus_y": 0,
    "web_done": true,
-   "done": true,
-   "credit": "Erik Drost, CC BY 2.0"
+   "done": false
   },
   {
    "out": "docs/img/rick-rubin-asbury-gna-photo-card.jpg",
@@ -4474,7 +4473,7 @@
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
    "kicker": "File photo · Zorro Ranch gate",
-   "headline": "Epstein report: ‘many chose to look the other way’",
+   "headline": "Epstein report: decades of missed warnings",
    "commons_file": "GX-328 - Zorro Ranch, NM - Dirt road under a wooden gate with a letter Z above it.jpg",
    "focus_y": 0,
    "web_focus_y": 0,
@@ -4491,8 +4490,7 @@
     0.95
    ],
    "web_done": true,
-   "done": true,
-   "credit": "U.S. Department of Justice, Public domain"
+   "done": false
   }
  ]
 }
