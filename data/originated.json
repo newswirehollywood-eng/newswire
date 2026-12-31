@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "deals",
+   "date": "2026-12-31",
+   "image": "img/bob-iger-farewell-nw-photo-web.jpg",
+   "photo_author": "Photo: Village Global, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "‘A Ride of a Lifetime’: Bob Iger Leaves Disney After 52 Years, With a Paul McCartney Song on His Way Out",
+   "dek": "He retired once and came back 11 months later. This time he quoted a Beatle, wished everyone a happy new year and gave up his last Disney job. Is he really done?",
+   "url": "bob-iger-leaves-disney-board-52-years-farewell-paul-mccartney-josh-damaro-december-31-2026.html",
+   "tag": "Deals",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/bob-iger-farewell-nw-photo-card.jpg",
+   "revenue_angle": "Amazon book link (The Ride of a Lifetime); second slot when One Last Time arrives March 2"
+  },
+  {
    "section": "film",
    "date": "2026-12-31",
    "image": "img/caroline-thompson-nw-photo-web.jpg",
