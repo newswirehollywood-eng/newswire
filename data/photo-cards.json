@@ -4729,7 +4729,7 @@
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
    "kicker": "File photo · NSA",
-   "headline": "NSA names the secret codes AI has weakened",
+   "headline": "NSA names the encryption most at risk from AI",
    "commons_file": "National Security Agency, 2013.jpg",
    "focus_y": 0,
    "web_focus_y": 0,
@@ -4746,8 +4746,7 @@
     0.943
    ],
    "web_done": true,
-   "done": true,
-   "credit": "Trevor Paglen, CC0"
+   "done": false
   },
   {
    "out": "docs/img/la-new-years-storm-wnp-photo-card.jpg",
@@ -4758,7 +4757,7 @@
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
    "kicker": "File photo · L.A. River",
-   "headline": "L.A. faces its worst flood day on New Year’s",
+   "headline": "L.A. under the highest flood alert for New Year’s Day",
    "commons_file": "L.A. River all swollen up - panoramio.jpg",
    "focus_y": 0,
    "web_focus_y": 0,
@@ -4775,8 +4774,7 @@
     0.85
    ],
    "web_done": true,
-   "done": true,
-   "credit": "Pintsmasher, CC BY 3.0"
+   "done": false
   }
  ]
 }
