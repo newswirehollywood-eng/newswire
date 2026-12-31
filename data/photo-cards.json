@@ -4606,10 +4606,14 @@
    "commons_file": "2023 BYD Seagull (front).jpg",
    "focus_y": 0,
    "web_focus_y": 0,
-   "focus_x": 0.5,
    "web_done": true,
-   "done": true,
-   "credit": "User3204, CC BY-SA 4.0"
+   "done": false,
+   "crop": [
+    0.03,
+    0,
+    0.532,
+    1
+   ]
   }
  ]
 }
