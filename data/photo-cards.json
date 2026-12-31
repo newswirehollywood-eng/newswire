@@ -4372,6 +4372,112 @@
    "web_done": true,
    "done": true,
    "credit": "Santeri Viinamäki, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/james-cameron-avatar-ruling-nw-photo-card.jpg",
+   "out_web": "docs/img/james-cameron-avatar-ruling-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "James Cameron · File photo",
+   "headline": "Cameron wins a round in ‘Avatar’ face fight",
+   "commons_file": "James Cameron at the 53rd Saturn Awards (cropped).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/travis-kelce-scott-swift-gift-hna-photo-card.jpg",
+   "out_web": "docs/img/travis-kelce-scott-swift-gift-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Travis Kelce · File photo",
+   "headline": "Taylor Swift’s dad won Christmas, Travis says",
+   "commons_file": "Travis Kelce (53790185007) (cropped).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/rick-rubin-asbury-gna-photo-card.jpg",
+   "out_web": "docs/img/rick-rubin-asbury-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Asbury revival · First night, 2023",
+   "headline": "How Asbury led Rick Rubin to church",
+   "commons_file": "Asbury Revival Hughes Chapel 2am on February 9.png",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.3,
+    0,
+    0.9,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.05,
+    1,
+    0.8
+   ]
+  },
+  {
+   "out": "docs/img/trump-iran-strikes-wnp-photo-card.jpg",
+   "out_web": "docs/img/trump-iran-strikes-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · February 28, 2026",
+   "headline": "Trump weighs new strikes on Iran. No decision yet",
+   "commons_file": "President Donald J. Trump oversees Operation Epic Fury at Mar-a-Lago, Palm Beach, FL, Feb. 28, 2026. (White House photo by Daniel Torok) (55121599389).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.13,
+    0,
+    0.663,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.1,
+    1,
+    0.943
+   ]
+  },
+  {
+   "out": "docs/img/zorro-ranch-report-wnp-photo-card.jpg",
+   "out_web": "docs/img/zorro-ranch-report-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · Zorro Ranch gate",
+   "headline": "Epstein report: ‘many chose to look the other way’",
+   "commons_file": "GX-328 - Zorro Ranch, NM - Dirt road under a wooden gate with a letter Z above it.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.2,
+    0,
+    0.8,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.2,
+    1,
+    0.95
+   ]
   }
  ]
 }
