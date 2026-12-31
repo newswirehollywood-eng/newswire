@@ -4640,7 +4640,10 @@
     0.12,
     1,
     0.87
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "John Seb Barber from Leeds, UK, CC BY 2.0"
   },
   {
    "out": "docs/img/andy-cohen-engaged-hna-photo-card.jpg",
@@ -4660,7 +4663,10 @@
     0,
     1,
     0.938
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Bryan Berlin, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/lana-del-rey-two-albums-hna-photo-card.jpg",
@@ -4686,7 +4692,10 @@
     0,
     1,
     0.94
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Raph_PH, CC BY 2.0"
   },
   {
    "out": "docs/img/pope-leo-new-years-eve-gna-photo-card.jpg",
@@ -4706,7 +4715,10 @@
     0,
     1,
     0.934
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Estonian Foreign Ministry, CC BY 4.0"
   },
   {
    "out": "docs/img/nsa-ai-encryption-wnp-photo-card.jpg",
@@ -4732,7 +4744,10 @@
     0.1,
     1,
     0.943
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Trevor Paglen, CC0"
   },
   {
    "out": "docs/img/la-new-years-storm-wnp-photo-card.jpg",
@@ -4758,7 +4773,10 @@
     0.1,
     1,
     0.85
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Pintsmasher, CC BY 3.0"
   }
  ]
 }
