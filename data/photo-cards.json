@@ -4385,7 +4385,10 @@
    "headline": "Cameron wins a round in ‘Avatar’ face fight",
    "commons_file": "James Cameron at the 53rd Saturn Awards (cropped).jpg",
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Luis Ochea, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/travis-kelce-scott-swift-gift-hna-photo-card.jpg",
@@ -4399,7 +4402,10 @@
    "headline": "Taylor Swift’s dad won Christmas, Travis says",
    "commons_file": "Travis Kelce (53790185007) (cropped).jpg",
    "focus_y": 0,
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Erik Drost, CC BY 2.0"
   },
   {
    "out": "docs/img/rick-rubin-asbury-gna-photo-card.jpg",
@@ -4425,7 +4431,10 @@
     0.05,
     1,
     0.8
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Edward Versaii, CC0"
   },
   {
    "out": "docs/img/trump-iran-strikes-wnp-photo-card.jpg",
@@ -4451,7 +4460,10 @@
     0.1,
     1,
     0.943
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "The White House, Public domain"
   },
   {
    "out": "docs/img/zorro-ranch-report-wnp-photo-card.jpg",
@@ -4477,7 +4489,10 @@
     0.2,
     1,
     0.95
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "U.S. Department of Justice, Public domain"
   }
  ]
 }
