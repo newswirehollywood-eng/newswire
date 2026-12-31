@@ -4802,7 +4802,10 @@
     0.08,
     1,
     0.455
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Village Global, CC BY 2.0"
   },
   {
    "out": "docs/img/kiefer-sutherland-charged-hna-photo-card.jpg",
@@ -4828,7 +4831,10 @@
     0.05,
     1,
     0.472
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Harald Krichel, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/sterling-glass-blind-boys-gna-photo-card.jpg",
@@ -4854,7 +4860,10 @@
     0.06,
     1,
     0.904
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Tore Sætre, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/canada-auto-tariffs-wnp-photo-card.jpg",
@@ -4874,7 +4883,10 @@
     0.17,
     1,
     0.62
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "The White House, Public domain"
   },
   {
    "out": "docs/img/lee-zeldin-un-wnp-photo-card.jpg",
@@ -4894,7 +4906,10 @@
     0.05,
     1,
     0.5
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Unknown authorUnknown author, Public domain"
   }
  ]
 }
