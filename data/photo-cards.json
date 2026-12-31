@@ -4493,6 +4493,108 @@
    "web_done": true,
    "done": true,
    "credit": "U.S. Department of Justice, Public domain"
+  },
+  {
+   "out": "docs/img/werwulf-india-nw-photo-card.jpg",
+   "out_web": "docs/img/werwulf-india-nw-photo-web.jpg",
+   "pages": [],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "kicker": "Film · Censorship",
+   "headline": "India blocks ‘Werwulf’ one day before release",
+   "commons_file": "Aaron Taylor-Johnson at 82nd Venice International Film Festival-1 (cropped).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.834
+   ]
+  },
+  {
+   "out": "docs/img/ashley-judd-sober-hna-photo-card.jpg",
+   "out_web": "docs/img/ashley-judd-sober-hna-photo-web.jpg",
+   "pages": [],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "kicker": "Celebrity · Recovery",
+   "headline": "Ashley Judd marks 20 years sober",
+   "commons_file": "Ashley Judd 2023.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0,
+    0,
+    1,
+    0.923
+   ]
+  },
+  {
+   "out": "docs/img/poland-parish-handbook-gna-photo-card.jpg",
+   "out_web": "docs/img/poland-parish-handbook-gna-photo-web.jpg",
+   "pages": [],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Church · Poland",
+   "headline": "‘Leave the church open’: Poland readies parishes for war",
+   "commons_file": "Katedra św. Jana Warszawa 067.JPG",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "focus_x": 0.5,
+   "web_crop": [
+    0,
+    0.1,
+    1,
+    0.95
+   ]
+  },
+  {
+   "out": "docs/img/gurez-avalanche-wnp-photo-card.jpg",
+   "out_web": "docs/img/gurez-avalanche-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · Gurez Valley",
+   "headline": "Avalanche buries a Kashmir village: 31 bodies found",
+   "commons_file": "Gurez Valley 01.jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "crop": [
+    0.15,
+    0,
+    0.683,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.1,
+    1,
+    0.94
+   ]
+  },
+  {
+   "out": "docs/img/chinese-car-ban-wnp-photo-card.jpg",
+   "out_web": "docs/img/chinese-car-ban-wnp-photo-web.jpg",
+   "pages": [],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "kicker": "File photo · BYD Seagull",
+   "headline": "Trump bans Chinese cars until at least 2042",
+   "commons_file": "2023 BYD Seagull (front).jpg",
+   "focus_y": 0,
+   "web_focus_y": 0,
+   "focus_x": 0.5
   }
  ]
 }
