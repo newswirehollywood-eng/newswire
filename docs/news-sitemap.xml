@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://newswirehollywood.com/caroline-thompson-edward-scissorhands-nightmare-before-christmas-writer-dies-70-als.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Caroline Thompson, Who Wrote ‘Edward Scissorhands’ in Three Weeks and Gave ‘Nightmare Before Christmas’ Its Heart, Dies at 70</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://newswirehollywood.com/dune-part-three-china-release-december-31-dalai-lama-robe-jacqueline-west-legendary.html</loc>
     <news:news>
       <news:publication>
