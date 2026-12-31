@@ -52,7 +52,7 @@ Left out: Variety tips@ (Variety deletes press releases sent there), individual 
 
 - **Releases on the PR STARPOWER newsroom (prstarpower.com): Not published.** This session was refused access to the matariterry-art/prstarpower-site repo. Releases are live on Newswire Hollywood and posted to PR STARPOWER's Facebook and Instagram instead.
 - **Releases on hollywoodnewsaccess.com: Not published.** Same refusal for the Hollywood-NewsAccess/hollywoodnewsaccess repo. Posted to Hollywood News Access's Facebook and Instagram instead.
-- **Advisory email to 8 newsrooms: Draft, not sent.** Ready in Terry's Gmail (info@prstarpower.com) Drafts, subject 'MEDIA ADVISORY: SKVLK Fest 2026 Saturday in LA: interviews available'. Claude does not send press email from Terry's account without his tap.
+- **Advisory email to 8 newsrooms: Draft, not sent.** Ready in Terry's Gmail Drafts, subject 'MEDIA ADVISORY: SKVLK Fest 2026 Saturday in LA: interviews available'. Claude does not send press email from Terry's account without his tap.
 - **Free release sites (PRLog, OpenPR, PR.com): Not submitted.** Each needs an account in Terry's name. Copy-paste box: runbook/press-releases/skull-fest/free-release-sites.md
 - **Facebook posts, public view: Hidden from logged-out visitors.** Meta's Graph API confirms all Facebook posts exist with timestamps, but a logged-out browser sees 'This content isn't available right now'. Usually a Page age or country restriction, or Facebook blocking robots. Terry: open one link logged out on your phone to check.
 - **SKVLK Fest reel embedded in releases: Not available.** No Skull Fest reel from the Announcement Desk was on main or the other sites as of 01:20 UTC. Placeholder box on both release pages.

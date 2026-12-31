@@ -8,7 +8,7 @@ Decided October 8, 2026. Rule: client names and private matters never go in GitH
 | PR STARPOWER clients, pitches, NDAs, vetting | claude.ai Project "PR STARPOWER — Clients" | Private, works in the browser and on the phone, keeps files and instructions together |
 | HTA & Associates matters, intake notes, referrals | claude.ai Project "HTA & Associates — Matters" | Same; kept separate from PR |
 | Law school homework | claude.ai Project "Terry — Law School" | Private study space |
-| Signed documents (NDAs, contracts, IDs) | Google Drive (info@prstarpower.com): PR STARPOWER/Clients/<client>/ and HTA/Matters/<matter>/ | Long-term storage, shareable |
+| Signed documents (NDAs, contracts, IDs) | Google Drive: PR STARPOWER/Clients/<client>/ and HTA/Matters/<matter>/ | Long-term storage, shareable |
 
 ## Set up a Project (one time each)
 1. Open https://claude.ai/projects and click **Create project**.
