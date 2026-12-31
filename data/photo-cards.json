@@ -4404,7 +4404,8 @@
    "focus_y": 0,
    "web_focus_y": 0,
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "Erik Drost, CC BY 2.0"
   },
   {
    "out": "docs/img/rick-rubin-asbury-gna-photo-card.jpg",
@@ -4490,7 +4491,8 @@
     0.95
    ],
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "U.S. Department of Justice, Public domain"
   }
  ]
 }
