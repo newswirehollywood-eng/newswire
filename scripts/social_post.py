@@ -57,6 +57,10 @@ BRANDS = [
     {"name": "World Newswire Press", "feed": "https://worldnewswirepress.com/feed.xml",
      "page_match": "world newswire press", "site": "worldnewswirepress.com",
      "tags": "#WorldNews #BreakingNews #GlobalNews #WorldNewswirePress"},
+    # "dj matari music", not "dj matari": several Pages start with DJ Matari.
+    {"name": "DJ Matari", "feed": "https://djmatari.com/feed.xml",
+     "page_match": "dj matari music", "site": "djmatari.com",
+     "tags": "#DJMatari #TerryBryant #MakeTheNightMove #NewMusic #RnB #LoveSong #LosAngeles"},
 ]
 
 NS = {"media": "http://search.yahoo.com/mrss/"}
