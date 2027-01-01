@@ -42,6 +42,20 @@
         "NEWSWIRE HOLLYWOOD",
         "LIVE FROM BEVERLY HILLS"
       ]
+    },
+    {
+      "id": "new-year-2027",
+      "start": "2026-12-31",
+      "end": "2027-01-02",
+      "nav_label": "New Year 2027",
+      "banner": "Happy New Year 2027 from Newswire Hollywood: watch how Hollywood rang it in",
+      "link": "new-years-rockin-eve-2027-disney-plus-first-simulcast-lainey-wilson-golden-west-times-square.html",
+      "carpet": [
+        "HAPPY NEW YEAR",
+        "2027",
+        "NEWSWIRE HOLLYWOOD",
+        "CHEERS FROM LOS ANGELES"
+      ]
     }
   ]
 }

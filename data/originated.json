@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2027-01-01",
+   "image": "img/new-year-2027-nw-photo-web.jpg",
+   "photo_author": "Photo: Helloburton, CC BY 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (New Year’s update, requested Dec 31, 2026)",
+   "embargo": "",
+   "title": "Happy New Year, Hollywood: ‘Rockin’ Eve’ Streams Live on Disney+ for the First Time as Lainey Wilson Sings Us Into 2027",
+   "dek": "About a million people in Times Square, a country star with a new album and a TV tradition with a new home on your phone. Where were you at midnight?",
+   "url": "new-years-rockin-eve-2027-disney-plus-first-simulcast-lainey-wilson-golden-west-times-square.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/new-year-2027-nw-photo-card.jpg",
+   "revenue_angle": "Advertise page; DJ Matari 2027 drop"
+  },
+  {
    "section": "deals",
    "date": "2027-01-01",
    "image": "img/a24-los-feliz-theatre-nw-photo-web.jpg",
