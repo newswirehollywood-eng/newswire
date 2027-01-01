@@ -5259,7 +5259,10 @@
     0.3,
     1,
     0.72
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Ajay Suresh from New York, NY, USA, CC BY 2.0"
   },
   {
    "out": "docs/img/jojo-engaged-hna-photo-card.jpg",
@@ -5285,7 +5288,10 @@
     0,
     1,
     0.6
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "PhilipRomano, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/church-donor-data-gna-photo-card.jpg",
@@ -5305,7 +5311,10 @@
     0,
     0.7,
     1
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Colin, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/kashmir-teen-rescued-wnp-photo-card.jpg",
@@ -5331,7 +5340,10 @@
     0.05,
     1,
     0.89
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Journo Mohsin, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/rose-bowl-postponed-wnp-photo-card.jpg",
@@ -5357,7 +5369,10 @@
     0.15,
     1,
     0.949
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Bobak Ha'Eri, CC BY 3.0"
   },
   {
    "out": "docs/img/east-village-truck-wnp-photo-card.jpg",
@@ -5383,7 +5398,10 @@
     0.12,
     1,
     0.87
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Oleg Yunakov, CC BY-SA 4.0"
   }
  ]
 }
