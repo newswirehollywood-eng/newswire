@@ -5080,9 +5080,15 @@
    "domain": "newswirehollywood.com",
    "brand": "Newswire Hollywood",
    "web_focus_y": 0.5,
-   "web_done": true,
+   "web_done": false,
    "done": true,
-   "credit": "PhilipRomanoPhoto, CC BY 4.0"
+   "credit": "PhilipRomanoPhoto, CC BY 4.0",
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.7
+   ]
   },
   {
    "out": "docs/img/louie-perez-los-lobos-nw-photo-card.jpg",
@@ -5132,9 +5138,15 @@
    "domain": "hollywoodnewsaccess.com",
    "brand": "Hollywood News Access",
    "web_focus_y": 0.5,
-   "web_done": true,
+   "web_done": false,
    "done": true,
-   "credit": "iHeartRadioCA, CC BY 3.0"
+   "credit": "iHeartRadioCA, CC BY 3.0",
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.56
+   ]
   },
   {
    "out": "docs/img/newsom-death-row-wnp-photo-card.jpg",
@@ -5152,16 +5164,16 @@
    ],
    "web_crop": [
     0,
-    0.02,
+    0,
     1,
-    0.466
+    0.6
    ],
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
    "web_focus_y": 0.5,
-   "web_done": true,
+   "web_done": false,
    "done": true,
    "credit": "UK Government, CC BY 4.0"
   },
