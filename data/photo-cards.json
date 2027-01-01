@@ -4910,6 +4910,124 @@
    "web_done": true,
    "done": true,
    "credit": "Unknown authorUnknown author, Public domain"
+  },
+  {
+   "out": "docs/img/a24-los-feliz-theatre-nw-photo-card.jpg",
+   "out_web": "docs/img/a24-los-feliz-theatre-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Los Feliz Theatre.jpg",
+   "focus_y": 0,
+   "kicker": "Deals · Theaters",
+   "headline": "A24 buys the Los Feliz Theatre for about $11 million",
+   "crop": [
+    0.29,
+    0,
+    0.735,
+    1
+   ],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/chappell-roan-second-album-hna-photo-card.jpg",
+   "out_web": "docs/img/chappell-roan-second-album-hna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "ChappellRoanRockES200825-198 (cropped).jpg",
+   "focus_y": 0,
+   "kicker": "Music · New album",
+   "headline": "Chappell Roan’s next album is 80% written",
+   "crop": [
+    0,
+    0,
+    1,
+    0.937
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.421
+   ],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "web_focus_y": 0
+  },
+  {
+   "out": "docs/img/altadena-tornado-wnp-photo-card.jpg",
+   "out_web": "docs/img/altadena-tornado-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Altadena Not for Sale sign in front of burnt out property post-Eaton Fire.jpg",
+   "focus_y": 0,
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "kicker": "File photo · Altadena, 2025",
+   "headline": "Tornado flips fire survivor’s RV with him inside",
+   "crop": [
+    0.4,
+    0,
+    1,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.17,
+    1,
+    0.92
+   ]
+  },
+  {
+   "out": "docs/img/pakistan-noshki-wnp-photo-card.jpg",
+   "out_web": "docs/img/pakistan-noshki-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Fertile strip in desert landscape, Nushki District, Balochistan.jpg",
+   "focus_y": 0,
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "kicker": "File photo · Nushki District",
+   "headline": "Drones kill 18 Pakistani soldiers at border post",
+   "crop": [
+    0.15,
+    0,
+    0.75,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.1,
+    1,
+    0.85
+   ]
+  },
+  {
+   "out": "docs/img/beijing-house-church-missing-gna-photo-card.jpg",
+   "out_web": "docs/img/beijing-house-church-missing-gna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Sunday worship in Asbury Church on the Sunday before Christmas in 2019.jpg",
+   "focus_y": 0,
+   "kicker": "File photo · Beijing church",
+   "headline": "14 Beijing Christians are still missing",
+   "crop": [
+    0.3,
+    0,
+    0.78,
+    1
+   ],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "web_focus_y": 0.5
   }
  ]
 }
