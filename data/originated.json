@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "film",
+   "date": "2027-01-01",
+   "image": "img/terri-white-nw-photo-web.jpg",
+   "photo_author": "Photo: Ajay Suresh from New York, NY, USA, CC BY 2.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 2.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "She Went From Living in a Park Back to Broadway. Terri White, Star of ‘Chicago’ and ‘Follies,’ Dies at 73",
+   "dek": "In 2008 she was sleeping in Washington Square Park. Within two years she was Mama Morton in “Chicago.” Did you ever hear her sing?",
+   "url": "terri-white-broadway-star-dies-73-chicago-follies-finians-rainbow-washington-square-park-comeback.html",
+   "tag": "In Memoriam",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/terri-white-nw-photo-card.jpg",
+   "revenue_angle": "Broadway and awards-season sponsor slots; no shopping links on obituaries"
+  },
+  {
    "section": "music",
    "date": "2027-01-01",
    "image": "img/alicia-keys-grammys-nw-photo-web.jpg",
