@@ -5060,6 +5060,150 @@
    "web_done": true,
    "done": true,
    "credit": "Hynek Moravec, CC BY 2.5"
+  },
+  {
+   "out": "docs/img/alicia-keys-grammys-nw-photo-card.jpg",
+   "out_web": "docs/img/alicia-keys-grammys-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "AliciaKeys-byPhilipRomano2.jpg",
+   "focus_y": 0,
+   "kicker": "Music · Grammys",
+   "headline": "Alicia Keys will host the 2027 Grammys",
+   "crop": [
+    0,
+    0,
+    1,
+    0.83
+   ],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/louie-perez-los-lobos-nw-photo-card.jpg",
+   "out_web": "docs/img/louie-perez-los-lobos-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Louie Perez 01.jpg",
+   "focus_y": 0,
+   "kicker": "In Memoriam · Music",
+   "headline": "Louie Pérez of Los Lobos dies at 73",
+   "crop": [
+    0.05,
+    0,
+    0.84,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.568
+   ],
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/swift-rockin-eve-hna-photo-card.jpg",
+   "out_web": "docs/img/swift-rockin-eve-hna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Taylor Swift at the 2024 Golden Globes (2).png",
+   "focus_y": 0,
+   "kicker": "Music · New Year’s Eve",
+   "headline": "Taylor Swift surprises New Year’s Rockin’ Eve",
+   "crop": [
+    0,
+    0,
+    1,
+    0.833
+   ],
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/newsom-death-row-wnp-photo-card.jpg",
+   "out_web": "docs/img/newsom-death-row-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Governor Gavin Newsom in 2025.jpg",
+   "focus_y": 0,
+   "kicker": "California · Death penalty",
+   "headline": "Court blocks Newsom’s plan to empty death row",
+   "crop": [
+    0,
+    0,
+    1,
+    0.99
+   ],
+   "web_crop": [
+    0,
+    0.02,
+    1,
+    0.466
+   ],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/uk-cigarette-ban-wnp-photo-card.jpg",
+   "out_web": "docs/img/uk-cigarette-ban-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "A stack of 5 cigarettes.jpg",
+   "focus_y": 0,
+   "kicker": "United Kingdom · Health",
+   "headline": "U.K. bans cigarettes for anyone born after 2008",
+   "crop": [
+    0.2,
+    0,
+    0.733,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.05,
+    1,
+    0.894
+   ],
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5
+  },
+  {
+   "out": "docs/img/pope-leo-new-year-mass-gna-photo-card.jpg",
+   "out_web": "docs/img/pope-leo-new-year-mass-gna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Pope Leo XIV waving 2.jpg",
+   "focus_y": 0,
+   "kicker": "Vatican · New Year 2027",
+   "headline": "Pope Leo: Power cannot save the world",
+   "crop": [
+    0.12,
+    0.117,
+    0.58,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.865
+   ],
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "web_focus_y": 0.5
   }
  ]
 }
