@@ -89,4 +89,15 @@
       <news:title>India Blocks Robert Eggers’ ‘Werwulf’ One Day Before It Was Set to Open</news:title>
     </news:news>
   </url>
+  <url>
+    <loc>https://newswirehollywood.com/terri-white-broadway-star-dies-73-chicago-follies-finians-rainbow-washington-square-park-comeback.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>She Went From Living in a Park Back to Broadway. Terri White, Star of ‘Chicago’ and ‘Follies,’ Dies at 73</news:title>
+    </news:news>
+  </url>
 </urlset>
