@@ -5079,7 +5079,10 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "brand": "Newswire Hollywood",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "PhilipRomanoPhoto, CC BY 4.0"
   },
   {
    "out": "docs/img/louie-perez-los-lobos-nw-photo-card.jpg",
@@ -5105,7 +5108,10 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "brand": "Newswire Hollywood",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Joe Mabel, CC BY 2.5"
   },
   {
    "out": "docs/img/swift-rockin-eve-hna-photo-card.jpg",
@@ -5125,7 +5131,10 @@
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
    "brand": "Hollywood News Access",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "iHeartRadioCA, CC BY 3.0"
   },
   {
    "out": "docs/img/newsom-death-row-wnp-photo-card.jpg",
@@ -5151,7 +5160,10 @@
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "UK Government, CC BY 4.0"
   },
   {
    "out": "docs/img/uk-cigarette-ban-wnp-photo-card.jpg",
@@ -5177,7 +5189,10 @@
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "European Commission, CC BY 4.0"
   },
   {
    "out": "docs/img/pope-leo-new-year-mass-gna-photo-card.jpg",
@@ -5203,7 +5218,10 @@
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
    "brand": "Gospel News Access",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "INFOWeather1, CC BY-SA 4.0"
   }
  ]
 }
