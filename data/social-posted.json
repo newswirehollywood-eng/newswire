@@ -1458,7 +1458,8 @@
         "facebook": "103046575359785_1489385010068575",
         "facebook_url": "https://www.facebook.com/103046575359785/posts/1489385010068575",
         "instagram": "18121387997603286",
-        "duplicate_facebook": "103046575359785_1489387830068293"
+        "duplicate_facebook": "103046575359785_1489387830068293",
+        "instagram_url": "https://www.instagram.com/p/DhpU08jHCoN/"
       }
     },
     "Gospel News Access": {
@@ -2193,7 +2194,9 @@
         "title": "From Watch Night to Jerusalem: How the Church Prayed Its Way Into 2027",
         "at": "2027-01-01 08:01 UTC",
         "facebook": "225290564204002_1526500733006508",
-        "instagram": "18101102837382775"
+        "instagram": "18101102837382775",
+        "facebook_url": "https://www.facebook.com/225290564204002/posts/1526500733006508",
+        "instagram_url": "https://www.instagram.com/p/DhpU2xSDIYF/"
       }
     },
     "PR STARPOWER": {
@@ -3938,26 +3941,34 @@
       "brand": "Newswire Hollywood",
       "at": "2027-01-01 08:01 UTC",
       "facebook": "1827246698359147",
-      "instagram": "18143586700631689"
+      "instagram": "18143586700631689",
+      "facebook_url": "https://www.facebook.com/watch/?v=1827246698359147",
+      "instagram_url": "https://www.instagram.com/reel/DhpU5LHq2-j/"
     },
     "happy-new-year-2027-hna": {
       "brand": "Hollywood News Access",
       "at": "2027-01-01 08:02 UTC",
       "facebook": "986234401093122",
-      "instagram": "18123977315083433"
+      "instagram": "18123977315083433",
+      "facebook_url": "https://www.facebook.com/watch/?v=986234401093122",
+      "instagram_url": "https://www.instagram.com/reel/DhpVEyXyDC1/"
     },
     "happy-new-year-2027-gna": {
       "brand": "Gospel News Access",
       "at": "2027-01-01 08:04 UTC",
       "facebook": "1706087074512763",
-      "instagram": "18136459543838850"
+      "instagram": "18136459543838850",
+      "facebook_url": "https://www.facebook.com/watch/?v=1706087074512763",
+      "instagram_url": "https://www.instagram.com/reel/DhpVKAyxSdI/"
     },
     "duplicate-check-nwh-2027": {
       "brand": "Newswire Hollywood",
       "at": "2027-01-01 08:01 UTC",
       "note": "second copy of the New Year story",
       "facebook": "1482063578315642_122125003521533251",
-      "instagram": "17909219142608995"
+      "instagram": "17909219142608995",
+      "facebook_url": "https://www.facebook.com/1482063578315642/posts/122125003521533251",
+      "instagram_url": "https://www.instagram.com/p/DhpUzVJDJaI/"
     }
   }
 }
