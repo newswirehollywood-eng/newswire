@@ -5402,6 +5402,144 @@
    "web_done": true,
    "done": true,
    "credit": "Oleg Yunakov, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/iran-strikes-resume-wnp-photo-card.jpg",
+   "out_web": "docs/img/iran-strikes-resume-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Tehran &Milad Tower In Night.jpg",
+   "focus_y": 0,
+   "kicker": "File photo · Tehran",
+   "headline": "U.S. and Israel launch new strikes on Iran",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0.17,
+    1,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.6,
+    1,
+    0.975
+   ]
+  },
+  {
+   "out": "docs/img/box-office-2026-nw-photo-card.jpg",
+   "out_web": "docs/img/box-office-2026-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Entrance of Grauman's Chinese Theatre at night in June 2016 (27012993524).jpg",
+   "focus_y": 0,
+   "kicker": "Film · Box office",
+   "headline": "Movies just had their best year since 2019",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.06,
+    0,
+    0.86,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.25,
+    1,
+    0.8125
+   ]
+  },
+  {
+   "out": "docs/img/dassey-commuted-nw-photo-card.jpg",
+   "out_web": "docs/img/dassey-commuted-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Tony Evers - 2022 (crop).jpg",
+   "focus_y": 0,
+   "kicker": "Wisconsin · Gov. Tony Evers",
+   "headline": "Governor shortens Brendan Dassey’s sentence",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0,
+    1,
+    0.954
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.65
+   ],
+   "min_size": [
+    800,
+    600
+   ]
+  },
+  {
+   "out": "docs/img/evangeline-lilly-hna-photo-card.jpg",
+   "out_web": "docs/img/evangeline-lilly-hna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Evangeline Lilly 2018 2.jpg",
+   "focus_y": 0,
+   "kicker": "Love & Family",
+   "headline": "Evangeline Lilly opens up about her divorce",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0,
+    1,
+    0.933
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.6
+   ],
+   "min_size": [
+    600,
+    600
+   ]
+  },
+  {
+   "out": "docs/img/pray-safe-act-gna-photo-card.jpg",
+   "out_web": "docs/img/pray-safe-act-gna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Freedom Baptist Church - Washington, D.C..jpg",
+   "focus_y": 0,
+   "kicker": "Church · Safety",
+   "headline": "New law creates a safety hub for churches",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.31,
+    0,
+    0.792,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.933
+   ]
   }
  ]
 }
