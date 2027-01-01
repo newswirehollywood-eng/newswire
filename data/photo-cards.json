@@ -4929,7 +4929,10 @@
    "bg": "#000000",
    "domain": "newswirehollywood.com",
    "brand": "Newswire Hollywood",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "Downtowngal, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/chappell-roan-second-album-hna-photo-card.jpg",
@@ -4955,7 +4958,10 @@
    "bg": "#14101A",
    "domain": "hollywoodnewsaccess.com",
    "brand": "Hollywood News Access",
-   "web_focus_y": 0
+   "web_focus_y": 0,
+   "web_done": true,
+   "done": true,
+   "credit": "Raph_PH, CC BY 4.0"
   },
   {
    "out": "docs/img/altadena-tornado-wnp-photo-card.jpg",
@@ -4981,7 +4987,10 @@
     0.17,
     1,
     0.92
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Facsenator, CC0"
   },
   {
    "out": "docs/img/pakistan-noshki-wnp-photo-card.jpg",
@@ -5007,7 +5016,10 @@
     0.1,
     1,
     0.85
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Fahadmalik1595, CC BY-SA 4.0"
   },
   {
    "out": "docs/img/beijing-house-church-missing-gna-photo-card.jpg",
@@ -5027,7 +5039,10 @@
    "bg": "#0E1A3A",
    "domain": "gospelnewsaccess.com",
    "brand": "Gospel News Access",
-   "web_focus_y": 0.5
+   "web_focus_y": 0.5,
+   "web_done": true,
+   "done": true,
+   "credit": "EugeneShostakovich, CC BY-SA 4.0"
   }
  ]
 }
