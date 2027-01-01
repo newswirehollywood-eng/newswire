@@ -5234,6 +5234,156 @@
    "web_done": true,
    "done": true,
    "credit": "INFOWeather1, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/terri-white-nw-photo-card.jpg",
+   "out_web": "docs/img/terri-white-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "St James Theatre - Frozen (48296062327).jpg",
+   "focus_y": 0.5,
+   "kicker": "In Memoriam · Broadway",
+   "headline": "Broadway’s Terri White dies at 73",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0,
+    1,
+    0.94
+   ],
+   "web_crop": [
+    0,
+    0.3,
+    1,
+    0.72
+   ]
+  },
+  {
+   "out": "docs/img/jojo-engaged-hna-photo-card.jpg",
+   "out_web": "docs/img/jojo-engaged-hna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "JoJoLevesque-byPhilipRomano.jpg",
+   "focus_y": 0,
+   "kicker": "Love · Engaged",
+   "headline": "JoJo is engaged to pianist Emmet Cohen",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0,
+    1,
+    0.832
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.6
+   ]
+  },
+  {
+   "out": "docs/img/church-donor-data-gna-photo-card.jpg",
+   "out_web": "docs/img/church-donor-data-gna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Backlit keyboard.jpg",
+   "focus_y": 0,
+   "kicker": "Church · Cybersecurity",
+   "headline": "Hackers took church donor data, company says",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.25,
+    0,
+    0.7,
+    1
+   ]
+  },
+  {
+   "out": "docs/img/kashmir-teen-rescued-wnp-photo-card.jpg",
+   "out_web": "docs/img/kashmir-teen-rescued-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Gurez Valley 05.jpg",
+   "focus_y": 0,
+   "kicker": "File photo · Gurez Valley",
+   "headline": "Teen found alive after five days under snow",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.2,
+    0,
+    0.733,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.05,
+    1,
+    0.89
+   ]
+  },
+  {
+   "out": "docs/img/rose-bowl-postponed-wnp-photo-card.jpg",
+   "out_web": "docs/img/rose-bowl-postponed-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "2008-1226-Pasadena-008-RoseBowl.jpg",
+   "focus_y": 0,
+   "kicker": "Southern California · Storm",
+   "headline": "Rose Bowl game moved to Saturday as floods hit L.A.",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.25,
+    0,
+    0.813,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.15,
+    1,
+    0.949
+   ]
+  },
+  {
+   "out": "docs/img/east-village-truck-wnp-photo-card.jpg",
+   "out_web": "docs/img/east-village-truck-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "FDNY Ladder 24 (front).jpg",
+   "focus_y": 0,
+   "kicker": "File photo · New York City",
+   "headline": "Box truck blast in Manhattan injures eight",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.15,
+    0,
+    0.75,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.12,
+    1,
+    0.87
+   ]
   }
  ]
 }
