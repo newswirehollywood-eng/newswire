@@ -5427,7 +5427,10 @@
     0.6,
     1,
     0.975
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Farzaaaad2000 (Special Thanks To Ronak Soltani), CC BY-SA 3.0"
   },
   {
    "out": "docs/img/box-office-2026-nw-photo-card.jpg",
@@ -5453,7 +5456,10 @@
     0.25,
     1,
     0.8125
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Sergei Gussev, CC BY 2.0"
   },
   {
    "out": "docs/img/dassey-commuted-nw-photo-card.jpg",
@@ -5483,7 +5489,10 @@
    "min_size": [
     800,
     600
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Tony Evers, CC BY 2.0"
   },
   {
    "out": "docs/img/evangeline-lilly-hna-photo-card.jpg",
@@ -5513,7 +5522,10 @@
    "min_size": [
     600,
     600
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "MTV UK, CC BY 3.0"
   },
   {
    "out": "docs/img/pray-safe-act-gna-photo-card.jpg",
@@ -5539,7 +5551,10 @@
     0,
     1,
     0.933
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "AgnosticPreachersKid, CC BY-SA 3.0"
   }
  ]
 }
