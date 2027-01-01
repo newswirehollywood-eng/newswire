@@ -634,7 +634,12 @@
         "facebook": "1482063578315642_122125003251533251",
         "instagram": "17973805050209389",
         "facebook_url": "https://www.facebook.com/1482063578315642/posts/122125003251533251",
-        "instagram_url": "https://www.instagram.com/p/DhpUePeCcom/"
+        "instagram_url": "https://www.instagram.com/p/DhpUePeCcom/",
+        "duplicate": {
+          "at": "2027-01-01 08:01 UTC",
+          "facebook": "1482063578315642_122125003521533251",
+          "instagram": "17909219142608995"
+        }
       }
     },
     "Hollywood News Access": {
@@ -1451,8 +1456,9 @@
         "title": "Happy New Year! Andy Cohen Proposed With a Watch, Lainey Wilson Sang to Midnight: How the Stars Rang In 2027",
         "at": "2027-01-01 07:58 UTC",
         "facebook": "103046575359785_1489385010068575",
-        "instagram_error": "Media ID is not available (code 9007)",
-        "facebook_url": "https://www.facebook.com/103046575359785/posts/1489385010068575"
+        "facebook_url": "https://www.facebook.com/103046575359785/posts/1489385010068575",
+        "instagram": "18121387997603286",
+        "duplicate_facebook": "103046575359785_1489387830068293"
       }
     },
     "Gospel News Access": {
@@ -2182,6 +2188,12 @@
         "instagram": "18126047654104531",
         "facebook_url": "https://www.facebook.com/225290564204002/posts/1526291993027382",
         "instagram_url": "https://www.instagram.com/p/Dho4_IKiRrC/"
+      },
+      "https://gospelnewsaccess.com/story/happy-new-year-2027-watch-night-jerusalem-passion-open-heavens-how-the-church-prayed-in-the-new-year.html": {
+        "title": "From Watch Night to Jerusalem: How the Church Prayed Its Way Into 2027",
+        "at": "2027-01-01 08:01 UTC",
+        "facebook": "225290564204002_1526500733006508",
+        "instagram": "18101102837382775"
       }
     },
     "PR STARPOWER": {
@@ -3921,6 +3933,31 @@
       "instagram": "18136645637477352",
       "facebook_url": "https://www.facebook.com/watch/?v=41513661898247688",
       "instagram_url": "https://www.instagram.com/reel/DhpTSlZtrlo/"
+    },
+    "happy-new-year-2027-nwh": {
+      "brand": "Newswire Hollywood",
+      "at": "2027-01-01 08:01 UTC",
+      "facebook": "1827246698359147",
+      "instagram": "18143586700631689"
+    },
+    "happy-new-year-2027-hna": {
+      "brand": "Hollywood News Access",
+      "at": "2027-01-01 08:02 UTC",
+      "facebook": "986234401093122",
+      "instagram": "18123977315083433"
+    },
+    "happy-new-year-2027-gna": {
+      "brand": "Gospel News Access",
+      "at": "2027-01-01 08:04 UTC",
+      "facebook": "1706087074512763",
+      "instagram": "18136459543838850"
+    },
+    "duplicate-check-nwh-2027": {
+      "brand": "Newswire Hollywood",
+      "at": "2027-01-01 08:01 UTC",
+      "note": "second copy of the New Year story",
+      "facebook": "1482063578315642_122125003521533251",
+      "instagram": "17909219142608995"
     }
   }
 }

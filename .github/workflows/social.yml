@@ -44,7 +44,11 @@ jobs:
   post:
     runs-on: ubuntu-latest
     steps:
+      # Always start from the newest main, not the commit that started the run.
+      # A queued run on an older commit misses the last receipts and posts twice.
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
