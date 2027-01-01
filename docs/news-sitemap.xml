@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://newswirehollywood.com/a24-buys-los-feliz-theatre-los-angeles-11-million-renovation-fall-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Newswire Hollywood</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>A24 Just Bought a 1930s Movie Palace in Los Feliz for About $11 Million, and the Lights Go Out Next Fall</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://newswirehollywood.com/bob-iger-leaves-disney-board-52-years-farewell-paul-mccartney-josh-damaro-december-31-2026.html</loc>
     <news:news>
       <news:publication>
@@ -24,28 +35,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://newswirehollywood.com/dune-part-three-china-release-december-31-dalai-lama-robe-jacqueline-west-legendary.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>China Clears ‘Dune: Part Three’ for New Year’s Eve, Days After a Dalai Lama Row and a Canceled Beijing Premiere</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/google-gemini-4-hydrogen-carbon-code-stolen-christmas-hack-employee-credential-december-2026.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Someone Broke Into Google Over Christmas and Stole the Code for Two Gemini AI Models</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://newswirehollywood.com/james-cameron-wins-federal-claim-avatar-neytiri-likeness-qorianka-kilcher-state-court.html</loc>
     <news:news>
       <news:publication>
@@ -57,17 +46,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://newswirehollywood.com/margot-robbie-leads-pirates-of-the-caribbean-6-johnny-depp-in-talks-smaller-jack-sparrow-role.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Margot Robbie Takes the Wheel of ‘Pirates 6,’ and Johnny Depp May Come Back in a Smaller Role</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://newswirehollywood.com/robert-eggers-werwulf-denied-certification-india-cbfc-day-before-release.html</loc>
     <news:news>
       <news:publication>
@@ -76,17 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>India Blocks Robert Eggers’ ‘Werwulf’ One Day Before It Was Set to Open</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://newswirehollywood.com/sidney-kimmel-dies-98-crazy-rich-asians-moneyball-producer-jones-new-york-philanthropist.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Newswire Hollywood</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Sidney Kimmel Made His Fortune in Fashion, Spent It on 75 Movies and Gave Away $1 Billion. He Has Died at 98</news:title>
     </news:news>
   </url>
 </urlset>
