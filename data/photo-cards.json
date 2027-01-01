@@ -5043,6 +5043,20 @@
    "web_done": true,
    "done": true,
    "credit": "EugeneShostakovich, CC BY-SA 4.0"
+  },
+  {
+   "out": "docs/img/watch-night-2027-jerusalem-gna-photo-card.jpg",
+   "out_web": "docs/img/watch-night-2027-jerusalem-gna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Holy sepulchre night 9092.jpg",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "kicker": "Watch Night · 2027",
+   "headline": "How the church prayed in 2027"
   }
  ]
 }
