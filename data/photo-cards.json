@@ -5056,7 +5056,10 @@
    "domain": "gospelnewsaccess.com",
    "brand": "Gospel News Access",
    "kicker": "Watch Night · 2027",
-   "headline": "How the church prayed in 2027"
+   "headline": "How the church prayed in 2027",
+   "web_done": true,
+   "done": true,
+   "credit": "Hynek Moravec, CC BY 2.5"
   }
  ]
 }
