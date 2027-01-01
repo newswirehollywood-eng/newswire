@@ -5080,7 +5080,7 @@
    "domain": "newswirehollywood.com",
    "brand": "Newswire Hollywood",
    "web_focus_y": 0.5,
-   "web_done": false,
+   "web_done": true,
    "done": true,
    "credit": "PhilipRomanoPhoto, CC BY 4.0",
    "web_crop": [
@@ -5138,7 +5138,7 @@
    "domain": "hollywoodnewsaccess.com",
    "brand": "Hollywood News Access",
    "web_focus_y": 0.5,
-   "web_done": false,
+   "web_done": true,
    "done": true,
    "credit": "iHeartRadioCA, CC BY 3.0",
    "web_crop": [
@@ -5173,7 +5173,7 @@
    "domain": "worldnewswirepress.com",
    "brand": "World Newswire Press",
    "web_focus_y": 0.5,
-   "web_done": false,
+   "web_done": true,
    "done": true,
    "credit": "UK Government, CC BY 4.0"
   },
