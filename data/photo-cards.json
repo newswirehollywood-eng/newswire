@@ -5599,20 +5599,19 @@
    "brand": "Hollywood News Access",
    "web_focus_y": 0.5,
    "crop": [
-    0.05,
-    0,
-    0.58,
+    0.1,
+    0.2,
+    0.524,
     1
    ],
    "web_crop": [
     0,
-    0,
+    0.12,
     1,
-    0.849
+    0.969
    ],
-   "web_done": true,
-   "done": true,
-   "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0"
+   "web_done": false,
+   "done": false
   },
   {
    "out": "docs/img/ivelice-melendez-gna-photo-card.jpg",
@@ -5666,9 +5665,9 @@
     0,
     0,
     1,
-    0.7
+    0.8
    ],
-   "web_done": true,
+   "web_done": false,
    "done": true,
    "credit": "khamenei.ir, CC BY 4.0"
   },
@@ -5678,8 +5677,8 @@
    "pages": [],
    "commons_file": "JetBlue292Landing Edit.jpg",
    "focus_y": 0,
-   "kicker": "Fort Lauderdale · Los Angeles, 2005 photo",
-   "headline": "JetBlue jet lands with no nose wheel",
+   "kicker": "Pictured: Los Angeles, 2005",
+   "headline": "Reports: this jet’s nose gear failed again Friday",
    "accent": "#D9A93B",
    "bg": "#0A1F3D",
    "domain": "worldnewswirepress.com",
@@ -5698,8 +5697,7 @@
     0.96
    ],
    "web_done": true,
-   "done": true,
-   "credit": "User:Andrewmarino.\n\nThe original uploader was Taxiarchos228 at German Wikipedia., Attribution"
+   "done": false
   }
  ]
 }
