@@ -5555,6 +5555,136 @@
    "web_done": true,
    "done": true,
    "credit": "AgnosticPreachersKid, CC BY-SA 3.0"
+  },
+  {
+   "out": "docs/img/bravo-small-town-trouble-nw-photo-card.jpg",
+   "out_web": "docs/img/bravo-small-town-trouble-nw-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Boerne Main Street 2026.jpg",
+   "focus_y": 0,
+   "kicker": "Television · Bravo",
+   "headline": "Bravo’s Texas show just vanished",
+   "accent": "#D1002E",
+   "bg": "#000000",
+   "domain": "newswirehollywood.com",
+   "brand": "Newswire Hollywood",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.02,
+    0,
+    0.47,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "out": "docs/img/val-chmerkovskiy-intruders-hna-photo-card.jpg",
+   "out_web": "docs/img/val-chmerkovskiy-intruders-hna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "BlueSkyCCTV.jpg",
+   "focus_y": 0,
+   "kicker": "Celebrity · Val Chmerkovskiy",
+   "headline": "‘DWTS’ pro chases intruders out, naked",
+   "accent": "#FF2E88",
+   "bg": "#14101A",
+   "domain": "hollywoodnewsaccess.com",
+   "brand": "Hollywood News Access",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.05,
+    0,
+    0.58,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.849
+   ]
+  },
+  {
+   "out": "docs/img/ivelice-melendez-gna-photo-card.jpg",
+   "out_web": "docs/img/ivelice-melendez-gna-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Washington Dulles International Airport at Dusk.jpg",
+   "focus_y": 0,
+   "kicker": "Church · Immigration",
+   "headline": "Worship pastor held by ICE after Christmas",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "brand": "Gospel News Access",
+   "web_focus_y": 0.5,
+   "crop": [
+    0.3,
+    0,
+    0.775,
+    1
+   ],
+   "web_crop": [
+    0,
+    0.053,
+    1,
+    1
+   ]
+  },
+  {
+   "out": "docs/img/khamenei-fate-wnp-photo-card.jpg",
+   "out_web": "docs/img/khamenei-fate-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "Ayatollah Sayyid Mojtaba Khamenei, 10 April 2026 (cropped).jpg",
+   "focus_y": 0,
+   "kicker": "Iran war",
+   "headline": "Is Iran’s supreme leader alive?",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.7
+   ]
+  },
+  {
+   "out": "docs/img/jetblue-fll-wnp-photo-card.jpg",
+   "out_web": "docs/img/jetblue-fll-wnp-photo-web.jpg",
+   "pages": [],
+   "commons_file": "JetBlue292Landing Edit.jpg",
+   "focus_y": 0,
+   "kicker": "Fort Lauderdale · Los Angeles, 2005 photo",
+   "headline": "JetBlue jet lands with no nose wheel",
+   "accent": "#D9A93B",
+   "bg": "#0A1F3D",
+   "domain": "worldnewswirepress.com",
+   "brand": "World Newswire Press",
+   "web_focus_y": 0.5,
+   "crop": [
+    0,
+    0,
+    0.468,
+    1
+   ],
+   "web_crop": [
+    0,
+    0,
+    1,
+    0.96
+   ]
   }
  ]
 }
