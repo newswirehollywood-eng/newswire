@@ -168,7 +168,7 @@ def publish_instagram(page, image, text, collaborators=None, story=False):
             params["collaborators"] = json.dumps(collaborators)
     c = http("POST", "%s/%s/media" % (GRAPH, ig), params)
     cid = c.get("id")
-    for _ in range(20):
+    for _ in range(60):  # slow photos failed with code 9007 at 20 tries (Jan 2 2027)
         st = http("GET", "%s/%s" % (GRAPH, cid), {"fields": "status_code", "access_token": tok})
         if st.get("status_code") == "FINISHED":
             break
