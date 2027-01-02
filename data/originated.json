@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "section": "television",
+   "date": "2027-01-02",
+   "image": "img/bravo-small-town-trouble-nw-photo-web.jpg",
+   "photo_author": "Photo: Larry D. Moore, CC BY 4.0, via Wikimedia Commons",
+   "photo_licence": "CC BY 4.0, via Wikimedia Commons",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)",
+   "embargo": "",
+   "title": "Bravo Made a Whole Season of ‘Small Town Trouble: Texas.’ Nine Days After the Finale, It Vanished",
+   "dek": "The show is gone from Peacock and Bravo on Demand, and nobody at the network will say why. Should a streamer be able to erase a show you were watching?",
+   "url": "bravo-small-town-trouble-texas-pulled-peacock-aaryn-williams-boerne.html",
+   "tag": "Television",
+   "byline": "News Desk",
+   "disclosure": "",
+   "social_image": "img/bravo-small-town-trouble-nw-photo-card.jpg",
+   "revenue_angle": "Reality TV and streaming sponsor slots; Texas travel sponsors"
+  },
+  {
    "section": "film",
    "date": "2027-01-01",
    "image": "img/box-office-2026-nw-photo-web.jpg",
