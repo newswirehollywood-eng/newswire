@@ -5580,7 +5580,10 @@
     0,
     1,
     1
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Larry D. Moore, CC BY 4.0"
   },
   {
    "out": "docs/img/val-chmerkovskiy-intruders-hna-photo-card.jpg",
@@ -5606,7 +5609,10 @@
     0,
     1,
     0.849
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0"
   },
   {
    "out": "docs/img/ivelice-melendez-gna-photo-card.jpg",
@@ -5632,7 +5638,10 @@
     0.053,
     1,
     1
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "Joe Ravi (Shutterstock iStock Dreamstime), CC BY-SA 3.0"
   },
   {
    "out": "docs/img/khamenei-fate-wnp-photo-card.jpg",
@@ -5658,7 +5667,10 @@
     0,
     1,
     0.7
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "khamenei.ir, CC BY 4.0"
   },
   {
    "out": "docs/img/jetblue-fll-wnp-photo-card.jpg",
@@ -5684,7 +5696,10 @@
     0,
     1,
     0.96
-   ]
+   ],
+   "web_done": true,
+   "done": true,
+   "credit": "User:Andrewmarino.\n\nThe original uploader was Taxiarchos228 at German Wikipedia., Attribution"
   }
  ]
 }
