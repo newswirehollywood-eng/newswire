@@ -1153,7 +1153,8 @@ def full_body(link, site):
 def build_rss(ours, now_la):
     site = "https://newswirehollywood.com"
     items = []
-    for a in ours[:40]:
+    # "in_feed": false keeps paid items out of the feed; they are posted by hand with #ad.
+    for a in [x for x in ours if x.get("in_feed", True)][:40]:
         link = "%s/%s" % (site, a.get("link", "").lstrip("/"))
         enclosure = ""
         # Social gets the branded card; the site shows the clean photo (Dec 10 2026).
@@ -1478,7 +1479,7 @@ def main():
             "photo_subject": a.get("photo_subject", ""),
             "photo_author": a.get("photo_author", ""),
             "photo_licence": a.get("photo_licence", ""),
-            "no_lede": bool(a.get("no_lede")),
+            "no_lede": bool(a.get("no_lede")), "in_feed": a.get("in_feed", True),
         }
         ours_all.append(entry)
         if a.get("section") in ours_by_section:

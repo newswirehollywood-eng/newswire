@@ -2,6 +2,23 @@
  "_note": "Our own reporting. wire.py reads this every run and places these on the homepage and the right section page, above the syndicated wire cards. This is what stops a regeneration from wiping our own journalism off the site. When a new article page is published in docs/, add it here or it will not appear on any index page. Originated items do not expire on the 7-day wire timer - they are ours and they stay.",
  "articles": [
   {
+   "title": "PRESS RELEASE: ‘I’m Coming Home’ Director Brandon McCullum Releases Gospel Single ‘Jesus He’s What We Need’",
+   "dek": "The director of the award-winning musical short film “I’m Coming Home” answers troubled times with a funk-driven song of faith, streaming now on all major platforms.",
+   "url": "pr-brandon-mccullum-jesus-hes-what-we-need.html",
+   "section": "music",
+   "tag": "Sponsored press release",
+   "byline": "Press release · B MAC Productions LLC",
+   "date": "2027-01-02",
+   "image": "img/brandon-mccullum/cover-wide.jpg",
+   "photo_author": "Courtesy of Brandon McCullum / B MAC Productions LLC",
+   "photo_licence": "Client-supplied press kit",
+   "no_lede": true,
+   "in_feed": false,
+   "signed_off_by": "Terry Bryant (directed in chat, Jan 1, 2027)",
+   "disclosure": "",
+   "embargo": ""
+  },
+  {
    "section": "television",
    "date": "2027-01-02",
    "image": "img/bravo-small-town-trouble-nw-photo-web.jpg",
