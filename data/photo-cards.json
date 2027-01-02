@@ -5610,8 +5610,9 @@
     1,
     0.969
    ],
-   "web_done": false,
-   "done": false
+   "web_done": true,
+   "done": true,
+   "credit": "Raysonho @ Open Grid Scheduler / Grid Engine, CC0"
   },
   {
    "out": "docs/img/ivelice-melendez-gna-photo-card.jpg",
@@ -5667,7 +5668,7 @@
     1,
     0.8
    ],
-   "web_done": false,
+   "web_done": true,
    "done": true,
    "credit": "khamenei.ir, CC BY 4.0"
   },
@@ -5697,7 +5698,8 @@
     0.96
    ],
    "web_done": true,
-   "done": false
+   "done": true,
+   "credit": "User:Andrewmarino.\n\nThe original uploader was Taxiarchos228 at German Wikipedia., Attribution"
   }
  ]
 }
