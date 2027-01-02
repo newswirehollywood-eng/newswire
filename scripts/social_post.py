@@ -186,8 +186,9 @@ def post_facebook_video(page, video, message):
     return r.get("id", "")
 
 
-def publish_instagram_reel(page, video, text, cover="", collaborators=None):
-    """Instagram Reel: upload by URL, wait while Instagram processes the video, then publish."""
+def publish_instagram_reel(page, video, text, cover="", collaborators=None, story=False):
+    """Instagram Reel, or a video Story when story=True (Stories take no caption or cover).
+    Upload by URL, wait while Instagram processes the video, then publish."""
     ig = (page.get("instagram_business_account") or {}).get("id")
     if not ig or not video:
         return ""
@@ -198,6 +199,8 @@ def publish_instagram_reel(page, video, text, cover="", collaborators=None):
         params["cover_url"] = cover
     if collaborators:
         params["collaborators"] = json.dumps(collaborators)
+    if story:
+        params = {"media_type": "STORIES", "video_url": video, "access_token": tok}
     cid = http("POST", "%s/%s/media" % (GRAPH, ig), params, timeout=120).get("id")
     for _ in range(60):  # video takes longer than a photo: up to ~5 minutes
         st = http("GET", "%s/%s" % (GRAPH, cid), {"fields": "status_code", "access_token": tok})
@@ -259,7 +262,17 @@ def run_queue(pages, state):
                                                          story=bool(q.get("instagram_story"))) or "skipped (no linked account)"
             except Exception as e:
                 rec["instagram_error"] = str(e)
-        if not (rec.get("facebook") or str(rec.get("instagram", "")).isdigit()):
+        if q.get("story_video") or q.get("story_image"):  # same announcement as a Story, in the same run
+            try:
+                if q.get("story_video"):
+                    sid = publish_instagram_reel(page, q["story_video"], "", story=True)
+                else:
+                    sid = publish_instagram(page, q["story_image"], "", story=True)
+                rec["instagram_story"] = sid or "skipped (no linked account)"
+            except Exception as e:
+                rec["instagram_story_error"] = str(e)
+        if not (rec.get("facebook") or str(rec.get("instagram", "")).isdigit()
+                or str(rec.get("instagram_story", "")).isdigit()):
             # Nothing went out (for example the photo was not live yet). Try again next run.
             print("Queue %s: nothing posted, will retry. %s" % (q["id"], rec))
             continue
@@ -286,13 +299,15 @@ def add_links(pages, state):
             r["facebook_url"] = "https://www.facebook.com/%s/posts/%s" % (page_id, post_id)
         elif fb and fb.isdigit() and not r.get("facebook_url"):
             r["facebook_url"] = "https://www.facebook.com/watch/?v=%s" % fb  # Page video
-        ig = str(r.get("instagram", ""))
-        if ig.isdigit() and not r.get("instagram_url"):
+        for field in ("instagram", "instagram_story"):
+            ig = str(r.get(field, ""))
+            if not ig.isdigit() or r.get(field + "_url"):
+                continue
             for key, tok in tokens.items():
                 if not key.startswith("ig:"):
                     continue
                 try:
-                    r["instagram_url"] = http("GET", "%s/%s" % (GRAPH, ig),
+                    r[field + "_url"] = http("GET", "%s/%s" % (GRAPH, ig),
                                               {"fields": "permalink", "access_token": tok}).get("permalink", "")
                     break
                 except Exception:

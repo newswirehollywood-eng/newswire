@@ -1,5 +1,5 @@
 {
- "_note": "Social announcements that are not articles. The auto-poster (scripts/social_post.py) posts one per brand per run (every 30 min), photo + caption to Facebook and Instagram, then logs it in social-posted.json under 'queue'. Optional: not_before (UTC, YYYY-MM-DDTHH:MM), facebook/instagram false to skip one. Photos must be public JPGs; Instagram needs 4:5 to 1.91:1. Optional: video (public 1080x1920 MP4 URL) posts a Reel to Instagram and a video to Facebook; image is then used as the Reel cover. Also optional: collaborators (list of Instagram usernames invited as collab authors), instagram_story true (posts the image as an Instagram Story; set facebook false), facebook_caption (a different text for Facebook).",
+ "_note": "Social announcements that are not articles. The auto-poster (scripts/social_post.py) posts one per brand per run (every 30 min), photo + caption to Facebook and Instagram, then logs it in social-posted.json under 'queue'. Optional: not_before (UTC, YYYY-MM-DDTHH:MM), facebook/instagram false to skip one. Photos must be public JPGs; Instagram needs 4:5 to 1.91:1. Optional: video (public 1080x1920 MP4 URL) posts a Reel to Instagram and a video to Facebook; image is then used as the Reel cover. Also optional: collaborators (list of Instagram usernames invited as collab authors), instagram_story true (posts the image as an Instagram Story; set facebook false), facebook_caption (a different text for Facebook), story_video (public 1080x1920 MP4 URL, 60 seconds or less: also posts it as an Instagram Story in the same run), story_image (the same with a 1080x1920 JPG).",
  "posts": [
   {
    "id": "agff26-nwh-1",
@@ -786,7 +786,8 @@
    "image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-reel-poster.jpg",
    "caption": "#ad OUT NOW: “Jesus He’s What We Need” by Brandon McCullum 🙏🏽\n\nWhen the world feels heavy, turn this up. Streaming on Spotify, Apple Music, YouTube, Amazon Music, TIDAL, Deezer and iHeart.\n\nEvery link is at gospelnewsaccess.com (link in bio).\n\nListen, share it, and tag somebody who needs it today 👇\n\n@brandon.mccullum\n#BrandonMcCullum #JesusHesWhatWeNeed #GospelMusic #NewMusic #GospelFunk #GospelNewsAccess",
    "facebook_caption": "#ad OUT NOW: “Jesus He’s What We Need” by Brandon McCullum 🙏🏽\n\nWhen the world feels heavy, turn this up. Streaming on Spotify, Apple Music, YouTube, Amazon Music, TIDAL, Deezer and iHeart.\n\nPick your app and listen: https://gospelnewsaccess.com/brandon-mccullum.html\n\nListen, share it, and tag somebody who needs it today 👇\n\n#BrandonMcCullum #JesusHesWhatWeNeed #GospelMusic #NewMusic #GospelFunk #GospelNewsAccess",
-   "not_before": "2027-01-02T11:00"
+   "not_before": "2027-01-02T11:00",
+   "story_video": "https://gospelnewsaccess.com/assets/video/brandon-mccullum-story.mp4"
   },
   {
    "id": "brandon-mccullum-single-hna",
@@ -795,7 +796,8 @@
    "image": "https://hollywoodnewsaccess.com/img/brandon-mccullum/reel-poster.jpg",
    "caption": "#ad A film director just dropped a gospel single 🎬🎶\n\nBrandon McCullum, who made the award-winning musical short “I’m Coming Home,” is out now with “Jesus He’s What We Need.”\n\nStreaming on Spotify, Apple Music, YouTube and more. Full release at hollywoodnewsaccess.com.\n\nWould you go see the stage musical? 👇\n\n@brandon.mccullum\n#BrandonMcCullum #JesusHesWhatWeNeed #NewMusic #IndieFilm #GospelMusic #HollywoodNewsAccess",
    "facebook_caption": "#ad A film director just dropped a gospel single 🎬🎶\n\nBrandon McCullum, who made the award-winning musical short “I’m Coming Home,” is out now with “Jesus He’s What We Need.”\n\nListen: https://gospelnewsaccess.com/brandon-mccullum.html\nFull release: https://hollywoodnewsaccess.com/brandon-mccullum-jesus-hes-what-we-need-gospel-single-press-release.html\n\nWould you go see the stage musical? 👇\n\n#BrandonMcCullum #JesusHesWhatWeNeed #NewMusic #IndieFilm #GospelMusic #HollywoodNewsAccess",
-   "not_before": "2027-01-02T11:00"
+   "not_before": "2027-01-02T11:00",
+   "story_video": "https://gospelnewsaccess.com/assets/video/brandon-mccullum-story.mp4"
   },
   {
    "id": "brandon-mccullum-single-wnp",
@@ -804,6 +806,57 @@
    "image": "https://worldnewswirepress.com/img/brandon-mccullum/reel-poster.jpg",
    "caption": "#ad When the world feels heavy, where do you turn? 🌍\n\nBrandon McCullum answers with “Jesus He’s What We Need,” his new gospel single, out now.\n\nStreaming on Spotify, Apple Music, YouTube, Amazon Music, TIDAL, Deezer and iHeart.\n\nRead the release at worldnewswirepress.com.\n\nWhere in the world are you listening from? 👇\n\n@brandon.mccullum\n#BrandonMcCullum #JesusHesWhatWeNeed #GospelMusic #NewMusic #FaithAndCulture #WorldNewswirePress",
    "facebook_caption": "#ad When the world feels heavy, where do you turn? 🌍\n\nBrandon McCullum answers with “Jesus He’s What We Need,” his new gospel single, out now.\n\nStreaming on Spotify, Apple Music, YouTube, Amazon Music, TIDAL, Deezer and iHeart.\n\nListen: https://gospelnewsaccess.com/brandon-mccullum.html\n\nWhere in the world are you listening from? 👇\n\n#BrandonMcCullum #JesusHesWhatWeNeed #GospelMusic #NewMusic #FaithAndCulture #WorldNewswirePress",
+   "not_before": "2027-01-02T11:00",
+   "story_video": "https://gospelnewsaccess.com/assets/video/brandon-mccullum-story.mp4"
+  },
+  {
+   "id": "brandon-mccullum-igstory-gna",
+   "brand": "Gospel News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-story-ig.jpg",
+   "caption": "",
+   "facebook": false,
+   "instagram_story": true
+  },
+  {
+   "id": "brandon-mccullum-igstory-hna",
+   "brand": "Hollywood News Access",
+   "image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-story-ig.jpg",
+   "caption": "",
+   "facebook": false,
+   "instagram_story": true
+  },
+  {
+   "id": "brandon-mccullum-igstory-wnp",
+   "brand": "World Newswire Press",
+   "image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-story-ig.jpg",
+   "caption": "",
+   "facebook": false,
+   "instagram_story": true
+  },
+  {
+   "id": "brandon-mccullum-story-nwh",
+   "brand": "Newswire Hollywood",
+   "image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-story-card.jpg",
+   "story_image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-story-ig.jpg",
+   "caption": "#ad From the director’s chair to the recording booth 🎬🎤\n\nBrandon McCullum directed the award-winning musical short film “I’m Coming Home.” Now the filmmaker has a gospel single out, “Jesus He’s What We Need,” and a stage musical ready to go.\n\nRead his story at gospelnewsaccess.com.\n\nFilm, stage or song: where should he go next? 👇\n\n@brandon.mccullum\n#BrandonMcCullum #JesusHesWhatWeNeed #IndieFilm #NewMusic #GospelMusic #NewswireHollywood",
+   "facebook_caption": "#ad From the director’s chair to the recording booth 🎬🎤\n\nBrandon McCullum directed the award-winning musical short film “I’m Coming Home.” Now the filmmaker has a gospel single out, “Jesus He’s What We Need,” and a stage musical ready to go.\n\nRead his story: https://gospelnewsaccess.com/story/brandon-mccullum-jesus-hes-what-we-need-filmmaker-gospel-single-im-coming-home.html\n\nFilm, stage or song: where should he go next? 👇\n\n#BrandonMcCullum #JesusHesWhatWeNeed #IndieFilm #NewMusic #GospelMusic #NewswireHollywood"
+  },
+  {
+   "id": "brandon-mccullum-release-prs",
+   "brand": "PR STARPOWER",
+   "image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-single-card.jpg",
+   "story_image": "https://gospelnewsaccess.com/assets/img/brandon-mccullum-story-ig.jpg",
+   "caption": "#ad In the newsroom: Brandon McCullum releases his new gospel single, “Jesus He’s What We Need.” 🎶\n\nThe director of the award-winning musical short film “I’m Coming Home” is streaming now on Spotify, Apple Music, YouTube and more.\n\nRead the release at prstarpower.com, in the Newsroom.\n\n@brandon.mccullum\n#BrandonMcCullum #JesusHesWhatWeNeed #GospelMusic #NewMusic #PressRelease #PRSTARPOWER",
+   "facebook_caption": "#ad In the newsroom: Brandon McCullum releases his new gospel single, “Jesus He’s What We Need.” 🎶\n\nThe director of the award-winning musical short film “I’m Coming Home” is streaming now on Spotify, Apple Music, YouTube and more.\n\nRead the release: https://prstarpower.com/news-brandon-mccullum-jesus-hes-what-we-need.html\nListen: https://gospelnewsaccess.com/brandon-mccullum.html\n\n#BrandonMcCullum #JesusHesWhatWeNeed #GospelMusic #NewMusic #PressRelease #PRSTARPOWER"
+  },
+  {
+   "id": "brandon-mccullum-single-nwh",
+   "brand": "Newswire Hollywood",
+   "video": "https://newswirehollywood.com/video/brandon-mccullum-song-reel.mp4",
+   "image": "https://newswirehollywood.com/img/brandon-mccullum-reel-poster.jpg",
+   "story_video": "https://gospelnewsaccess.com/assets/video/brandon-mccullum-story.mp4",
+   "caption": "#ad Press play 🎶 “Jesus He’s What We Need” by filmmaker Brandon McCullum is out now.\n\nStreaming on Spotify, Apple Music, YouTube, Amazon Music, TIDAL, Deezer and iHeart.\n\nTag somebody who needs this one today 👇\n\n@brandon.mccullum\n#BrandonMcCullum #JesusHesWhatWeNeed #IndieFilm #NewMusic #GospelMusic #NewswireHollywood",
+   "facebook_caption": "#ad Press play 🎶 “Jesus He’s What We Need” by filmmaker Brandon McCullum is out now.\n\nStreaming on Spotify, Apple Music, YouTube, Amazon Music, TIDAL, Deezer and iHeart.\n\nListen: https://gospelnewsaccess.com/brandon-mccullum.html\n\nTag somebody who needs this one today 👇\n\n#BrandonMcCullum #JesusHesWhatWeNeed #IndieFilm #NewMusic #GospelMusic #NewswireHollywood",
    "not_before": "2027-01-02T11:00"
   }
  ]
